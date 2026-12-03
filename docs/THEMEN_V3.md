@@ -1,0 +1,16 @@
+# Themen v3 (Geld-Check) – Status: offen | in Produktion | gepostet <Datum> | verworfen (Grund)
+
+| # | Serie | Thema / Hook-Idee | Gratis-Tool/CTA | Status |
+|---|---|---|---|---|
+| r01 | SPAR-CHALLENGE | 52-Wochen-Challenge: 1.378 € extra, Dezember-Haken 202 €, Umdreh-Trick | hamsterfrei.de/52-wochen.html | fertig, Upload offen (out/reel01-52wochen.mp4) |
+| 2 | FIXKOSTEN-FALLE #1 | Abos: Rechnung „kleine“ Monatsbeträge × 12 (Beispielwerte, keine Marken) – wie viele Abos hat der Durchschnitt? (Quelle suchen) | Abo-Check-Liste (neue Seite) | offen |
+| 3 | GELD-CHECK | Coffee to go vs. zuhause: Jahres- und 5-Jahres-Rechnung (Preis per Quelle belegen) | Haushaltsbuch | offen |
+| 4 | SPAR-CHALLENGE | 1-€-pro-Tag vs. 52-Wochen vs. 30-Tage-No-Spend: Duell, was bringt am meisten? | 52-wochen | offen |
+| 5 | GELD-CHECK | 50/30/20-Regel mit 2.000 € netto vorgerechnet | Budget-Rechner (neue Seite) | offen |
+| 6 | FIXKOSTEN-FALLE #2 | Handyvertrag: Laufzeitvertrag vs. Prepaid über 24 Monate (Beispielrechnung, Preise belegen) | Abo-Check-Liste | offen |
+| 7 | GELD-CHECK | Notgroschen: wie viel ist genug? 3 vs. 6 Monatsausgaben vorgerechnet | Budget-Rechner | offen |
+| 8 | GEWOHNHEIT | 21 Tage reichen nicht: was Studien zur Gewohnheitsbildung sagen (Quelle prüfen, z. B. Lally 2009, ~66 Tage) | Habit Tracker | offen |
+| 9 | GELD-CHECK | Lifestyle-Inflation: Gehaltserhöhung 200 € – wohin sie verschwindet | Haushaltsbuch | offen |
+| 10 | FIXKOSTEN-FALLE #3 | Kündigungsfristen: seit 2022 nach Mindestlaufzeit monatlich kündbar (Gesetz für faire Verbraucherverträge prüfen) | Abo-Check-Liste | offen |
+| 11 | GELD-CHECK | Lieferdienst 2× pro Woche aufs Jahr gerechnet (Beispielwerte) | Haushaltsbuch | offen |
+| 12 | SPAR-CHALLENGE | Kleingeld-/Aufrunden-Challenge: Beispielrechnung Jahr | 52-wochen | offen |

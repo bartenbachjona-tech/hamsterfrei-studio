@@ -1,5 +1,7 @@
 # Hamsterfrei Studio
 
+> **Ab 03.12.2026 gilt `docs/V3.md` (Format „Geld-Check“). Alles zu Marke v2 unten ist Archiv.**
+
 Animierter Hamster (Krawatte, Zeigestab, Leinwand). Marke v2 (04.11.2026): bis 10.11. Seminararbeit-Offensive, ab 11.11. „Der Hamster probiert's aus: KI-Tricks, die dir Zeit oder Geld bringen.“ TikTok/Instagram @hamsterfrei, YouTube Hamsterfrei.
 
 - Regeln (Rangfolge): `docs/KANAL_REGELN.md` (Sicherheit/Recht/Freigabe) → `docs/brand/` (POSITIONIERUNG, STIMME, LOOK, SERIEN) → `docs/STUDIO_HANDBUCH.md` → `docs/AUSWERTUNG_AKTUELL.md` → `docs/PRODUKTION.md`

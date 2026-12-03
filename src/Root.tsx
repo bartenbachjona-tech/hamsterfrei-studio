@@ -29,6 +29,7 @@ import { Folge14, FOLGE14_SECONDS } from "./folgen/folge14";
 import { Folge15, FOLGE15_SECONDS, Folge15Cover } from "./folgen/folge15";
 import { Folge16, FOLGE16_SECONDS, Folge16Cover } from "./folgen/folge16";
 import { Folge12Cover as Folge12CoverEl } from "./scenes/folge12";
+import { Reel, calculateReelMetadata, ReelProps } from "./v3/Reel";
 
 // Jede neue Folge: src/folgen/folgeNN.tsx anlegen und hier eine Composition "FolgeNN" ergänzen.
 const FOLGEN: { id: string; component: React.FC; seconds: number }[] = [
@@ -66,6 +67,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="HamsterCut" component={HamsterCut} durationInFrames={1} fps={30} width={640} height={640} />
     <Composition id="Banner" component={Banner} durationInFrames={1} fps={30} width={2560} height={1440} />
     <Composition id="Folge12Cover" component={Folge12CoverEl} durationInFrames={30} fps={30} width={1080} height={1920} />
+    <Composition id="Reel" component={Reel} durationInFrames={600} fps={30} width={1080} height={1920} calculateMetadata={calculateReelMetadata} defaultProps={{ audio: "reels/test/voice.mp3", words: [], totalSeconds: 20, beats: [] } as ReelProps} />
     <Composition id="Avatar" component={Avatar} durationInFrames={1} fps={30} width={1080} height={1080} />
     {FOLGEN.map((f) => (
       <Composition key={f.id} id={f.id} component={f.component} durationInFrames={Math.round(f.seconds * 30)} fps={30} width={1080} height={1920} />

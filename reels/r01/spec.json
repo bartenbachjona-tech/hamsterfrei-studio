@@ -1,0 +1,642 @@
+{
+ "audio": "reels/r01/voice.mp3",
+ "words": [
+  {
+   "text": "[excited]",
+   "start": 0.0,
+   "end": 0.128,
+   "type": "word"
+  },
+  {
+   "text": "Mit",
+   "start": 0.136,
+   "end": 0.16,
+   "type": "word"
+  },
+  {
+   "text": "dieser",
+   "start": 0.194,
+   "end": 0.4,
+   "type": "word"
+  },
+  {
+   "text": "Challenge",
+   "start": 0.44,
+   "end": 0.8,
+   "type": "word"
+  },
+  {
+   "text": "hast",
+   "start": 0.816,
+   "end": 0.88,
+   "type": "word"
+  },
+  {
+   "text": "du",
+   "start": 0.933,
+   "end": 1.04,
+   "type": "word"
+  },
+  {
+   "text": "nächstes",
+   "start": 1.056,
+   "end": 1.28,
+   "type": "word"
+  },
+  {
+   "text": "Jahr",
+   "start": 1.328,
+   "end": 1.52,
+   "type": "word"
+  },
+  {
+   "text": "tausenddreihundertachtundsiebzig",
+   "start": 1.573,
+   "end": 2.96,
+   "type": "word"
+  },
+  {
+   "text": "Euro",
+   "start": 3.04,
+   "end": 3.36,
+   "type": "word"
+  },
+  {
+   "text": "extra.",
+   "start": 3.427,
+   "end": 4.0,
+   "type": "word"
+  },
+  {
+   "text": "Woche",
+   "start": 4.04,
+   "end": 4.24,
+   "type": "word"
+  },
+  {
+   "text": "eins:",
+   "start": 4.304,
+   "end": 4.88,
+   "type": "word"
+  },
+  {
+   "text": "ein",
+   "start": 4.9,
+   "end": 4.96,
+   "type": "word"
+  },
+  {
+   "text": "Euro.",
+   "start": 5.04,
+   "end": 5.6,
+   "type": "word"
+  },
+  {
+   "text": "Woche",
+   "start": 5.627,
+   "end": 5.76,
+   "type": "word"
+  },
+  {
+   "text": "zwei:",
+   "start": 5.824,
+   "end": 6.48,
+   "type": "word"
+  },
+  {
+   "text": "zwei",
+   "start": 6.512,
+   "end": 6.64,
+   "type": "word"
+  },
+  {
+   "text": "Euro.",
+   "start": 6.736,
+   "end": 7.36,
+   "type": "word"
+  },
+  {
+   "text": "Woche",
+   "start": 7.4,
+   "end": 7.6,
+   "type": "word"
+  },
+  {
+   "text": "drei:",
+   "start": 7.648,
+   "end": 8.16,
+   "type": "word"
+  },
+  {
+   "text": "drei",
+   "start": 8.192,
+   "end": 8.32,
+   "type": "word"
+  },
+  {
+   "text": "Euro.",
+   "start": 8.4,
+   "end": 8.8,
+   "type": "word"
+  },
+  {
+   "text": "Klingt",
+   "start": 8.867,
+   "end": 9.28,
+   "type": "word"
+  },
+  {
+   "text": "nach",
+   "start": 9.296,
+   "end": 9.36,
+   "type": "word"
+  },
+  {
+   "text": "nichts,",
+   "start": 9.406,
+   "end": 9.8,
+   "type": "word"
+  },
+  {
+   "text": "oder?",
+   "start": 9.824,
+   "end": 10.12,
+   "type": "word"
+  },
+  {
+   "text": "Aber",
+   "start": 10.16,
+   "end": 10.32,
+   "type": "word"
+  },
+  {
+   "text": "das",
+   "start": 10.38,
+   "end": 10.56,
+   "type": "word"
+  },
+  {
+   "text": "summiert",
+   "start": 10.6,
+   "end": 10.88,
+   "type": "word"
+  },
+  {
+   "text": "sich.",
+   "start": 10.944,
+   "end": 11.36,
+   "type": "word"
+  },
+  {
+   "text": "Nach",
+   "start": 11.392,
+   "end": 11.52,
+   "type": "word"
+  },
+  {
+   "text": "zweiundfünfzig",
+   "start": 11.552,
+   "end": 12.08,
+   "type": "word"
+  },
+  {
+   "text": "Wochen:",
+   "start": 12.137,
+   "end": 12.8,
+   "type": "word"
+  },
+  {
+   "text": "tausenddreihundertachtundsiebzig",
+   "start": 12.853,
+   "end": 14.32,
+   "type": "word"
+  },
+  {
+   "text": "Euro.",
+   "start": 14.416,
+   "end": 15.0,
+   "type": "word"
+  },
+  {
+   "text": "Der",
+   "start": 15.05,
+   "end": 15.2,
+   "type": "word"
+  },
+  {
+   "text": "Haken:",
+   "start": 15.24,
+   "end": 15.92,
+   "type": "word"
+  },
+  {
+   "text": "Allein",
+   "start": 15.968,
+   "end": 16.24,
+   "type": "word"
+  },
+  {
+   "text": "im",
+   "start": 16.267,
+   "end": 16.32,
+   "type": "word"
+  },
+  {
+   "text": "Dezember",
+   "start": 16.38,
+   "end": 16.8,
+   "type": "word"
+  },
+  {
+   "text": "musst",
+   "start": 16.82,
+   "end": 16.96,
+   "type": "word"
+  },
+  {
+   "text": "du",
+   "start": 16.987,
+   "end": 17.04,
+   "type": "word"
+  },
+  {
+   "text": "zweihundertzwei",
+   "start": 17.12,
+   "end": 17.84,
+   "type": "word"
+  },
+  {
+   "text": "Euro",
+   "start": 17.904,
+   "end": 18.16,
+   "type": "word"
+  },
+  {
+   "text": "zurücklegen.",
+   "start": 18.217,
+   "end": 19.12,
+   "type": "word"
+  },
+  {
+   "text": "Genau",
+   "start": 19.18,
+   "end": 19.44,
+   "type": "word"
+  },
+  {
+   "text": "dann,",
+   "start": 19.488,
+   "end": 19.76,
+   "type": "word"
+  },
+  {
+   "text": "wenn",
+   "start": 19.776,
+   "end": 19.84,
+   "type": "word"
+  },
+  {
+   "text": "Weihnachten",
+   "start": 19.893,
+   "end": 20.32,
+   "type": "word"
+  },
+  {
+   "text": "kommt.",
+   "start": 20.373,
+   "end": 20.72,
+   "type": "word"
+  },
+  {
+   "text": "Mein",
+   "start": 20.8,
+   "end": 21.12,
+   "type": "word"
+  },
+  {
+   "text": "Trick:",
+   "start": 21.173,
+   "end": 21.68,
+   "type": "word"
+  },
+  {
+   "text": "Dreh",
+   "start": 21.72,
+   "end": 21.92,
+   "type": "word"
+  },
+  {
+   "text": "es",
+   "start": 21.973,
+   "end": 22.08,
+   "type": "word"
+  },
+  {
+   "text": "um.",
+   "start": 22.187,
+   "end": 22.6,
+   "type": "word"
+  },
+  {
+   "text": "Fang",
+   "start": 22.64,
+   "end": 22.8,
+   "type": "word"
+  },
+  {
+   "text": "im",
+   "start": 22.827,
+   "end": 22.88,
+   "type": "word"
+  },
+  {
+   "text": "Januar",
+   "start": 22.94,
+   "end": 23.2,
+   "type": "word"
+  },
+  {
+   "text": "mit",
+   "start": 23.24,
+   "end": 23.36,
+   "type": "word"
+  },
+  {
+   "text": "zweiundfünfzig",
+   "start": 23.424,
+   "end": 24.16,
+   "type": "word"
+  },
+  {
+   "text": "Euro",
+   "start": 24.24,
+   "end": 24.56,
+   "type": "word"
+  },
+  {
+   "text": "an,",
+   "start": 24.613,
+   "end": 24.88,
+   "type": "word"
+  },
+  {
+   "text": "solange",
+   "start": 24.92,
+   "end": 25.2,
+   "type": "word"
+  },
+  {
+   "text": "du",
+   "start": 25.227,
+   "end": 25.28,
+   "type": "word"
+  },
+  {
+   "text": "motiviert",
+   "start": 25.333,
+   "end": 25.76,
+   "type": "word"
+  },
+  {
+   "text": "bist.",
+   "start": 25.824,
+   "end": 26.16,
+   "type": "word"
+  },
+  {
+   "text": "Dann",
+   "start": 26.24,
+   "end": 26.56,
+   "type": "word"
+  },
+  {
+   "text": "wird",
+   "start": 26.592,
+   "end": 26.72,
+   "type": "word"
+  },
+  {
+   "text": "es",
+   "start": 26.773,
+   "end": 26.88,
+   "type": "word"
+  },
+  {
+   "text": "jede",
+   "start": 26.928,
+   "end": 27.12,
+   "type": "word"
+  },
+  {
+   "text": "Woche",
+   "start": 27.16,
+   "end": 27.36,
+   "type": "word"
+  },
+  {
+   "text": "leichter.",
+   "start": 27.406,
+   "end": 28.04,
+   "type": "word"
+  },
+  {
+   "text": "Die",
+   "start": 28.09,
+   "end": 28.24,
+   "type": "word"
+  },
+  {
+   "text": "Tabelle",
+   "start": 28.28,
+   "end": 28.64,
+   "type": "word"
+  },
+  {
+   "text": "zum",
+   "start": 28.68,
+   "end": 28.8,
+   "type": "word"
+  },
+  {
+   "text": "Abhaken",
+   "start": 28.88,
+   "end": 29.28,
+   "type": "word"
+  },
+  {
+   "text": "gibt's",
+   "start": 29.312,
+   "end": 29.52,
+   "type": "word"
+  },
+  {
+   "text": "gratis.",
+   "start": 29.589,
+   "end": 30.24,
+   "type": "word"
+  },
+  {
+   "text": "Link",
+   "start": 30.288,
+   "end": 30.48,
+   "type": "word"
+  },
+  {
+   "text": "im",
+   "start": 30.507,
+   "end": 30.56,
+   "type": "word"
+  },
+  {
+   "text": "Profil.",
+   "start": 30.608,
+   "end": 31.2,
+   "type": "word"
+  }
+ ],
+ "totalSeconds": 32.6,
+ "series": "GELD-CHECK",
+ "captionMap": {
+  "tausenddreihundertachtundsiebzig": "1.378",
+  "zweiundfünfzig": "52",
+  "zweihundertzwei": "202",
+  "eins": "1",
+  "ein": "1",
+  "zwei": "2",
+  "drei": "3"
+ },
+ "beats": [
+  {
+   "at": 0,
+   "type": "big",
+   "kicker": "Mit dieser Challenge",
+   "value": "+1.378 €",
+   "sub": "extra im nächsten Jahr",
+   "color": "green",
+   "mascot": "shock"
+  },
+  {
+   "at": 4.04,
+   "type": "calc",
+   "title": "52-Wochen-Challenge",
+   "rows": [
+    {
+     "label": "Woche 1",
+     "value": "1 €",
+     "at": 4.3
+    },
+    {
+     "label": "Woche 2",
+     "value": "2 €",
+     "at": 5.82
+    },
+    {
+     "label": "Woche 3",
+     "value": "3 €",
+     "at": 7.65
+    }
+   ]
+  },
+  {
+   "at": 8.87,
+   "type": "text",
+   "lines": [
+    "Klingt nach",
+    "nichts?"
+   ],
+   "highlight": "nichts?",
+   "mascot": "think"
+  },
+  {
+   "at": 10.16,
+   "type": "text",
+   "lines": [
+    "Aber das",
+    "summiert sich."
+   ],
+   "highlight": "summiert",
+   "color": "green"
+  },
+  {
+   "at": 11.39,
+   "type": "counter",
+   "kicker": "Nach 52 Wochen",
+   "from": 0,
+   "to": 1378,
+   "suffix": " €",
+   "color": "green",
+   "sub": "1 + 2 + 3 + … + 52",
+   "mascot": "happy"
+  },
+  {
+   "at": 15.05,
+   "type": "text",
+   "lines": [
+    "Der Haken:"
+   ],
+   "highlight": "Haken:",
+   "color": "red"
+  },
+  {
+   "at": 15.97,
+   "type": "big",
+   "kicker": "Allein im Dezember",
+   "value": "202 €",
+   "sub": "Woche 49 bis 52",
+   "color": "red",
+   "mascot": "shock"
+  },
+  {
+   "at": 19.18,
+   "type": "text",
+   "lines": [
+    "Genau zu",
+    "Weihnachten."
+   ],
+   "highlight": "Weihnachten.",
+   "color": "red"
+  },
+  {
+   "at": 20.8,
+   "type": "text",
+   "lines": [
+    "Mein Trick:",
+    "Dreh es um."
+   ],
+   "highlight": "Dreh es um.",
+   "mascot": "happy"
+  },
+  {
+   "at": 22.64,
+   "type": "big",
+   "kicker": "Woche 1 im Januar",
+   "value": "52 €",
+   "sub": "dann jede Woche 1 € weniger",
+   "color": "yellow"
+  },
+  {
+   "at": 26.24,
+   "type": "duel",
+   "title": "Dein Dezember",
+   "a": {
+    "label": "Normal",
+    "value": "202 €",
+    "amount": 202
+   },
+   "b": {
+    "label": "Umgedreht",
+    "value": "10 €",
+    "amount": 10
+   },
+   "winner": "b",
+   "mascot": "happy"
+  },
+  {
+   "at": 28.09,
+   "type": "cta",
+   "title": "Tabelle zum Abhaken",
+   "keyword": "GRATIS",
+   "sub": "Link im Profil"
+  }
+ ]
+}
