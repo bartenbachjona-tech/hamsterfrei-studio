@@ -3,7 +3,7 @@
 | # | Serie | Thema / Hook-Idee | Gratis-Tool/CTA | Status |
 |---|---|---|---|---|
 | r01 | SPAR-CHALLENGE | 52-Wochen-Challenge: 1.378 € extra, Dezember-Haken 202 €, Umdreh-Trick | hamsterfrei.de/52-wochen.html | gepostet 2026-12-04 (TikTok + YouTube geplant 18:00; Instagram offen – kein Browser mit IG @hamsterfrei angemeldet) |
-| 2 | FIXKOSTEN-FALLE #1 | Abos: Rechnung „kleine“ Monatsbeträge × 12 (Beispielwerte, keine Marken) – wie viele Abos hat der Durchschnitt? (Quelle suchen) | Abo-Check-Liste (neue Seite) | offen |
+| r02 | FIXKOSTEN-FALLE #1 | Abos: Rechnung „kleine“ Monatsbeträge × 12 (Beispielwerte, keine Marken) – wie viele Abos hat der Durchschnitt? (Quelle suchen) | Abo-Check-Liste (neue Seite) | fertig, Upload offen (out/reel02-abos.mp4) |
 | 3 | GELD-CHECK | Coffee to go vs. zuhause: Jahres- und 5-Jahres-Rechnung (Preis per Quelle belegen) | Haushaltsbuch | offen |
 | 4 | SPAR-CHALLENGE | 1-€-pro-Tag vs. 52-Wochen vs. 30-Tage-No-Spend: Duell, was bringt am meisten? | 52-wochen | offen |
 | 5 | GELD-CHECK | 50/30/20-Regel mit 2.000 € netto vorgerechnet | Budget-Rechner (neue Seite) | offen |

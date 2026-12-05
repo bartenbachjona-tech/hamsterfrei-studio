@@ -1,0 +1,650 @@
+{
+ "audio": "reels/r02/voice.mp3",
+ "words": [
+  {
+   "text": "[excited]",
+   "start": 0.0,
+   "end": 0.064,
+   "type": "word"
+  },
+  {
+   "text": "Deine",
+   "start": 0.069,
+   "end": 0.16,
+   "type": "word"
+  },
+  {
+   "text": "Abos:",
+   "start": 0.213,
+   "end": 0.88,
+   "type": "word"
+  },
+  {
+   "text": "fünfhundertvier",
+   "start": 0.92,
+   "end": 1.52,
+   "type": "word"
+  },
+  {
+   "text": "Euro",
+   "start": 1.584,
+   "end": 1.84,
+   "type": "word"
+  },
+  {
+   "text": "im",
+   "start": 1.867,
+   "end": 1.92,
+   "type": "word"
+  },
+  {
+   "text": "Jahr.",
+   "start": 1.968,
+   "end": 2.24,
+   "type": "word"
+  },
+  {
+   "text": "Und",
+   "start": 2.3,
+   "end": 2.48,
+   "type": "word"
+  },
+  {
+   "text": "die",
+   "start": 2.52,
+   "end": 2.64,
+   "type": "word"
+  },
+  {
+   "text": "Hälfte",
+   "start": 2.667,
+   "end": 2.88,
+   "type": "word"
+  },
+  {
+   "text": "davon",
+   "start": 2.92,
+   "end": 3.12,
+   "type": "word"
+  },
+  {
+   "text": "brauchst",
+   "start": 3.16,
+   "end": 3.44,
+   "type": "word"
+  },
+  {
+   "text": "du",
+   "start": 3.467,
+   "end": 3.52,
+   "type": "word"
+  },
+  {
+   "text": "nicht.",
+   "start": 3.56,
+   "end": 4.12,
+   "type": "word"
+  },
+  {
+   "text": "Streaming:",
+   "start": 4.156,
+   "end": 4.56,
+   "type": "word"
+  },
+  {
+   "text": "dreizehn",
+   "start": 4.62,
+   "end": 5.12,
+   "type": "word"
+  },
+  {
+   "text": "Euro.",
+   "start": 5.152,
+   "end": 5.36,
+   "type": "word"
+  },
+  {
+   "text": "Musik:",
+   "start": 5.44,
+   "end": 5.84,
+   "type": "word"
+  },
+  {
+   "text": "elf.",
+   "start": 5.92,
+   "end": 6.4,
+   "type": "word"
+  },
+  {
+   "text": "Fitness-App:",
+   "start": 6.44,
+   "end": 7.04,
+   "type": "word"
+  },
+  {
+   "text": "zehn.",
+   "start": 7.12,
+   "end": 7.52,
+   "type": "word"
+  },
+  {
+   "text": "Cloud:",
+   "start": 7.587,
+   "end": 8.0,
+   "type": "word"
+  },
+  {
+   "text": "fünf.",
+   "start": 8.04,
+   "end": 8.4,
+   "type": "word"
+  },
+  {
+   "text": "Spiele-Abo:",
+   "start": 8.446,
+   "end": 9.12,
+   "type": "word"
+  },
+  {
+   "text": "drei.",
+   "start": 9.168,
+   "end": 9.68,
+   "type": "word"
+  },
+  {
+   "text": "Zusammen:",
+   "start": 9.724,
+   "end": 10.24,
+   "type": "word"
+  },
+  {
+   "text": "zweiundvierzig",
+   "start": 10.272,
+   "end": 10.8,
+   "type": "word"
+  },
+  {
+   "text": "Euro",
+   "start": 10.864,
+   "end": 11.12,
+   "type": "word"
+  },
+  {
+   "text": "im",
+   "start": 11.147,
+   "end": 11.2,
+   "type": "word"
+  },
+  {
+   "text": "Monat.",
+   "start": 11.26,
+   "end": 11.76,
+   "type": "word"
+  },
+  {
+   "text": "Mal",
+   "start": 11.8,
+   "end": 11.92,
+   "type": "word"
+  },
+  {
+   "text": "zwölf:",
+   "start": 11.973,
+   "end": 12.48,
+   "type": "word"
+  },
+  {
+   "text": "fünfhundertvier.",
+   "start": 12.52,
+   "end": 13.32,
+   "type": "word"
+  },
+  {
+   "text": "Der",
+   "start": 13.37,
+   "end": 13.52,
+   "type": "word"
+  },
+  {
+   "text": "Haken:",
+   "start": 13.56,
+   "end": 14.0,
+   "type": "word"
+  },
+  {
+   "text": "Keins",
+   "start": 14.107,
+   "end": 14.48,
+   "type": "word"
+  },
+  {
+   "text": "davon",
+   "start": 14.52,
+   "end": 14.72,
+   "type": "word"
+  },
+  {
+   "text": "fühlt",
+   "start": 14.76,
+   "end": 14.96,
+   "type": "word"
+  },
+  {
+   "text": "sich",
+   "start": 14.992,
+   "end": 15.12,
+   "type": "word"
+  },
+  {
+   "text": "teuer",
+   "start": 15.147,
+   "end": 15.44,
+   "type": "word"
+  },
+  {
+   "text": "an.",
+   "start": 15.493,
+   "end": 15.68,
+   "type": "word"
+  },
+  {
+   "text": "Mein",
+   "start": 15.744,
+   "end": 16.0,
+   "type": "word"
+  },
+  {
+   "text": "Trick:",
+   "start": 16.04,
+   "end": 16.32,
+   "type": "word"
+  },
+  {
+   "text": "Rechne",
+   "start": 16.4,
+   "end": 16.8,
+   "type": "word"
+  },
+  {
+   "text": "jedes",
+   "start": 16.86,
+   "end": 17.12,
+   "type": "word"
+  },
+  {
+   "text": "Abo",
+   "start": 17.16,
+   "end": 17.36,
+   "type": "word"
+  },
+  {
+   "text": "aufs",
+   "start": 17.4,
+   "end": 17.6,
+   "type": "word"
+  },
+  {
+   "text": "Jahr.",
+   "start": 17.648,
+   "end": 17.92,
+   "type": "word"
+  },
+  {
+   "text": "Musik:",
+   "start": 18.0,
+   "end": 18.48,
+   "type": "word"
+  },
+  {
+   "text": "hundertzweiunddreißig",
+   "start": 18.52,
+   "end": 19.56,
+   "type": "word"
+  },
+  {
+   "text": "Euro.",
+   "start": 19.6,
+   "end": 19.92,
+   "type": "word"
+  },
+  {
+   "text": "Würdest",
+   "start": 19.96,
+   "end": 20.16,
+   "type": "word"
+  },
+  {
+   "text": "du",
+   "start": 20.213,
+   "end": 20.32,
+   "type": "word"
+  },
+  {
+   "text": "das",
+   "start": 20.34,
+   "end": 20.4,
+   "type": "word"
+  },
+  {
+   "text": "heute",
+   "start": 20.44,
+   "end": 20.64,
+   "type": "word"
+  },
+  {
+   "text": "auf",
+   "start": 20.68,
+   "end": 20.8,
+   "type": "word"
+  },
+  {
+   "text": "einmal",
+   "start": 20.846,
+   "end": 21.12,
+   "type": "word"
+  },
+  {
+   "text": "zahlen?",
+   "start": 21.2,
+   "end": 21.72,
+   "type": "word"
+  },
+  {
+   "text": "Nein?",
+   "start": 21.787,
+   "end": 22.24,
+   "type": "word"
+  },
+  {
+   "text": "Dann",
+   "start": 22.272,
+   "end": 22.4,
+   "type": "word"
+  },
+  {
+   "text": "weg",
+   "start": 22.46,
+   "end": 22.64,
+   "type": "word"
+  },
+  {
+   "text": "damit.",
+   "start": 22.707,
+   "end": 23.12,
+   "type": "word"
+  },
+  {
+   "text": "Musik",
+   "start": 23.187,
+   "end": 23.52,
+   "type": "word"
+  },
+  {
+   "text": "und",
+   "start": 23.54,
+   "end": 23.6,
+   "type": "word"
+  },
+  {
+   "text": "Fitness-App",
+   "start": 23.65,
+   "end": 24.16,
+   "type": "word"
+  },
+  {
+   "text": "raus:",
+   "start": 24.2,
+   "end": 24.64,
+   "type": "word"
+  },
+  {
+   "text": "Du",
+   "start": 24.693,
+   "end": 24.8,
+   "type": "word"
+  },
+  {
+   "text": "behältst",
+   "start": 24.84,
+   "end": 25.2,
+   "type": "word"
+  },
+  {
+   "text": "zweihundertzweiundfünfzig",
+   "start": 25.24,
+   "end": 26.4,
+   "type": "word"
+  },
+  {
+   "text": "Euro",
+   "start": 26.464,
+   "end": 26.72,
+   "type": "word"
+  },
+  {
+   "text": "im",
+   "start": 26.747,
+   "end": 26.8,
+   "type": "word"
+  },
+  {
+   "text": "Jahr.",
+   "start": 26.864,
+   "end": 27.32,
+   "type": "word"
+  },
+  {
+   "text": "Speicher",
+   "start": 27.37,
+   "end": 27.68,
+   "type": "word"
+  },
+  {
+   "text": "dir",
+   "start": 27.72,
+   "end": 27.84,
+   "type": "word"
+  },
+  {
+   "text": "das",
+   "start": 27.88,
+   "end": 28.0,
+   "type": "word"
+  },
+  {
+   "text": "für",
+   "start": 28.02,
+   "end": 28.08,
+   "type": "word"
+  },
+  {
+   "text": "deinen",
+   "start": 28.107,
+   "end": 28.32,
+   "type": "word"
+  },
+  {
+   "text": "Abo-Check",
+   "start": 28.4,
+   "end": 28.88,
+   "type": "word"
+  },
+  {
+   "text": "im",
+   "start": 28.907,
+   "end": 28.96,
+   "type": "word"
+  },
+  {
+   "text": "Januar.",
+   "start": 29.02,
+   "end": 29.52,
+   "type": "word"
+  }
+ ],
+ "totalSeconds": 30.92,
+ "series": "FIXKOSTEN-FALLE #1",
+ "captionMap": {
+  "fünfhundertvier": "504",
+  "dreizehn": "13",
+  "elf": "11",
+  "zehn": "10",
+  "fünf": "5",
+  "drei": "3",
+  "zweiundvierzig": "42",
+  "zwölf": "12",
+  "hundertzweiunddreißig": "132",
+  "zweihundertzweiundfünfzig": "252"
+ },
+ "beats": [
+  {
+   "at": 0,
+   "type": "big",
+   "kicker": "Deine Abos",
+   "value": "504 €",
+   "sub": "pro Jahr · Beispiel",
+   "color": "red",
+   "mascot": "shock"
+  },
+  {
+   "at": 2.52,
+   "type": "text",
+   "lines": [
+    "Die Hälfte",
+    "brauchst du nicht."
+   ],
+   "highlight": "Hälfte",
+   "color": "yellow",
+   "mascot": "think"
+  },
+  {
+   "at": 4.15,
+   "type": "calc",
+   "rows": [
+    {
+     "label": "Streaming",
+     "value": "13 €",
+     "at": 4.16
+    },
+    {
+     "label": "Musik",
+     "value": "11 €",
+     "at": 5.44
+    },
+    {
+     "label": "Fitness-App",
+     "value": "10 €",
+     "at": 6.44
+    },
+    {
+     "label": "Cloud",
+     "value": "5 €",
+     "at": 7.59
+    },
+    {
+     "label": "Spiele-Abo",
+     "value": "3 €",
+     "at": 8.45
+    }
+   ],
+   "total": {
+    "label": "Pro Monat",
+    "value": "42 €",
+    "at": 9.72
+   }
+  },
+  {
+   "at": 11.8,
+   "type": "counter",
+   "kicker": "× 12 Monate",
+   "from": 42,
+   "to": 504,
+   "suffix": " €",
+   "color": "red",
+   "sub": "pro Jahr",
+   "mascot": "shock"
+  },
+  {
+   "at": 13.37,
+   "type": "text",
+   "lines": [
+    "Der Haken:",
+    "Keins wirkt teuer."
+   ],
+   "highlight": "Haken:",
+   "color": "red",
+   "mascot": "think"
+  },
+  {
+   "at": 15.74,
+   "type": "text",
+   "lines": [
+    "Mein Trick:",
+    "Rechne aufs Jahr."
+   ],
+   "highlight": "aufs Jahr.",
+   "color": "green",
+   "mascot": "happy"
+  },
+  {
+   "at": 18.0,
+   "type": "big",
+   "kicker": "Musik × 12",
+   "value": "132 €",
+   "sub": "pro Jahr",
+   "color": "yellow"
+  },
+  {
+   "at": 19.96,
+   "type": "text",
+   "lines": [
+    "Heute auf einmal",
+    "zahlen?"
+   ],
+   "highlight": "zahlen?",
+   "mascot": "think"
+  },
+  {
+   "at": 21.79,
+   "type": "text",
+   "lines": [
+    "Nein?",
+    "Weg damit."
+   ],
+   "highlight": "Weg damit.",
+   "color": "red"
+  },
+  {
+   "at": 23.19,
+   "type": "duel",
+   "title": "Musik + Fitness raus",
+   "a": {
+    "label": "Vorher",
+    "value": "504 €",
+    "amount": 504
+   },
+   "b": {
+    "label": "Nachher",
+    "value": "252 €",
+    "amount": 252
+   },
+   "winner": "b"
+  },
+  {
+   "at": 24.69,
+   "type": "big",
+   "kicker": "Du behältst",
+   "value": "+252 €",
+   "sub": "jedes Jahr",
+   "color": "green",
+   "mascot": "happy"
+  },
+  {
+   "at": 27.37,
+   "type": "cta",
+   "title": "Speicher dir das",
+   "keyword": "ABO-CHECK",
+   "sub": "für Januar · Link im Profil"
+  }
+ ]
+}
