@@ -5,7 +5,7 @@
 | r01 | SPAR-CHALLENGE | 52-Wochen-Challenge: 1.378 € extra, Dezember-Haken 202 €, Umdreh-Trick | hamsterfrei.de/52-wochen.html | gepostet 2026-12-04 (TikTok + YouTube geplant 18:00; Instagram offen – kein Browser mit IG @hamsterfrei angemeldet) |
 | r02 | FIXKOSTEN-FALLE #1 | Abos: Rechnung „kleine“ Monatsbeträge × 12 (Beispielwerte, keine Marken) – wie viele Abos hat der Durchschnitt? (Quelle suchen) | Abo-Check-Liste (neue Seite) | gepostet 2026-12-05 (TikTok + YouTube geplant 18:00; Instagram offen – im Hamsterfrei-Chrome ist IG als klarplan.vorlagen angemeldet) |
 | 3 | GELD-CHECK | Coffee to go vs. zuhause: Jahres- und 5-Jahres-Rechnung (Preis per Quelle belegen) | Haushaltsbuch | offen |
-| r03 | SPAR-CHALLENGE | Duell 1 €/Tag (365 €) vs. Cent-Challenge (668 €) vs. 52 Wochen (1.378 €), Dezember-Haken, Woche-52-zuerst-Trick | 52-wochen | fertig, Upload offen (out/reel03-challenge-duell.mp4) |
+| r03 | SPAR-CHALLENGE | Duell 1 €/Tag (365 €) vs. Cent-Challenge (668 €) vs. 52 Wochen (1.378 €), Dezember-Haken, Woche-52-zuerst-Trick | 52-wochen | gepostet 2026-12-06 (TikTok + YouTube geplant 18:00; Instagram offen – im Hamsterfrei-Chrome ist IG als klarplan.vorlagen angemeldet) |
 | 5 | GELD-CHECK | 50/30/20-Regel mit 2.000 € netto vorgerechnet | Budget-Rechner (neue Seite) | offen |
 | 6 | FIXKOSTEN-FALLE #2 | Handyvertrag: Laufzeitvertrag vs. Prepaid über 24 Monate (Beispielrechnung, Preise belegen) | Abo-Check-Liste | offen |
 | 7 | GELD-CHECK | Notgroschen: wie viel ist genug? 3 vs. 6 Monatsausgaben vorgerechnet | Budget-Rechner | offen |
