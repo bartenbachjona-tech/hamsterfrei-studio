@@ -1,0 +1,553 @@
+{
+ "audio": "reels/r04/voice.mp3",
+ "words": [
+  {
+   "text": "[excited]",
+   "type": "word",
+   "start": 0,
+   "end": 0.064
+  },
+  {
+   "text": "Du",
+   "type": "word",
+   "start": 0.069,
+   "end": 0.08
+  },
+  {
+   "text": "hast",
+   "type": "word",
+   "start": 0.112,
+   "end": 0.24
+  },
+  {
+   "text": "zweitausend",
+   "type": "word",
+   "start": 0.28,
+   "end": 0.8
+  },
+  {
+   "text": "Euro",
+   "type": "word",
+   "start": 0.848,
+   "end": 1.04
+  },
+  {
+   "text": "netto?",
+   "type": "word",
+   "start": 1.08,
+   "end": 1.76
+  },
+  {
+   "text": "Sechshundert",
+   "type": "word",
+   "start": 1.813,
+   "end": 2.24
+  },
+  {
+   "text": "davon",
+   "type": "word",
+   "start": 2.293,
+   "end": 2.56
+  },
+  {
+   "text": "darfst",
+   "type": "word",
+   "start": 2.58,
+   "end": 2.8
+  },
+  {
+   "text": "du",
+   "type": "word",
+   "start": 2.827,
+   "end": 2.88
+  },
+  {
+   "text": "verprassen.",
+   "type": "word",
+   "start": 2.9,
+   "end": 3.6
+  },
+  {
+   "text": "Die",
+   "type": "word",
+   "start": 3.62,
+   "end": 3.68
+  },
+  {
+   "text": "Regel",
+   "type": "word",
+   "start": 3.733,
+   "end": 4
+  },
+  {
+   "text": "heißt:",
+   "type": "word",
+   "start": 4.064,
+   "end": 4.4
+  },
+  {
+   "text": "fünfzig,",
+   "type": "word",
+   "start": 4.5,
+   "end": 5.28
+  },
+  {
+   "text": "dreißig,",
+   "type": "word",
+   "start": 5.32,
+   "end": 5.92
+  },
+  {
+   "text": "zwanzig.",
+   "type": "word",
+   "start": 5.947,
+   "end": 6.88
+  },
+  {
+   "text": "Tausend",
+   "type": "word",
+   "start": 6.92,
+   "end": 7.2
+  },
+  {
+   "text": "fürs",
+   "type": "word",
+   "start": 7.24,
+   "end": 7.44
+  },
+  {
+   "text": "Nötige:",
+   "type": "word",
+   "start": 7.48,
+   "end": 7.92
+  },
+  {
+   "text": "Miete,",
+   "type": "word",
+   "start": 8.04,
+   "end": 8.72
+  },
+  {
+   "text": "Essen,",
+   "type": "word",
+   "start": 8.76,
+   "end": 9.2
+  },
+  {
+   "text": "Handy.",
+   "type": "word",
+   "start": 9.24,
+   "end": 9.68
+  },
+  {
+   "text": "Sechshundert",
+   "type": "word",
+   "start": 9.76,
+   "end": 10.24
+  },
+  {
+   "text": "für",
+   "type": "word",
+   "start": 10.28,
+   "end": 10.4
+  },
+  {
+   "text": "Spaß.",
+   "type": "word",
+   "start": 10.48,
+   "end": 11.04
+  },
+  {
+   "text": "Das",
+   "type": "word",
+   "start": 11.08,
+   "end": 11.2
+  },
+  {
+   "text": "sind",
+   "type": "word",
+   "start": 11.216,
+   "end": 11.28
+  },
+  {
+   "text": "zwanzig",
+   "type": "word",
+   "start": 11.333,
+   "end": 11.68
+  },
+  {
+   "text": "Euro.",
+   "type": "word",
+   "start": 11.76,
+   "end": 12.24
+  },
+  {
+   "text": "Jeden",
+   "type": "word",
+   "start": 12.32,
+   "end": 12.48
+  },
+  {
+   "text": "Tag.",
+   "type": "word",
+   "start": 12.58,
+   "end": 12.96
+  },
+  {
+   "text": "Vierhundert",
+   "type": "word",
+   "start": 13.16,
+   "end": 13.8
+  },
+  {
+   "text": "fürs",
+   "type": "word",
+   "start": 13.83,
+   "end": 14
+  },
+  {
+   "text": "Sparen.",
+   "type": "word",
+   "start": 14.027,
+   "end": 14.6
+  },
+  {
+   "text": "Der",
+   "type": "word",
+   "start": 14.65,
+   "end": 14.8
+  },
+  {
+   "text": "Haken:",
+   "type": "word",
+   "start": 14.84,
+   "end": 15.28
+  },
+  {
+   "text": "Wer",
+   "type": "word",
+   "start": 15.34,
+   "end": 15.52
+  },
+  {
+   "text": "am",
+   "type": "word",
+   "start": 15.547,
+   "end": 15.6
+  },
+  {
+   "text": "Monatsende",
+   "type": "word",
+   "start": 15.66,
+   "end": 16.16
+  },
+  {
+   "text": "spart,",
+   "type": "word",
+   "start": 16.213,
+   "end": 16.56
+  },
+  {
+   "text": "hat",
+   "type": "word",
+   "start": 16.6,
+   "end": 16.72
+  },
+  {
+   "text": "nichts",
+   "type": "word",
+   "start": 16.754,
+   "end": 16.96
+  },
+  {
+   "text": "übrig.",
+   "type": "word",
+   "start": 17.04,
+   "end": 17.52
+  },
+  {
+   "text": "Mein",
+   "type": "word",
+   "start": 17.584,
+   "end": 17.84
+  },
+  {
+   "text": "Trick:",
+   "type": "word",
+   "start": 17.893,
+   "end": 18.24
+  },
+  {
+   "text": "Dauerauftrag",
+   "type": "word",
+   "start": 18.36,
+   "end": 19.12
+  },
+  {
+   "text": "am",
+   "type": "word",
+   "start": 19.173,
+   "end": 19.28
+  },
+  {
+   "text": "Gehaltstag.",
+   "type": "word",
+   "start": 19.32,
+   "end": 20.16
+  },
+  {
+   "text": "Sparen",
+   "type": "word",
+   "start": 20.213,
+   "end": 20.56
+  },
+  {
+   "text": "zuerst,",
+   "type": "word",
+   "start": 20.613,
+   "end": 21.12
+  },
+  {
+   "text": "Spaß",
+   "type": "word",
+   "start": 21.18,
+   "end": 21.44
+  },
+  {
+   "text": "danach.",
+   "type": "word",
+   "start": 21.5,
+   "end": 22
+  },
+  {
+   "text": "Nach",
+   "type": "word",
+   "start": 22.08,
+   "end": 22.4
+  },
+  {
+   "text": "einem",
+   "type": "word",
+   "start": 22.44,
+   "end": 22.64
+  },
+  {
+   "text": "Jahr",
+   "type": "word",
+   "start": 22.688,
+   "end": 22.88
+  },
+  {
+   "text": "hast",
+   "type": "word",
+   "start": 22.912,
+   "end": 23.04
+  },
+  {
+   "text": "du",
+   "type": "word",
+   "start": 23.067,
+   "end": 23.12
+  },
+  {
+   "text": "viertausendachthundert",
+   "type": "word",
+   "start": 23.2,
+   "end": 24.16
+  },
+  {
+   "text": "Euro.",
+   "type": "word",
+   "start": 24.256,
+   "end": 24.84
+  },
+  {
+   "text": "Speicher",
+   "type": "word",
+   "start": 24.89,
+   "end": 25.28
+  },
+  {
+   "text": "dir",
+   "type": "word",
+   "start": 25.32,
+   "end": 25.44
+  },
+  {
+   "text": "das",
+   "type": "word",
+   "start": 25.48,
+   "end": 25.6
+  },
+  {
+   "text": "für",
+   "type": "word",
+   "start": 25.62,
+   "end": 25.68
+  },
+  {
+   "text": "deinen",
+   "type": "word",
+   "start": 25.707,
+   "end": 25.92
+  },
+  {
+   "text": "Januar-",
+   "type": "word",
+   "start": 25.98,
+   "end": 26.5
+  },
+  {
+   "text": "Kassensturz.",
+   "type": "word",
+   "start": 26.5,
+   "end": 27.2
+  }
+ ],
+ "totalSeconds": 28.65,
+ "series": "GELD-CHECK",
+ "captionMap": {
+  "zweitausend": "2.000",
+  "sechshundert": "600",
+  "fünfzig": "50",
+  "dreißig": "30",
+  "zwanzig": "20",
+  "tausend": "1.000",
+  "vierhundert": "400",
+  "einem": "1",
+  "viertausendachthundert": "4.800"
+ },
+ "beats": [
+  {
+   "at": 0,
+   "type": "big",
+   "kicker": "Bei 2.000 € netto",
+   "value": "600 €",
+   "sub": "darfst du verprassen.",
+   "color": "yellow",
+   "mascot": "happy"
+  },
+  {
+   "at": 1.81,
+   "type": "text",
+   "lines": [
+    "600 € zum",
+    "Verprassen?"
+   ],
+   "highlight": "Verprassen?",
+   "color": "yellow",
+   "mascot": "happy"
+  },
+  {
+   "at": 3.62,
+   "type": "text",
+   "lines": [
+    "Die Regel:",
+    "50 / 30 / 20"
+   ],
+   "highlight": "50 / 30 / 20"
+  },
+  {
+   "at": 6.92,
+   "type": "calc",
+   "title": "2.000 € netto",
+   "rows": [
+    {
+     "label": "50 % Nötiges",
+     "value": "1.000 €",
+     "at": 6.92
+    },
+    {
+     "label": "Miete & Co.",
+     "value": "",
+     "at": 8.04
+    },
+    {
+     "label": "30 % Spaß",
+     "value": "600 €",
+     "at": 9.76
+    }
+   ],
+   "mascot": "think"
+  },
+  {
+   "at": 11.33,
+   "type": "big",
+   "kicker": "Das sind",
+   "value": "20 €",
+   "sub": "jeden Tag. Nur für Spaß.",
+   "color": "yellow",
+   "mascot": "happy"
+  },
+  {
+   "at": 13.16,
+   "type": "big",
+   "kicker": "20 % fürs Sparen",
+   "value": "400 €",
+   "sub": "jeden Monat",
+   "color": "green"
+  },
+  {
+   "at": 14.65,
+   "type": "text",
+   "lines": [
+    "Der Haken:"
+   ],
+   "highlight": "Haken:",
+   "color": "red"
+  },
+  {
+   "at": 15.34,
+   "type": "big",
+   "kicker": "Sparen, was übrig bleibt?",
+   "value": "0 €",
+   "sub": "Monatsende = leer.",
+   "color": "red",
+   "mascot": "shock"
+  },
+  {
+   "at": 17.58,
+   "type": "text",
+   "lines": [
+    "Mein Trick:",
+    "Dauerauftrag am Gehaltstag"
+   ],
+   "highlight": "Dauerauftrag",
+   "mascot": "happy"
+  },
+  {
+   "at": 20.21,
+   "type": "duel",
+   "title": "Pro Monat gespart",
+   "a": {
+    "label": "Rest",
+    "value": "0 €",
+    "amount": 0
+   },
+   "b": {
+    "label": "Zuerst",
+    "value": "400 €",
+    "amount": 400
+   },
+   "winner": "b"
+  },
+  {
+   "at": 22.08,
+   "type": "counter",
+   "kicker": "Nach 1 Jahr",
+   "from": 0,
+   "to": 4800,
+   "suffix": " €",
+   "color": "green",
+   "sub": "400 € × 12 Monate",
+   "mascot": "happy"
+  },
+  {
+   "at": 24.89,
+   "type": "cta",
+   "title": "Für deinen Januar",
+   "keyword": "SPEICHERN",
+   "sub": "50/30/20-Kassensturz 🐹"
+  }
+ ]
+}

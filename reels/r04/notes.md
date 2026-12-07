@@ -1,0 +1,8 @@
+# r04 50/30/20-Regel mit 2.000 € netto (07.12.2026)
+Rechnung (Python geprüft): 2.000 € × 50/30/20 = 1.000 / 600 / 400 €; 600 € / 30 Tage = 20 €/Tag; 400 € × 12 = 4.800 €/Jahr. Regel: 50/30/20 nach Elizabeth Warren & Amelia Warren Tyagi, „All Your Worth“ (2005); Quellen u. a. https://experian.com/blogs/ask-experian/what-is-the-50-30-20-rule , https://www.blick.ch/life/geld/clever-geld-sparen-so-funktioniert-50-30-20-methode-id19931466.html (abgerufen 07.12.2026). Beispielgehalt, keine Anlageberatung.
+Skript-Kritiker (opus): R1 7/10/6/10/7/8/6/7 → Hook mit „du“, Regel getrennt gesprochen, Prozent-Sätze gekürzt, 20 €/Tag eigener Moment, Payoff mit „du“ → R2 9/10/8/10/9/9/8/8 bestanden (danach Wendung präzisiert: „Wer am Monatsende spart, hat nichts übrig.“).
+Stimme: ElevenLabs Flow nIE7FcBXKqRLFFWPwZEC, eleven_v3, 1 Take, 473 Credits, 27,2 s; Video 28,7 s.
+Video-Kritiker (opus, Referenz r01): R1 8/9/9/8/7/8 (duel-Labels klein, Hook-Beat 3,6 s, Miete-Lücke) → Hook geteilt, calc-Zeile „Miete & Co.“, duel Rest/Zuerst, 20 € gelb → R2 8/8/9/9/8/8 bestanden. Hinweis Manager: CTA-Standbild 3,8 s (Nachlauf 1,4 s widerspricht CTA ≤ 3 s), calc/CTA-Seitenrand ~50 px, duel-Einblendung wirkt blass.
+Gratis-Tool: keins passend → CTA „Speicher dir das“.
+Caption: 50/30/20-Regel: Bei 2.000 € netto darfst du 600 € verprassen 🐹 1.000 € fürs Nötige, 600 € für Spaß, 400 € fürs Sparen – per Dauerauftrag am Gehaltstag. Nach einem Jahr: 4.800 €. Speicher dir das für deinen Januar-Kassensturz. Gratis-Tools: Link im Profil. #geldsparen #budget #503020regel #finanzen #sparen
+YouTube-Titel: 50/30/20-Regel: So teilst du 2.000 € netto auf #shorts
