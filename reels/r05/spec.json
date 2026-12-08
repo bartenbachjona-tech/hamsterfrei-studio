@@ -1,0 +1,637 @@
+{
+ "audio": "reels/r05/voice.mp3",
+ "words": [
+  {
+   "text": "[curious]",
+   "type": "word",
+   "start": 0,
+   "end": 0.133
+  },
+  {
+   "text": "Sechshundertneunzig",
+   "type": "word",
+   "start": 0.142,
+   "end": 0.8
+  },
+  {
+   "text": "Euro",
+   "type": "word",
+   "start": 0.864,
+   "end": 1.12
+  },
+  {
+   "text": "im",
+   "type": "word",
+   "start": 1.173,
+   "end": 1.28
+  },
+  {
+   "text": "Jahr",
+   "type": "word",
+   "start": 1.312,
+   "end": 1.44
+  },
+  {
+   "text": "kostet",
+   "type": "word",
+   "start": 1.504,
+   "end": 1.84
+  },
+  {
+   "text": "dich",
+   "type": "word",
+   "start": 1.872,
+   "end": 2
+  },
+  {
+   "text": "dein",
+   "type": "word",
+   "start": 2.048,
+   "end": 2.24
+  },
+  {
+   "text": "Coffee",
+   "type": "word",
+   "start": 2.286,
+   "end": 2.56
+  },
+  {
+   "text": "to",
+   "type": "word",
+   "start": 2.613,
+   "end": 2.72
+  },
+  {
+   "text": "go.",
+   "type": "word",
+   "start": 2.827,
+   "end": 3.12
+  },
+  {
+   "text": "Ein",
+   "type": "word",
+   "start": 3.22,
+   "end": 3.52
+  },
+  {
+   "text": "Cappuccino:",
+   "type": "word",
+   "start": 3.56,
+   "end": 4.32
+  },
+  {
+   "text": "im",
+   "type": "word",
+   "start": 4.347,
+   "end": 4.4
+  },
+  {
+   "text": "Schnitt",
+   "type": "word",
+   "start": 4.432,
+   "end": 4.72
+  },
+  {
+   "text": "drei",
+   "type": "word",
+   "start": 4.768,
+   "end": 4.96
+  },
+  {
+   "text": "Euro",
+   "type": "word",
+   "start": 5.024,
+   "end": 5.28
+  },
+  {
+   "text": "vierzehn.",
+   "type": "word",
+   "start": 5.328,
+   "end": 6.16
+  },
+  {
+   "text": "Jeden",
+   "type": "word",
+   "start": 6.24,
+   "end": 6.4
+  },
+  {
+   "text": "Arbeitstag.",
+   "type": "word",
+   "start": 6.457,
+   "end": 7.2
+  },
+  {
+   "text": "Mal",
+   "type": "word",
+   "start": 7.28,
+   "end": 7.52
+  },
+  {
+   "text": "zweihundertzwanzig.",
+   "type": "word",
+   "start": 7.58,
+   "end": 8.64
+  },
+  {
+   "text": "Der",
+   "type": "word",
+   "start": 8.74,
+   "end": 9.04
+  },
+  {
+   "text": "Haken:",
+   "type": "word",
+   "start": 9.08,
+   "end": 9.52
+  },
+  {
+   "text": "Du",
+   "type": "word",
+   "start": 9.627,
+   "end": 9.84
+  },
+  {
+   "text": "zahlst",
+   "type": "word",
+   "start": 9.888,
+   "end": 10.24
+  },
+  {
+   "text": "nie",
+   "type": "word",
+   "start": 10.3,
+   "end": 10.48
+  },
+  {
+   "text": "sechshundertneunzig",
+   "type": "word",
+   "start": 10.507,
+   "end": 11.2
+  },
+  {
+   "text": "Euro",
+   "type": "word",
+   "start": 11.264,
+   "end": 11.52
+  },
+  {
+   "text": "auf",
+   "type": "word",
+   "start": 11.56,
+   "end": 11.68
+  },
+  {
+   "text": "einmal.",
+   "type": "word",
+   "start": 11.749,
+   "end": 12.161
+  },
+  {
+   "text": "Nur",
+   "type": "word",
+   "start": 12.26,
+   "end": 12.56
+  },
+  {
+   "text": "drei",
+   "type": "word",
+   "start": 12.624,
+   "end": 12.88
+  },
+  {
+   "text": "Euro.",
+   "type": "word",
+   "start": 12.976,
+   "end": 13.56
+  },
+  {
+   "text": "Darum",
+   "type": "word",
+   "start": 13.61,
+   "end": 13.84
+  },
+  {
+   "text": "merkst",
+   "type": "word",
+   "start": 13.872,
+   "end": 14.08
+  },
+  {
+   "text": "du",
+   "type": "word",
+   "start": 14.133,
+   "end": 14.24
+  },
+  {
+   "text": "es",
+   "type": "word",
+   "start": 14.267,
+   "end": 14.32
+  },
+  {
+   "text": "nicht.",
+   "type": "word",
+   "start": 14.387,
+   "end": 14.8
+  },
+  {
+   "text": "Zuhause",
+   "type": "word",
+   "start": 14.92,
+   "end": 15.44
+  },
+  {
+   "text": "kostet",
+   "type": "word",
+   "start": 15.488,
+   "end": 15.76
+  },
+  {
+   "text": "fast",
+   "type": "word",
+   "start": 15.808,
+   "end": 16
+  },
+  {
+   "text": "dieselbe",
+   "type": "word",
+   "start": 16.046,
+   "end": 16.4
+  },
+  {
+   "text": "Tasse",
+   "type": "word",
+   "start": 16.44,
+   "end": 16.72
+  },
+  {
+   "text": "rund",
+   "type": "word",
+   "start": 16.768,
+   "end": 16.96
+  },
+  {
+   "text": "dreißig",
+   "type": "word",
+   "start": 17.02,
+   "end": 17.44
+  },
+  {
+   "text": "Cent.",
+   "type": "word",
+   "start": 17.52,
+   "end": 18.08
+  },
+  {
+   "text": "Mein",
+   "type": "word",
+   "start": 18.128,
+   "end": 18.32
+  },
+  {
+   "text": "Trick:",
+   "type": "word",
+   "start": 18.373,
+   "end": 18.72
+  },
+  {
+   "text": "Vier",
+   "type": "word",
+   "start": 18.88,
+   "end": 19.12
+  },
+  {
+   "text": "Tage",
+   "type": "word",
+   "start": 19.184,
+   "end": 19.44
+  },
+  {
+   "text": "Thermobecher.",
+   "type": "word",
+   "start": 19.493,
+   "end": 20.36
+  },
+  {
+   "text": "Freitags",
+   "type": "word",
+   "start": 20.41,
+   "end": 20.88
+  },
+  {
+   "text": "Café",
+   "type": "word",
+   "start": 20.96,
+   "end": 21.28
+  },
+  {
+   "text": "als",
+   "type": "word",
+   "start": 21.32,
+   "end": 21.44
+  },
+  {
+   "text": "Belohnung.",
+   "type": "word",
+   "start": 21.48,
+   "end": 22.08
+  },
+  {
+   "text": "So",
+   "type": "word",
+   "start": 22.213,
+   "end": 22.48
+  },
+  {
+   "text": "sparst",
+   "type": "word",
+   "start": 22.528,
+   "end": 22.8
+  },
+  {
+   "text": "du",
+   "type": "word",
+   "start": 22.827,
+   "end": 22.88
+  },
+  {
+   "text": "trotzdem",
+   "type": "word",
+   "start": 22.933,
+   "end": 23.36
+  },
+  {
+   "text": "fast",
+   "type": "word",
+   "start": 23.408,
+   "end": 23.6
+  },
+  {
+   "text": "fünfhundert",
+   "type": "word",
+   "start": 23.66,
+   "end": 24.24
+  },
+  {
+   "text": "Euro",
+   "type": "word",
+   "start": 24.272,
+   "end": 24.4
+  },
+  {
+   "text": "im",
+   "type": "word",
+   "start": 24.453,
+   "end": 24.56
+  },
+  {
+   "text": "Jahr.",
+   "type": "word",
+   "start": 24.608,
+   "end": 24.88
+  },
+  {
+   "text": "In",
+   "type": "word",
+   "start": 25.013,
+   "end": 25.28
+  },
+  {
+   "text": "fünf",
+   "type": "word",
+   "start": 25.34,
+   "end": 25.6
+  },
+  {
+   "text": "Jahren",
+   "type": "word",
+   "start": 25.634,
+   "end": 25.84
+  },
+  {
+   "text": "fast",
+   "type": "word",
+   "start": 25.904,
+   "end": 26.16
+  },
+  {
+   "text": "zweitausendfünfhundert.",
+   "type": "word",
+   "start": 26.2,
+   "end": 27.76
+  },
+  {
+   "text": "Pack",
+   "type": "word",
+   "start": 27.792,
+   "end": 27.92
+  },
+  {
+   "text": "das",
+   "type": "word",
+   "start": 27.96,
+   "end": 28.08
+  },
+  {
+   "text": "in",
+   "type": "word",
+   "start": 28.107,
+   "end": 28.16
+  },
+  {
+   "text": "die",
+   "type": "word",
+   "start": 28.2,
+   "end": 28.32
+  },
+  {
+   "text": "Zweiundfünfzig-Wochen-Challenge.",
+   "type": "word",
+   "start": 28.36,
+   "end": 30.04
+  },
+  {
+   "text": "Gratis-Tabelle:",
+   "type": "word",
+   "start": 30.08,
+   "end": 30.92
+  },
+  {
+   "text": "Link",
+   "type": "word",
+   "start": 30.96,
+   "end": 31.12
+  },
+  {
+   "text": "im",
+   "type": "word",
+   "start": 31.173,
+   "end": 31.28
+  },
+  {
+   "text": "Profil.",
+   "type": "word",
+   "start": 31.328,
+   "end": 31.84
+  }
+ ],
+ "totalSeconds": 33.27,
+ "series": "GELD-CHECK",
+ "captionMap": {
+  "sechshundertneunzig": "690",
+  "drei": "3",
+  "vierzehn": "14",
+  "zweihundertzwanzig": "220",
+  "dreißig": "30",
+  "vier": "4",
+  "fünfhundert": "500",
+  "fünf": "5",
+  "zweitausendfünfhundert": "2.500",
+  "zweiundfünfzig-wochen-challenge": "52-Wochen"
+ },
+ "beats": [
+  {
+   "at": 0,
+   "type": "big",
+   "kicker": "Dein Coffee to go",
+   "value": "690 €",
+   "sub": "im Jahr.",
+   "color": "red",
+   "mascot": "shock"
+  },
+  {
+   "at": 3.22,
+   "type": "calc",
+   "title": "Coffee to go",
+   "rows": [
+    {
+     "label": "Ø Cappuccino",
+     "value": "3,14 €",
+     "at": 3.56
+    },
+    {
+     "label": "Arbeitstage",
+     "value": "× 220",
+     "at": 6.24
+    },
+    {
+     "label": "Pro Jahr",
+     "value": "690,80 €",
+     "at": 7.58
+    }
+   ],
+   "mascot": "think"
+  },
+  {
+   "at": 8.74,
+   "type": "text",
+   "lines": [
+    "Der Haken:"
+   ],
+   "highlight": "Haken:",
+   "color": "red"
+  },
+  {
+   "at": 9.63,
+   "type": "big",
+   "kicker": "Du zahlst nie",
+   "value": "690 €",
+   "sub": "auf einmal.",
+   "color": "red"
+  },
+  {
+   "at": 12.26,
+   "type": "big",
+   "kicker": "Nur",
+   "value": "3 €",
+   "sub": "pro Becher.",
+   "color": "yellow"
+  },
+  {
+   "at": 13.61,
+   "type": "text",
+   "lines": [
+    "Darum merkst",
+    "du es nicht."
+   ],
+   "highlight": "nicht.",
+   "color": "red",
+   "mascot": "shock"
+  },
+  {
+   "at": 14.92,
+   "type": "duel",
+   "title": "Pro Tasse",
+   "a": {
+    "label": "To go",
+    "value": "3,14 €",
+    "amount": 314
+   },
+   "b": {
+    "label": "Zuhause",
+    "value": "0,30 €",
+    "amount": 30
+   },
+   "winner": "b"
+  },
+  {
+   "at": 18.13,
+   "type": "text",
+   "lines": [
+    "Mein Trick:",
+    "4 Tage Thermobecher"
+   ],
+   "highlight": "Thermobecher",
+   "mascot": "happy"
+  },
+  {
+   "at": 20.41,
+   "type": "text",
+   "lines": [
+    "Freitags:",
+    "Café als Belohnung"
+   ],
+   "highlight": "Belohnung",
+   "color": "green",
+   "mascot": "happy"
+  },
+  {
+   "at": 22.21,
+   "type": "counter",
+   "kicker": "Gespart pro Jahr: fast",
+   "from": 0,
+   "to": 500,
+   "suffix": " €",
+   "color": "green",
+   "sub": "176 Tage × 2,84 €",
+   "mascot": "happy"
+  },
+  {
+   "at": 25.01,
+   "type": "big",
+   "kicker": "In 5 Jahren fast",
+   "value": "2.500 €",
+   "sub": "nur mit Thermobecher.",
+   "color": "green",
+   "mascot": "happy"
+  },
+  {
+   "at": 27.79,
+   "type": "text",
+   "lines": [
+    "Pack das in die",
+    "52-Wochen-Challenge"
+   ],
+   "highlight": "52-Wochen-Challenge",
+   "color": "green"
+  },
+  {
+   "at": 30.08,
+   "type": "cta",
+   "title": "Tabelle zum Abhaken",
+   "keyword": "GRATIS",
+   "sub": "Link im Profil"
+  }
+ ]
+}
