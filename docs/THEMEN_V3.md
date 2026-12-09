@@ -7,6 +7,7 @@
 | r05 | GELD-CHECK | Coffee to go: 3,14 € × 220 = 690 €/Jahr, Trick 4 Tage Thermobecher + Freitag Café = fast 500 €/Jahr | 52-wochen | gepostet 2026-12-08 (TikTok + YouTube geplant 18:00; Instagram offen – im Hamsterfrei-Chrome ist IG als klarplan.vorlagen angemeldet) |
 | r03 | SPAR-CHALLENGE | Duell 1 €/Tag (365 €) vs. Cent-Challenge (668 €) vs. 52 Wochen (1.378 €), Dezember-Haken, Woche-52-zuerst-Trick | 52-wochen | gepostet 2026-12-06 (TikTok + YouTube geplant 18:00; Instagram offen – im Hamsterfrei-Chrome ist IG als klarplan.vorlagen angemeldet) |
 | r04 | GELD-CHECK | 50/30/20-Regel mit 2.000 € netto vorgerechnet (600 € Spaß = 20 €/Tag, Dauerauftrag-Trick, 4.800 €/Jahr) | Budget-Rechner (neue Seite; bis dahin „Speicher dir das“) | gepostet 2026-12-07 (TikTok + YouTube geplant 18:00; Instagram offen – im Hamsterfrei-Chrome ist IG als klarplan.vorlagen angemeldet) |
+| r06 | GELD-CHECK | Weihnachtsgeschenke 262 € (HDE 2026), 7er-Gruppe 1.680 €, Wichteln-Trick 40 € statt 240 € = 200 € | 52-wochen | fertig, Upload offen |
 | 6 | FIXKOSTEN-FALLE #2 | Handyvertrag: Laufzeitvertrag vs. Prepaid über 24 Monate (Beispielrechnung, Preise belegen) | Abo-Check-Liste | offen |
 | 7 | GELD-CHECK | Notgroschen: wie viel ist genug? 3 vs. 6 Monatsausgaben vorgerechnet | Budget-Rechner | offen |
 | 8 | GEWOHNHEIT | 21 Tage reichen nicht: was Studien zur Gewohnheitsbildung sagen (Quelle prüfen, z. B. Lally 2009, ~66 Tage) | Habit Tracker | offen |

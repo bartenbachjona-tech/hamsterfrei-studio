@@ -1,0 +1,691 @@
+{
+ "audio": "reels/r06/voice.mp3",
+ "words": [
+  {
+   "text": "[curious]",
+   "type": "word",
+   "start": 0.0,
+   "end": 0.17
+  },
+  {
+   "text": "Zweihundertzweiundsechzig",
+   "type": "word",
+   "start": 0.182,
+   "end": 1.018
+  },
+  {
+   "text": "Euro",
+   "type": "word",
+   "start": 1.076,
+   "end": 1.309
+  },
+  {
+   "text": "für",
+   "type": "word",
+   "start": 1.345,
+   "end": 1.455
+  },
+  {
+   "text": "deine",
+   "type": "word",
+   "start": 1.479,
+   "end": 1.6
+  },
+  {
+   "text": "Geschenke?",
+   "type": "word",
+   "start": 1.636,
+   "end": 2.291
+  },
+  {
+   "text": "So",
+   "type": "word",
+   "start": 2.375,
+   "end": 2.545
+  },
+  {
+   "text": "viel",
+   "type": "word",
+   "start": 2.589,
+   "end": 2.764
+  },
+  {
+   "text": "planen",
+   "type": "word",
+   "start": 2.807,
+   "end": 3.055
+  },
+  {
+   "text": "die",
+   "type": "word",
+   "start": 3.073,
+   "end": 3.127
+  },
+  {
+   "text": "Deutschen",
+   "type": "word",
+   "start": 3.152,
+   "end": 3.418
+  },
+  {
+   "text": "im",
+   "type": "word",
+   "start": 3.443,
+   "end": 3.491
+  },
+  {
+   "text": "Schnitt.",
+   "type": "word",
+   "start": 3.52,
+   "end": 3.855
+  },
+  {
+   "text": "Du",
+   "type": "word",
+   "start": 4.0,
+   "end": 4.291
+  },
+  {
+   "text": "schaffst",
+   "type": "word",
+   "start": 4.327,
+   "end": 4.582
+  },
+  {
+   "text": "es",
+   "type": "word",
+   "start": 4.606,
+   "end": 4.655
+  },
+  {
+   "text": "mit",
+   "type": "word",
+   "start": 4.691,
+   "end": 4.8
+  },
+  {
+   "text": "vierzig.",
+   "type": "word",
+   "start": 4.844,
+   "end": 5.673
+  },
+  {
+   "text": "Sechs",
+   "type": "word",
+   "start": 5.721,
+   "end": 5.891
+  },
+  {
+   "text": "Leute,",
+   "type": "word",
+   "start": 5.939,
+   "end": 6.4
+  },
+  {
+   "text": "je",
+   "type": "word",
+   "start": 6.448,
+   "end": 6.545
+  },
+  {
+   "text": "vierzig",
+   "type": "word",
+   "start": 6.589,
+   "end": 6.836
+  },
+  {
+   "text": "Euro:",
+   "type": "word",
+   "start": 6.909,
+   "end": 7.418
+  },
+  {
+   "text": "schon",
+   "type": "word",
+   "start": 7.455,
+   "end": 7.636
+  },
+  {
+   "text": "zweihundertvierzig.",
+   "type": "word",
+   "start": 7.673,
+   "end": 8.655
+  },
+  {
+   "text": "Der",
+   "type": "word",
+   "start": 8.782,
+   "end": 9.164
+  },
+  {
+   "text": "Haken:",
+   "type": "word",
+   "start": 9.2,
+   "end": 9.818
+  },
+  {
+   "text": "Die",
+   "type": "word",
+   "start": 9.873,
+   "end": 10.036
+  },
+  {
+   "text": "anderen",
+   "type": "word",
+   "start": 10.082,
+   "end": 10.4
+  },
+  {
+   "text": "sechs",
+   "type": "word",
+   "start": 10.425,
+   "end": 10.545
+  },
+  {
+   "text": "machen",
+   "type": "word",
+   "start": 10.576,
+   "end": 10.764
+  },
+  {
+   "text": "es",
+   "type": "word",
+   "start": 10.812,
+   "end": 10.909
+  },
+  {
+   "text": "genauso.",
+   "type": "word",
+   "start": 10.964,
+   "end": 11.782
+  },
+  {
+   "text": "Zusammen",
+   "type": "word",
+   "start": 11.822,
+   "end": 12.145
+  },
+  {
+   "text": "kauft",
+   "type": "word",
+   "start": 12.182,
+   "end": 12.436
+  },
+  {
+   "text": "ihr",
+   "type": "word",
+   "start": 12.473,
+   "end": 12.582
+  },
+  {
+   "text": "für",
+   "type": "word",
+   "start": 12.618,
+   "end": 12.727
+  },
+  {
+   "text": "sechzehnhundertachtzig",
+   "type": "word",
+   "start": 12.775,
+   "end": 13.745
+  },
+  {
+   "text": "Euro.",
+   "type": "word",
+   "start": 13.833,
+   "end": 14.255
+  },
+  {
+   "text": "Mein",
+   "type": "word",
+   "start": 14.356,
+   "end": 14.764
+  },
+  {
+   "text": "Trick:",
+   "type": "word",
+   "start": 14.825,
+   "end": 15.345
+  },
+  {
+   "text": "Wichteln.",
+   "type": "word",
+   "start": 15.382,
+   "end": 16.073
+  },
+  {
+   "text": "Jeder",
+   "type": "word",
+   "start": 16.182,
+   "end": 16.436
+  },
+  {
+   "text": "zieht",
+   "type": "word",
+   "start": 16.473,
+   "end": 16.655
+  },
+  {
+   "text": "einen",
+   "type": "word",
+   "start": 16.691,
+   "end": 16.873
+  },
+  {
+   "text": "Namen,",
+   "type": "word",
+   "start": 16.934,
+   "end": 17.382
+  },
+  {
+   "text": "kauft",
+   "type": "word",
+   "start": 17.418,
+   "end": 17.673
+  },
+  {
+   "text": "ein",
+   "type": "word",
+   "start": 17.691,
+   "end": 17.745
+  },
+  {
+   "text": "Geschenk",
+   "type": "word",
+   "start": 17.782,
+   "end": 18.036
+  },
+  {
+   "text": "für",
+   "type": "word",
+   "start": 18.073,
+   "end": 18.182
+  },
+  {
+   "text": "vierzig",
+   "type": "word",
+   "start": 18.211,
+   "end": 18.473
+  },
+  {
+   "text": "Euro.",
+   "type": "word",
+   "start": 18.56,
+   "end": 19.091
+  },
+  {
+   "text": "Du",
+   "type": "word",
+   "start": 19.152,
+   "end": 19.273
+  },
+  {
+   "text": "zahlst",
+   "type": "word",
+   "start": 19.316,
+   "end": 19.564
+  },
+  {
+   "text": "vierzig",
+   "type": "word",
+   "start": 19.607,
+   "end": 19.927
+  },
+  {
+   "text": "statt",
+   "type": "word",
+   "start": 19.975,
+   "end": 20.218
+  },
+  {
+   "text": "zweihundertvierzig.",
+   "type": "word",
+   "start": 20.273,
+   "end": 21.527
+  },
+  {
+   "text": "Zweihundert",
+   "type": "word",
+   "start": 21.564,
+   "end": 21.964
+  },
+  {
+   "text": "Euro",
+   "type": "word",
+   "start": 22.036,
+   "end": 22.327
+  },
+  {
+   "text": "bleiben",
+   "type": "word",
+   "start": 22.364,
+   "end": 22.618
+  },
+  {
+   "text": "bei",
+   "type": "word",
+   "start": 22.655,
+   "end": 22.764
+  },
+  {
+   "text": "dir.",
+   "type": "word",
+   "start": 22.836,
+   "end": 23.309
+  },
+  {
+   "text": "Und",
+   "type": "word",
+   "start": 23.373,
+   "end": 23.564
+  },
+  {
+   "text": "keiner",
+   "type": "word",
+   "start": 23.636,
+   "end": 23.927
+  },
+  {
+   "text": "geht",
+   "type": "word",
+   "start": 23.956,
+   "end": 24.073
+  },
+  {
+   "text": "leer",
+   "type": "word",
+   "start": 24.116,
+   "end": 24.291
+  },
+  {
+   "text": "aus.",
+   "type": "word",
+   "start": 24.364,
+   "end": 24.8
+  },
+  {
+   "text": "Schlag",
+   "type": "word",
+   "start": 24.855,
+   "end": 25.164
+  },
+  {
+   "text": "es",
+   "type": "word",
+   "start": 25.212,
+   "end": 25.309
+  },
+  {
+   "text": "heute",
+   "type": "word",
+   "start": 25.345,
+   "end": 25.527
+  },
+  {
+   "text": "in",
+   "type": "word",
+   "start": 25.552,
+   "end": 25.6
+  },
+  {
+   "text": "der",
+   "type": "word",
+   "start": 25.618,
+   "end": 25.673
+  },
+  {
+   "text": "Familiengruppe",
+   "type": "word",
+   "start": 25.727,
+   "end": 26.327
+  },
+  {
+   "text": "vor.",
+   "type": "word",
+   "start": 26.4,
+   "end": 26.764
+  },
+  {
+   "text": "Die",
+   "type": "word",
+   "start": 26.836,
+   "end": 27.055
+  },
+  {
+   "text": "zweihundert",
+   "type": "word",
+   "start": 27.109,
+   "end": 27.564
+  },
+  {
+   "text": "Euro?",
+   "type": "word",
+   "start": 27.636,
+   "end": 28.291
+  },
+  {
+   "text": "Starte",
+   "type": "word",
+   "start": 28.339,
+   "end": 28.655
+  },
+  {
+   "text": "damit",
+   "type": "word",
+   "start": 28.691,
+   "end": 28.873
+  },
+  {
+   "text": "die",
+   "type": "word",
+   "start": 28.909,
+   "end": 29.018
+  },
+  {
+   "text": "Zweiundfünfzig-Wochen-Challenge.",
+   "type": "word",
+   "start": 29.127,
+   "end": 30.618
+  },
+  {
+   "text": "Gratis-Tabelle:",
+   "type": "word",
+   "start": 30.701,
+   "end": 31.855
+  },
+  {
+   "text": "Link",
+   "type": "word",
+   "start": 31.898,
+   "end": 32.073
+  },
+  {
+   "text": "im",
+   "type": "word",
+   "start": 32.097,
+   "end": 32.145
+  },
+  {
+   "text": "Profil.",
+   "type": "word",
+   "start": 32.204,
+   "end": 32.727
+  }
+ ],
+ "totalSeconds": 34.18,
+ "series": "GELD-CHECK",
+ "captionMap": {
+  "zweihundertzweiundsechzig": "262",
+  "vierzig": "40",
+  "sechs": "6",
+  "zweihundertvierzig": "240",
+  "sechzehnhundertachtzig": "1.680",
+  "zweihundert": "200",
+  "zweiundfünfzig-wochen-challenge": "52-Wochen"
+ },
+ "beats": [
+  {
+   "at": 0,
+   "type": "big",
+   "kicker": "Für deine Geschenke",
+   "value": "262 €",
+   "sub": "im Schnitt.",
+   "color": "red",
+   "mascot": "shock"
+  },
+  {
+   "at": 2.37,
+   "type": "text",
+   "lines": [
+    "So viel planen",
+    "die Deutschen."
+   ],
+   "highlight": "Deutschen.",
+   "color": "yellow",
+   "mascot": "think"
+  },
+  {
+   "at": 4.0,
+   "type": "big",
+   "kicker": "Du schaffst es mit",
+   "value": "40 €",
+   "color": "green",
+   "mascot": "happy"
+  },
+  {
+   "at": 5.72,
+   "type": "calc",
+   "title": "Normal schenken",
+   "rows": [
+    {
+     "label": "6 Leute",
+     "value": "× 40 €",
+     "at": 5.72
+    }
+   ],
+   "total": {
+    "label": "Du zahlst",
+    "value": "240 €",
+    "color": "red",
+    "at": 7.67
+   },
+   "mascot": "think"
+  },
+  {
+   "at": 8.78,
+   "type": "text",
+   "lines": [
+    "Der Haken:"
+   ],
+   "highlight": "Haken:",
+   "color": "red"
+  },
+  {
+   "at": 9.87,
+   "type": "text",
+   "lines": [
+    "Die anderen 6",
+    "machen es genauso."
+   ],
+   "highlight": "genauso.",
+   "color": "red"
+  },
+  {
+   "at": 11.82,
+   "type": "counter",
+   "kicker": "Zusammen kauft ihr für",
+   "from": 0,
+   "to": 1680,
+   "suffix": " €",
+   "color": "red",
+   "sub": "7 Leute × 240 €",
+   "mascot": "shock"
+  },
+  {
+   "at": 14.35,
+   "type": "text",
+   "lines": [
+    "Mein Trick:",
+    "Wichteln"
+   ],
+   "highlight": "Wichteln",
+   "color": "green",
+   "mascot": "happy"
+  },
+  {
+   "at": 16.18,
+   "type": "text",
+   "lines": [
+    "1 Name ziehen,",
+    "Limit: 40 €"
+   ],
+   "highlight": "40 €",
+   "color": "green",
+   "mascot": "happy"
+  },
+  {
+   "at": 19.15,
+   "type": "duel",
+   "title": "Du zahlst",
+   "a": {
+    "label": "Ohne Wichteln",
+    "value": "240 €",
+    "amount": 240
+   },
+   "b": {
+    "label": "Wichteln",
+    "value": "40 €",
+    "amount": 40
+   },
+   "winner": "b"
+  },
+  {
+   "at": 21.56,
+   "type": "big",
+   "kicker": "Bleiben bei dir",
+   "value": "200 €",
+   "sub": "und keiner geht leer aus.",
+   "color": "green",
+   "mascot": "happy"
+  },
+  {
+   "at": 24.85,
+   "type": "text",
+   "lines": [
+    "Heute in die",
+    "Familiengruppe!"
+   ],
+   "highlight": "Familiengruppe!",
+   "color": "yellow",
+   "mascot": "happy"
+  },
+  {
+   "at": 26.84,
+   "type": "text",
+   "lines": [
+    "Die 200 €?"
+   ],
+   "highlight": "200 €?",
+   "color": "green",
+   "mascot": "think"
+  },
+  {
+   "at": 28.34,
+   "type": "text",
+   "lines": [
+    "Starte damit die",
+    "52-Wochen-Challenge"
+   ],
+   "highlight": "52-Wochen-Challenge",
+   "color": "green",
+   "mascot": "happy"
+  },
+  {
+   "at": 30.7,
+   "type": "cta",
+   "title": "Tabelle zum Abhaken",
+   "keyword": "GRATIS",
+   "sub": "Link im Profil"
+  }
+ ]
+}

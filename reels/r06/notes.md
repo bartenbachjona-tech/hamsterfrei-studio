@@ -1,0 +1,9 @@
+# r06 Wichteln statt 6 Geschenke (09.12.2026)
+Quelle: Ø 262 € geplante Ausgaben für Weihnachtsgeschenke pro Person 2026 (Vorjahr 263 €; 24 % wollen weniger ausgeben), HDE-Konsumbarometer/Umfrage, veröffentlicht 03.11.2026 (Institut je nach Bericht Handelsblatt Research Institute bzw. YouGov, > 2.000 Befragte). https://www.ihk.de/hannover/hauptnavigation/branchen/handel/aktuell-handel/weihnachtsgeschaeft-2026-7249626 · https://www.echo24.de/welt/was-die-deutschen-dieses-jahr-fuer-weihnachtsgeschenke-im-schnitt-ausgeben-und-wo-sie-damit-landen-zr-94573224.html · https://fashionunited.de/nachrichten/einzelhandel/verbraucher-innen-schauen-bei-weihnachtsgeschenken-auf-den-preis/2026110369207 (abgerufen 09.12.2026)
+Rechnung (Python, Beispiel): 6 Leute × 40 € = 240 €; Gruppe aus 7 Personen, jede beschenkt 6: 7 × 240 = 1.680 €; Wichteln: 1 Geschenk à 40 € → 240 − 40 = 200 € gespart.
+Skript-Kritiker (opus): R1 7/7/6/10/8/7/8/9 (Hook ohne Konflikt, Januar-Rechnung unehrlich) → Gruppenrechnung als Wendung; R2 7/6/8/10/9/8/9/9 (kein „du“ in Satz 1, 6→7 Personen-Fehler) → beide Minimal-Änderungen übernommen („deine Geschenke“, „anderen sechs … 1.680“), Kritiker: danach alle ≥ 8.
+Stimme: ElevenLabs Flow sByL6wBy0rrTQEBPJ1Zo, eleven_v3, 1 Take, 621 Credits, 36,0 s → atempo 1,1 → 32,8 s; Video 34,2 s.
+Video-Kritiker (opus, Referenz r01): R1 9/9/9/9/9/9 bestanden (vorher selbst: „1 Geschenk für 40 €“ brach um → „Limit: 40 €“).
+Gratis-Tool: hamsterfrei.de/52-wochen.html
+Caption: Weihnachtsgeschenke: 262 € plant man im Schnitt (HDE-Umfrage 2026). Mein Trick: Wichteln. Jeder zieht einen Namen, ein Geschenk für 40 € – du sparst 200 € und keiner geht leer aus. Gratis-Tabelle für die 52-Wochen-Challenge: Link im Profil. #geldsparen #weihnachtsgeschenke #wichteln #sparen #finanzen
+YouTube-Titel: Weihnachtsgeschenke: 200 € sparen mit Wichteln (262 € im Schnitt) #shorts
