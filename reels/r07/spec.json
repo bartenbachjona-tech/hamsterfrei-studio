@@ -1,0 +1,641 @@
+{
+ "audio": "reels/r07/voice.mp3",
+ "words": [
+  {
+   "text": "[curious]",
+   "type": "word",
+   "start": 0,
+   "end": 0
+  },
+  {
+   "text": "Dreizehnhundert",
+   "type": "word",
+   "start": 0.018,
+   "end": 0.825
+  },
+  {
+   "text": "Euro,",
+   "type": "word",
+   "start": 0.868,
+   "end": 1.032
+  },
+  {
+   "text": "morgen",
+   "type": "word",
+   "start": 1.057,
+   "end": 1.337
+  },
+  {
+   "text": "fällig",
+   "type": "word",
+   "start": 1.367,
+   "end": 1.539
+  },
+  {
+   "text": "–",
+   "type": "word",
+   "start": 1.564,
+   "end": 1.6
+  },
+  {
+   "text": "kannst",
+   "type": "word",
+   "start": 1.636,
+   "end": 1.897
+  },
+  {
+   "text": "du",
+   "type": "word",
+   "start": 1.955,
+   "end": 2.071
+  },
+  {
+   "text": "das",
+   "type": "word",
+   "start": 2.361,
+   "end": 2.535
+  },
+  {
+   "text": "zahlen?",
+   "type": "word",
+   "start": 2.593,
+   "end": 2.87
+  },
+  {
+   "text": "Fast",
+   "type": "word",
+   "start": 2.91,
+   "end": 3.046
+  },
+  {
+   "text": "jeder",
+   "type": "word",
+   "start": 3.078,
+   "end": 3.23
+  },
+  {
+   "text": "Dritte",
+   "type": "word",
+   "start": 3.27,
+   "end": 3.51
+  },
+  {
+   "text": "in",
+   "type": "word",
+   "start": 3.55,
+   "end": 3.63
+  },
+  {
+   "text": "Deutschland",
+   "type": "word",
+   "start": 3.67,
+   "end": 4.07
+  },
+  {
+   "text": "kann",
+   "type": "word",
+   "start": 4.123,
+   "end": 4.61
+  },
+  {
+   "text": "es",
+   "type": "word",
+   "start": 4.67,
+   "end": 4.79
+  },
+  {
+   "text": "nicht.",
+   "type": "word",
+   "start": 4.83,
+   "end": 5.046
+  },
+  {
+   "text": "Waschmaschine",
+   "type": "word",
+   "start": 5.094,
+   "end": 5.814
+  },
+  {
+   "text": "kaputt,",
+   "type": "word",
+   "start": 5.862,
+   "end": 6.31
+  },
+  {
+   "text": "Werkstatt,",
+   "type": "word",
+   "start": 6.39,
+   "end": 7.003
+  },
+  {
+   "text": "Nachzahlung:",
+   "type": "word",
+   "start": 7.03,
+   "end": 7.937
+  },
+  {
+   "text": "Sowas",
+   "type": "word",
+   "start": 7.99,
+   "end": 8.19
+  },
+  {
+   "text": "kommt",
+   "type": "word",
+   "start": 8.23,
+   "end": 8.63
+  },
+  {
+   "text": "immer.",
+   "type": "word",
+   "start": 8.67,
+   "end": 8.95
+  },
+  {
+   "text": "Die",
+   "type": "word",
+   "start": 8.982,
+   "end": 9.078
+  },
+  {
+   "text": "Verbraucherzentrale",
+   "type": "word",
+   "start": 9.11,
+   "end": 10.47
+  },
+  {
+   "text": "rät:",
+   "type": "word",
+   "start": 10.55,
+   "end": 10.774
+  },
+  {
+   "text": "zwei",
+   "type": "word",
+   "start": 10.806,
+   "end": 10.99
+  },
+  {
+   "text": "bis",
+   "type": "word",
+   "start": 11.05,
+   "end": 11.217
+  },
+  {
+   "text": "drei",
+   "type": "word",
+   "start": 11.27,
+   "end": 11.47
+  },
+  {
+   "text": "Monatsgehälter",
+   "type": "word",
+   "start": 11.51,
+   "end": 12.203
+  },
+  {
+   "text": "als",
+   "type": "word",
+   "start": 12.23,
+   "end": 12.35
+  },
+  {
+   "text": "Notgroschen.",
+   "type": "word",
+   "start": 12.39,
+   "end": 13.43
+  },
+  {
+   "text": "Der",
+   "type": "word",
+   "start": 13.49,
+   "end": 13.67
+  },
+  {
+   "text": "Haken:",
+   "type": "word",
+   "start": 13.73,
+   "end": 14.05
+  },
+  {
+   "text": "Die",
+   "type": "word",
+   "start": 14.11,
+   "end": 14.283
+  },
+  {
+   "text": "Summe",
+   "type": "word",
+   "start": 14.337,
+   "end": 14.774
+  },
+  {
+   "text": "ist",
+   "type": "word",
+   "start": 14.87,
+   "end": 14.982
+  },
+  {
+   "text": "so",
+   "type": "word",
+   "start": 14.998,
+   "end": 15.03
+  },
+  {
+   "text": "groß,",
+   "type": "word",
+   "start": 15.094,
+   "end": 15.39
+  },
+  {
+   "text": "dass",
+   "type": "word",
+   "start": 15.43,
+   "end": 15.59
+  },
+  {
+   "text": "kaum",
+   "type": "word",
+   "start": 15.67,
+   "end": 15.937
+  },
+  {
+   "text": "einer",
+   "type": "word",
+   "start": 15.963,
+   "end": 16.486
+  },
+  {
+   "text": "anfängt.",
+   "type": "word",
+   "start": 16.534,
+   "end": 16.95
+  },
+  {
+   "text": "Mein",
+   "type": "word",
+   "start": 17.19,
+   "end": 17.382
+  },
+  {
+   "text": "Trick:",
+   "type": "word",
+   "start": 17.43,
+   "end": 17.59
+  },
+  {
+   "text": "Fang",
+   "type": "word",
+   "start": 17.63,
+   "end": 17.83
+  },
+  {
+   "text": "mit",
+   "type": "word",
+   "start": 17.87,
+   "end": 17.963
+  },
+  {
+   "text": "dreizehnhundert",
+   "type": "word",
+   "start": 18.017,
+   "end": 19.05
+  },
+  {
+   "text": "an.",
+   "type": "word",
+   "start": 19.11,
+   "end": 19.217
+  },
+  {
+   "text": "Fünfundzwanzig",
+   "type": "word",
+   "start": 19.243,
+   "end": 19.883
+  },
+  {
+   "text": "Euro",
+   "type": "word",
+   "start": 19.95,
+   "end": 20.31
+  },
+  {
+   "text": "pro",
+   "type": "word",
+   "start": 20.35,
+   "end": 20.47
+  },
+  {
+   "text": "Woche,",
+   "type": "word",
+   "start": 20.51,
+   "end": 20.87
+  },
+  {
+   "text": "per",
+   "type": "word",
+   "start": 20.91,
+   "end": 21.07
+  },
+  {
+   "text": "Dauerauftrag",
+   "type": "word",
+   "start": 21.13,
+   "end": 21.69
+  },
+  {
+   "text": "aufs",
+   "type": "word",
+   "start": 21.75,
+   "end": 22.07
+  },
+  {
+   "text": "Extrakonto.",
+   "type": "word",
+   "start": 22.31,
+   "end": 22.99
+  },
+  {
+   "text": "Zweiundfünfzig",
+   "type": "word",
+   "start": 23.03,
+   "end": 23.704
+  },
+  {
+   "text": "Wochen",
+   "type": "word",
+   "start": 23.773,
+   "end": 24.39
+  },
+  {
+   "text": "später:",
+   "type": "word",
+   "start": 24.443,
+   "end": 24.843
+  },
+  {
+   "text": "genau",
+   "type": "word",
+   "start": 24.897,
+   "end": 25.137
+  },
+  {
+   "text": "dreizehnhundert",
+   "type": "word",
+   "start": 25.163,
+   "end": 26.198
+  },
+  {
+   "text": "Euro.",
+   "type": "word",
+   "start": 26.246,
+   "end": 26.497
+  },
+  {
+   "text": "Die",
+   "type": "word",
+   "start": 26.55,
+   "end": 26.63
+  },
+  {
+   "text": "nächste",
+   "type": "word",
+   "start": 26.71,
+   "end": 27.19
+  },
+  {
+   "text": "Rechnung?",
+   "type": "word",
+   "start": 27.35,
+   "end": 27.99
+  },
+  {
+   "text": "Kein",
+   "type": "word",
+   "start": 28.054,
+   "end": 28.31
+  },
+  {
+   "text": "Drama",
+   "type": "word",
+   "start": 28.51,
+   "end": 28.742
+  },
+  {
+   "text": "mehr.",
+   "type": "word",
+   "start": 28.774,
+   "end": 28.95
+  },
+  {
+   "text": "Speicher",
+   "type": "word",
+   "start": 28.99,
+   "end": 29.25
+  },
+  {
+   "text": "dir",
+   "type": "word",
+   "start": 29.27,
+   "end": 29.35
+  },
+  {
+   "text": "das",
+   "type": "word",
+   "start": 29.39,
+   "end": 29.51
+  },
+  {
+   "text": "für",
+   "type": "word",
+   "start": 29.55,
+   "end": 29.67
+  },
+  {
+   "text": "deinen",
+   "type": "word",
+   "start": 29.71,
+   "end": 30.03
+  },
+  {
+   "text": "Start",
+   "type": "word",
+   "start": 30.09,
+   "end": 30.35
+  },
+  {
+   "text": "im",
+   "type": "word",
+   "start": 30.35,
+   "end": 30.45
+  },
+  {
+   "text": "Januar.",
+   "type": "word",
+   "start": 30.45,
+   "end": 31.12
+  }
+ ],
+ "totalSeconds": 32.72,
+ "series": "GELD-CHECK",
+ "captionMap": {
+  "dreizehnhundert": "1.300",
+  "fünfundzwanzig": "25",
+  "zweiundfünfzig": "52",
+  "zwei": "2",
+  "drei": "3"
+ },
+ "beats": [
+  {
+   "at": 0,
+   "type": "big",
+   "kicker": "Morgen fällig:",
+   "value": "1.300 €",
+   "sub": "Kannst du das zahlen?",
+   "color": "red",
+   "mascot": "shock"
+  },
+  {
+   "at": 2.9,
+   "type": "counter",
+   "kicker": "Fast jeder Dritte kann es nicht",
+   "from": 0,
+   "to": 31.9,
+   "decimals": 1,
+   "suffix": " %",
+   "sub": "Destatis, 2025",
+   "color": "red",
+   "mascot": "shock"
+  },
+  {
+   "at": 5.09,
+   "type": "text",
+   "lines": [
+    "Waschmaschine",
+    "kaputt?"
+   ],
+   "highlight": "kaputt?",
+   "color": "red",
+   "mascot": "think"
+  },
+  {
+   "at": 6.39,
+   "type": "text",
+   "lines": [
+    "Werkstatt?",
+    "Nachzahlung?"
+   ],
+   "highlight": "Nachzahlung?",
+   "color": "red",
+   "mascot": "think"
+  },
+  {
+   "at": 7.99,
+   "type": "text",
+   "lines": [
+    "Sowas kommt",
+    "immer."
+   ],
+   "highlight": "immer.",
+   "color": "yellow",
+   "mascot": "think"
+  },
+  {
+   "at": 9.0,
+   "type": "text",
+   "lines": [
+    "Die Verbraucher-",
+    "zentrale rät:"
+   ],
+   "highlight": "rät:",
+   "color": "yellow"
+  },
+  {
+   "at": 10.8,
+   "type": "big",
+   "kicker": "Notgroschen",
+   "value": "2–3",
+   "sub": "Monatsgehälter",
+   "color": "yellow",
+   "mascot": "think"
+  },
+  {
+   "at": 13.49,
+   "type": "text",
+   "lines": [
+    "Der Haken:"
+   ],
+   "highlight": "Haken:",
+   "color": "red"
+  },
+  {
+   "at": 14.3,
+   "type": "text",
+   "lines": [
+    "So groß, dass",
+    "kaum einer anfängt."
+   ],
+   "highlight": "anfängt.",
+   "color": "red",
+   "mascot": "shock"
+  },
+  {
+   "at": 17.19,
+   "type": "text",
+   "lines": [
+    "Mein Trick:",
+    "Fang mit 1.300 € an."
+   ],
+   "highlight": "1.300 €",
+   "color": "green",
+   "mascot": "happy"
+  },
+  {
+   "at": 19.24,
+   "type": "calc",
+   "title": "Aufs Extrakonto",
+   "rows": [
+    {
+     "label": "Pro Woche",
+     "value": "25 €",
+     "at": 19.24
+    },
+    {
+     "label": "Dauerauftrag",
+     "value": "✓",
+     "at": 21.13
+    },
+    {
+     "label": "Wochen",
+     "value": "× 52",
+     "at": 23.03
+    }
+   ],
+   "total": {
+    "label": "1 Jahr",
+    "value": "1.300 €",
+    "color": "green",
+    "at": 25.16
+   },
+   "mascot": "none"
+  },
+  {
+   "at": 26.55,
+   "type": "text",
+   "lines": [
+    "Nächste Rechnung?",
+    "Kein Drama."
+   ],
+   "highlight": "Kein Drama.",
+   "color": "green",
+   "mascot": "happy"
+  },
+  {
+   "at": 28.95,
+   "type": "cta",
+   "title": "Notgroschen-Start im Januar",
+   "keyword": "SPEICHERN",
+   "sub": "Gratis-Tools: Link im Profil"
+  }
+ ]
+}

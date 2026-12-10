@@ -9,7 +9,7 @@
 | r04 | GELD-CHECK | 50/30/20-Regel mit 2.000 € netto vorgerechnet (600 € Spaß = 20 €/Tag, Dauerauftrag-Trick, 4.800 €/Jahr) | Budget-Rechner (neue Seite; bis dahin „Speicher dir das“) | gepostet 2026-12-07 (TikTok + YouTube geplant 18:00; Instagram offen – im Hamsterfrei-Chrome ist IG als klarplan.vorlagen angemeldet) |
 | r06 | GELD-CHECK | Weihnachtsgeschenke 262 € (HDE 2026), 7er-Gruppe 1.680 €, Wichteln-Trick 40 € statt 240 € = 200 € | 52-wochen | gepostet 2026-12-09 (TikTok + YouTube geplant 18:00; Instagram offen – im Hamsterfrei-Chrome ist IG als klarplan.vorlagen angemeldet) |
 | 6 | FIXKOSTEN-FALLE #2 | Handyvertrag: Laufzeitvertrag vs. Prepaid über 24 Monate (Beispielrechnung, Preise belegen) | Abo-Check-Liste | offen |
-| 7 | GELD-CHECK | Notgroschen: wie viel ist genug? 3 vs. 6 Monatsausgaben vorgerechnet | Budget-Rechner | offen |
+| r07 | GELD-CHECK | Notgroschen: 1.300 € unerwartet – fast jeder Dritte kann es nicht (Destatis 2025), VZ 2–3 Monatsgehälter, Trick 25 €/Woche Dauerauftrag = 1.300 € | Speicher dir das | fertig, Upload offen (out/reel07-notgroschen.mp4) |
 | 8 | GEWOHNHEIT | 21 Tage reichen nicht: was Studien zur Gewohnheitsbildung sagen (Quelle prüfen, z. B. Lally 2009, ~66 Tage) | Habit Tracker | offen |
 | 9 | GELD-CHECK | Lifestyle-Inflation: Gehaltserhöhung 200 € – wohin sie verschwindet | Haushaltsbuch | offen |
 | 10 | FIXKOSTEN-FALLE #3 | Kündigungsfristen: seit 2022 nach Mindestlaufzeit monatlich kündbar (Gesetz für faire Verbraucherverträge prüfen) | Abo-Check-Liste | offen |
