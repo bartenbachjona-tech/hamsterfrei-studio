@@ -1,0 +1,10 @@
+# r08 Fixkosten-Falle #2: Abo verlängert – Kündigungsbutton (11.12.2026)
+Quellen:
+- Verbraucherzentrale „Gesetz für fairere Verträge: mehr Schutz bei Kosten und Laufzeiten“ (Stand 22.10.2026): Verträge ab 1.3.2022 (z. B. Streaming, Zeitschriften): stillschweigende Verlängerung nur auf unbestimmte Zeit, Kündigungsfrist höchstens 1 Monat; Verträge vor 1.3.2022: alte Regelung (Verlängerung bis zu 1 Jahr); Kündigungsbutton bis 1.7.2022, ohne Login, gilt auch für ältere Verträge; Versicherungen u. a. ausgenommen; TK seit 1.12.2021. https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/gesetz-fuer-fairere-vertraege-mehr-schutz-bei-kosten-und-laufzeiten-55274 (abgerufen 11.12.2026)
+- Bundesregierung „Faire Verbraucherverträge“ (30.05.2022, Archiv): Beispiele Fitnessstudios/Zeitungs-Abos; alte Regel bis 1 Jahr Verlängerung, bis 3 Monate Frist; fehlt Button → jederzeit ohne Frist kündbar. https://www.bundesregierung.de/breg-de/service/archiv-bundesregierung/faire-verbrauchervertraege-1829172 (abgerufen 11.12.2026)
+Rechnung (Python): Beispiel 30 €/Monat × 12 = 360 €.
+Skript-Kritiker (opus): R1 7/7/8/6/8/5/6/7 → Fassung des Kritikers + Button-Eingrenzung → R2 8/9/8/8/8/8/8/8 bestanden (+ Satz zusammengezogen, 83 Wörter).
+Stimme: ElevenLabs Flow mI7RmIv6AORDGtc28dmy, eleven_v3, 1 Take, 300 Credits, 34,3 s → atempo 1,1 → 31,3 s (Zeitstempel /1,1; per Stille-Erkennung geprüft, Abweichung ≤ 0,2 s). Video 32,0 s.
+Video-Kritiker (opus, Referenz r01): R1 9/9/7/8/7/7 (calc zu kurz, CTA 3,6 s, zu viele Textbeats) → calc verlängert, „Pflicht“ als big, totalSeconds 32,0, Summenzeile „1 Jahr“ → R2 9/9/8/8/8/8 bestanden.
+Caption: Fitnessstudio-Abo vergessen zu kündigen? Früher hieß das: ein Jahr verlängert, 360 €. Seit März 2022 sind neue Verträge nach der Mindestlaufzeit monatlich kündbar. Ältere nicht – mein Trick: Kündigungsbutton auf der Website suchen. Fehlt er, darfst du fristlos kündigen. Speicher dir das für deinen Abo-Check im Januar. Gratis-Tools: Link im Profil. Keine Rechtsberatung. #kündigung #abo #geldsparen #fixkosten #verbraucherrecht
+YouTube-Titel: Abo kündigen: Kündigungsbutton & monatlich kündbar seit 2022 #shorts

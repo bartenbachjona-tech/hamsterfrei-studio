@@ -1,0 +1,684 @@
+{
+ "audio": "reels/r08/voice.mp3",
+ "words": [
+  {
+   "text": "[curious]",
+   "type": "word",
+   "start": 0.0,
+   "end": 0.17
+  },
+  {
+   "text": "Dreihundertsechzig",
+   "type": "word",
+   "start": 0.182,
+   "end": 0.8
+  },
+  {
+   "text": "Euro",
+   "type": "word",
+   "start": 0.873,
+   "end": 1.164
+  },
+  {
+   "text": "fürs",
+   "type": "word",
+   "start": 1.218,
+   "end": 1.527
+  },
+  {
+   "text": "Fitnessstudio,",
+   "type": "word",
+   "start": 1.545,
+   "end": 2.036
+  },
+  {
+   "text": "in",
+   "type": "word",
+   "start": 2.061,
+   "end": 2.109
+  },
+  {
+   "text": "das",
+   "type": "word",
+   "start": 2.145,
+   "end": 2.255
+  },
+  {
+   "text": "du",
+   "type": "word",
+   "start": 2.279,
+   "end": 2.327
+  },
+  {
+   "text": "nie",
+   "type": "word",
+   "start": 2.364,
+   "end": 2.473
+  },
+  {
+   "text": "gehst?",
+   "type": "word",
+   "start": 2.527,
+   "end": 3.091
+  },
+  {
+   "text": "Früher",
+   "type": "word",
+   "start": 3.175,
+   "end": 3.564
+  },
+  {
+   "text": "Alltag:",
+   "type": "word",
+   "start": 3.6,
+   "end": 4.0
+  },
+  {
+   "text": "Kündigung",
+   "type": "word",
+   "start": 4.109,
+   "end": 4.509
+  },
+  {
+   "text": "verpasst,",
+   "type": "word",
+   "start": 4.564,
+   "end": 5.164
+  },
+  {
+   "text": "ein",
+   "type": "word",
+   "start": 5.218,
+   "end": 5.382
+  },
+  {
+   "text": "Jahr",
+   "type": "word",
+   "start": 5.425,
+   "end": 5.6
+  },
+  {
+   "text": "verlängert.",
+   "type": "word",
+   "start": 5.636,
+   "end": 6.291
+  },
+  {
+   "text": "Dreißig",
+   "type": "word",
+   "start": 6.336,
+   "end": 6.764
+  },
+  {
+   "text": "Euro",
+   "type": "word",
+   "start": 6.793,
+   "end": 6.909
+  },
+  {
+   "text": "mal",
+   "type": "word",
+   "start": 6.945,
+   "end": 7.055
+  },
+  {
+   "text": "zwölf.",
+   "type": "word",
+   "start": 7.127,
+   "end": 7.564
+  },
+  {
+   "text": "Für",
+   "type": "word",
+   "start": 7.655,
+   "end": 7.927
+  },
+  {
+   "text": "Verträge",
+   "type": "word",
+   "start": 7.964,
+   "end": 8.364
+  },
+  {
+   "text": "ab",
+   "type": "word",
+   "start": 8.412,
+   "end": 8.509
+  },
+  {
+   "text": "März",
+   "type": "word",
+   "start": 8.545,
+   "end": 8.8
+  },
+  {
+   "text": "zweitausendzweiundzwanzig",
+   "type": "word",
+   "start": 8.855,
+   "end": 10.218
+  },
+  {
+   "text": "gilt:",
+   "type": "word",
+   "start": 10.255,
+   "end": 10.764
+  },
+  {
+   "text": "nach",
+   "type": "word",
+   "start": 10.807,
+   "end": 10.982
+  },
+  {
+   "text": "der",
+   "type": "word",
+   "start": 11.018,
+   "end": 11.127
+  },
+  {
+   "text": "Mindestlaufzeit",
+   "type": "word",
+   "start": 11.164,
+   "end": 11.927
+  },
+  {
+   "text": "monatlich",
+   "type": "word",
+   "start": 12.0,
+   "end": 12.436
+  },
+  {
+   "text": "kündbar.",
+   "type": "word",
+   "start": 12.473,
+   "end": 13.018
+  },
+  {
+   "text": "Der",
+   "type": "word",
+   "start": 13.091,
+   "end": 13.309
+  },
+  {
+   "text": "Haken:",
+   "type": "word",
+   "start": 13.382,
+   "end": 13.891
+  },
+  {
+   "text": "Ältere",
+   "type": "word",
+   "start": 14.073,
+   "end": 14.545
+  },
+  {
+   "text": "Verträge",
+   "type": "word",
+   "start": 14.582,
+   "end": 14.982
+  },
+  {
+   "text": "verlängern",
+   "type": "word",
+   "start": 15.018,
+   "end": 15.345
+  },
+  {
+   "text": "sich",
+   "type": "word",
+   "start": 15.389,
+   "end": 15.564
+  },
+  {
+   "text": "weiter",
+   "type": "word",
+   "start": 15.605,
+   "end": 15.855
+  },
+  {
+   "text": "um",
+   "type": "word",
+   "start": 15.903,
+   "end": 16.0
+  },
+  {
+   "text": "bis",
+   "type": "word",
+   "start": 16.073,
+   "end": 16.291
+  },
+  {
+   "text": "zu",
+   "type": "word",
+   "start": 16.339,
+   "end": 16.436
+  },
+  {
+   "text": "ein",
+   "type": "word",
+   "start": 16.491,
+   "end": 16.655
+  },
+  {
+   "text": "Jahr.",
+   "type": "word",
+   "start": 16.713,
+   "end": 17.2
+  },
+  {
+   "text": "Mein",
+   "type": "word",
+   "start": 17.251,
+   "end": 17.455
+  },
+  {
+   "text": "Trick:",
+   "type": "word",
+   "start": 17.503,
+   "end": 17.964
+  },
+  {
+   "text": "Such",
+   "type": "word",
+   "start": 18.007,
+   "end": 18.182
+  },
+  {
+   "text": "auf",
+   "type": "word",
+   "start": 18.218,
+   "end": 18.327
+  },
+  {
+   "text": "der",
+   "type": "word",
+   "start": 18.345,
+   "end": 18.4
+  },
+  {
+   "text": "Website",
+   "type": "word",
+   "start": 18.455,
+   "end": 18.836
+  },
+  {
+   "text": "den",
+   "type": "word",
+   "start": 18.873,
+   "end": 18.982
+  },
+  {
+   "text": "Kündigungsbutton.",
+   "type": "word",
+   "start": 19.018,
+   "end": 19.927
+  },
+  {
+   "text": "Wo",
+   "type": "word",
+   "start": 20.048,
+   "end": 20.291
+  },
+  {
+   "text": "du",
+   "type": "word",
+   "start": 20.339,
+   "end": 20.436
+  },
+  {
+   "text": "online",
+   "type": "word",
+   "start": 20.478,
+   "end": 20.727
+  },
+  {
+   "text": "abschließt,",
+   "type": "word",
+   "start": 20.782,
+   "end": 21.309
+  },
+  {
+   "text": "ist",
+   "type": "word",
+   "start": 21.327,
+   "end": 21.382
+  },
+  {
+   "text": "er",
+   "type": "word",
+   "start": 21.43,
+   "end": 21.527
+  },
+  {
+   "text": "Pflicht",
+   "type": "word",
+   "start": 21.575,
+   "end": 21.964
+  },
+  {
+   "text": "auch",
+   "type": "word",
+   "start": 22.138,
+   "end": 22.255
+  },
+  {
+   "text": "bei",
+   "type": "word",
+   "start": 22.309,
+   "end": 22.473
+  },
+  {
+   "text": "Altverträgen.",
+   "type": "word",
+   "start": 22.527,
+   "end": 23.273
+  },
+  {
+   "text": "Fehlt",
+   "type": "word",
+   "start": 23.418,
+   "end": 23.782
+  },
+  {
+   "text": "er,",
+   "type": "word",
+   "start": 23.83,
+   "end": 24.0
+  },
+  {
+   "text": "darfst",
+   "type": "word",
+   "start": 24.036,
+   "end": 24.291
+  },
+  {
+   "text": "du",
+   "type": "word",
+   "start": 24.315,
+   "end": 24.364
+  },
+  {
+   "text": "fristlos",
+   "type": "word",
+   "start": 24.412,
+   "end": 24.873
+  },
+  {
+   "text": "kündigen.",
+   "type": "word",
+   "start": 24.909,
+   "end": 25.455
+  },
+  {
+   "text": "Rechtzeitig",
+   "type": "word",
+   "start": 25.552,
+   "end": 26.182
+  },
+  {
+   "text": "geklickt,",
+   "type": "word",
+   "start": 26.218,
+   "end": 26.691
+  },
+  {
+   "text": "und",
+   "type": "word",
+   "start": 26.727,
+   "end": 26.836
+  },
+  {
+   "text": "die",
+   "type": "word",
+   "start": 26.855,
+   "end": 26.909
+  },
+  {
+   "text": "dreihundertsechzig",
+   "type": "word",
+   "start": 26.964,
+   "end": 27.709
+  },
+  {
+   "text": "Euro",
+   "type": "word",
+   "start": 27.782,
+   "end": 28.073
+  },
+  {
+   "text": "bleiben",
+   "type": "word",
+   "start": 28.109,
+   "end": 28.364
+  },
+  {
+   "text": "bei",
+   "type": "word",
+   "start": 28.4,
+   "end": 28.509
+  },
+  {
+   "text": "dir.",
+   "type": "word",
+   "start": 28.582,
+   "end": 28.945
+  },
+  {
+   "text": "Speicher",
+   "type": "word",
+   "start": 29.036,
+   "end": 29.527
+  },
+  {
+   "text": "dir",
+   "type": "word",
+   "start": 29.545,
+   "end": 29.6
+  },
+  {
+   "text": "das",
+   "type": "word",
+   "start": 29.655,
+   "end": 29.818
+  },
+  {
+   "text": "für",
+   "type": "word",
+   "start": 29.836,
+   "end": 29.891
+  },
+  {
+   "text": "deinen",
+   "type": "word",
+   "start": 29.939,
+   "end": 30.109
+  },
+  {
+   "text": "Abo-Check",
+   "type": "word",
+   "start": 30.182,
+   "end": 30.618
+  },
+  {
+   "text": "im",
+   "type": "word",
+   "start": 30.643,
+   "end": 30.691
+  },
+  {
+   "text": "Januar.",
+   "type": "word",
+   "start": 30.745,
+   "end": 31.2
+  }
+ ],
+ "totalSeconds": 32.0,
+ "series": "FIXKOSTEN-FALLE #2",
+ "captionMap": {
+  "dreihundertsechzig": "360",
+  "dreißig": "30",
+  "zwölf": "12",
+  "zweitausendzweiundzwanzig": "2022",
+  "ein": "1"
+ },
+ "beats": [
+  {
+   "at": 0,
+   "type": "big",
+   "kicker": "Fitness-Abo, nie genutzt:",
+   "value": "360 €",
+   "sub": "weg – für nichts",
+   "color": "red",
+   "mascot": "shock"
+  },
+  {
+   "at": 3.18,
+   "type": "text",
+   "lines": [
+    "Früher Alltag:",
+    "Kündigung verpasst"
+   ],
+   "highlight": "verpasst",
+   "color": "red",
+   "mascot": "think"
+  },
+  {
+   "at": 5.22,
+   "type": "big",
+   "kicker": "Automatisch verlängert",
+   "value": "+1 Jahr",
+   "color": "red",
+   "mascot": "shock"
+  },
+  {
+   "at": 6.34,
+   "type": "calc",
+   "title": "Vergessenes Abo",
+   "rows": [
+    {
+     "label": "Pro Monat",
+     "value": "30 €",
+     "at": 6.34
+    },
+    {
+     "label": "Monate",
+     "value": "× 12",
+     "at": 6.95
+    }
+   ],
+   "total": {
+    "label": "1 Jahr",
+    "value": "360 €",
+    "color": "red",
+    "at": 7.13
+   },
+   "mascot": "none"
+  },
+  {
+   "at": 8.55,
+   "type": "text",
+   "lines": [
+    "Neue Verträge",
+    "ab März 2022:"
+   ],
+   "highlight": "März 2022:",
+   "color": "green"
+  },
+  {
+   "at": 10.81,
+   "type": "big",
+   "kicker": "Nach der Mindestlaufzeit:",
+   "value": "1 Monat",
+   "sub": "dann monatlich kündbar",
+   "color": "green",
+   "mascot": "happy"
+  },
+  {
+   "at": 13.09,
+   "type": "text",
+   "lines": [
+    "Der Haken:"
+   ],
+   "highlight": "Haken:",
+   "color": "red"
+  },
+  {
+   "at": 14.07,
+   "type": "big",
+   "kicker": "Verträge vor März 2022",
+   "value": "bis 1 Jahr",
+   "sub": "Verlängerung weiter möglich",
+   "color": "red",
+   "mascot": "shock"
+  },
+  {
+   "at": 17.25,
+   "type": "text",
+   "lines": [
+    "Mein Trick:",
+    "Such den Button"
+   ],
+   "highlight": "Button",
+   "color": "green",
+   "mascot": "happy"
+  },
+  {
+   "at": 19.02,
+   "type": "text",
+   "lines": [
+    "„Verträge hier",
+    "kündigen“"
+   ],
+   "highlight": "kündigen“",
+   "color": "yellow",
+   "mascot": "think"
+  },
+  {
+   "at": 20.05,
+   "type": "big",
+   "kicker": "Online abgeschlossen?",
+   "value": "Pflicht",
+   "sub": "Kündigungsbutton",
+   "color": "yellow",
+   "mascot": "shock"
+  },
+  {
+   "at": 22.14,
+   "type": "text",
+   "lines": [
+    "Auch bei",
+    "Altverträgen"
+   ],
+   "highlight": "Altverträgen",
+   "color": "green",
+   "mascot": "happy"
+  },
+  {
+   "at": 23.42,
+   "type": "big",
+   "kicker": "Kein Button?",
+   "value": "fristlos",
+   "sub": "darfst du kündigen",
+   "color": "green",
+   "mascot": "happy"
+  },
+  {
+   "at": 25.55,
+   "type": "counter",
+   "kicker": "Rechtzeitig geklickt:",
+   "from": 0,
+   "to": 360,
+   "suffix": " €",
+   "sub": "bleiben bei dir",
+   "color": "green",
+   "mascot": "happy"
+  },
+  {
+   "at": 29.04,
+   "type": "cta",
+   "title": "Abo-Check im Januar",
+   "keyword": "SPEICHERN",
+   "sub": "Gratis-Tools: Link im Profil"
+  }
+ ]
+}
