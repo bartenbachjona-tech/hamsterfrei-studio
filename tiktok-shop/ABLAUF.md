@@ -20,3 +20,9 @@ Realismus prüfen: Uhrzeit oben = letzte Nachricht (oder später), Datum = Posti
 8. VOR „Planen“ per JS prüfen (`main.innerText`, Leerraum normalisieren): Beschreibung, Sound, „2 Fotos hochgeladen“, Produktname, Datum, Uhrzeit, „Bestätigung der Nutzung von Musik“. Fehlt etwas: korrigieren, nicht planen.
 9. Danach https://www.tiktok.com/tiktokstudio/content neu laden und kontrollieren, dass alle Posts mit richtiger Zeit drinstehen (Liste hinkt kurz hinterher; nie blind doppelt planen).
 Klickpositionen immer per Screenshot/find bestimmen, die Fenstergröße kann sich ändern.
+
+## Geplanten Post löschen (nur eigene Fehlversuche)
+In Studio nicht möglich, Bearbeiten von Werbeposts nur in der App. Weg: https://www.tiktok.com/@hamsterfrei → Post anklicken → rechts „Löschen“ → bestätigen. Vorher Text und „Geplant für“ prüfen.
+
+## Klickfolge stapeln
+Am 26.12. liefen feste Koordinaten bei Fenster 1103x765 zuverlässig. Vor jedem Stapel `innerWidth` prüfen: Jona kann das Fenster jederzeit ändern, dann gehen Klicks daneben. „Planen“ nur per JS auslösen, nachdem die Prüfung aller Felder bestanden ist (sonst Fehler werfen, das stoppt den Stapel).

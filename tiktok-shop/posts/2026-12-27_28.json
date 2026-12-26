@@ -1,0 +1,277 @@
+[
+ {
+  "id": "27a",
+  "hook": {
+   "typ": "lock",
+   "datum": "Sonntag, 27. Dezember",
+   "uhr": "03:12",
+   "msgs": [
+    {
+     "von": "Mama",
+     "text": "Ich muss dir was sagen, was ich nie erzählt habe.",
+     "t": "jetzt"
+    },
+    {
+     "von": "Mama",
+     "text": "Bist du wach?",
+     "t": "vor 1 Min."
+    }
+   ],
+   "bg": "linear-gradient(170deg,#05070f,#131a33 55%,#3a2348)"
+  },
+  "produkt": {
+   "bild": "img/mama.jpg",
+   "kopf": "Hier ist Platz für alles, was sie nie erzählt hat.",
+   "stil": "karte",
+   "farbe": "#2b2430"
+  }
+ },
+ {
+  "id": "27b",
+  "hook": {
+   "typ": "chat",
+   "name": "Papa",
+   "uhr": "14:26",
+   "status": "online",
+   "dark": true,
+   "akku": 47,
+   "msgs": [
+    {
+     "von": "mid",
+     "text": "Heute",
+     "t": ""
+    },
+    {
+     "von": "papa",
+     "text": "Du warst übrigens nicht geplant.",
+     "t": "14:22"
+    },
+    {
+     "von": "ich",
+     "text": "WAS",
+     "t": "14:22"
+    },
+    {
+     "von": "ich",
+     "text": "Papa???",
+     "t": "14:23"
+    },
+    {
+     "von": "papa",
+     "text": "Ist eine längere Geschichte",
+     "t": "14:25"
+    }
+   ]
+  },
+  "produkt": {
+   "bild": "img/papa.jpg",
+   "kopf": "Frag ihn nach der ganzen Geschichte.",
+   "stil": "voll"
+  }
+ },
+ {
+  "id": "27c",
+  "hook": {
+   "typ": "lock",
+   "datum": "Sonntag, 27. Dezember",
+   "uhr": "17:58",
+   "msgs": [
+    {
+     "von": "Bruder",
+     "text": "GEH RAN",
+     "t": "jetzt"
+    },
+    {
+     "von": "Bruder",
+     "text": "WUSSTEST DU, DASS MAMA SCHON MAL VERLOBT WAR???",
+     "t": "vor 1 Min."
+    }
+   ],
+   "bg": "linear-gradient(200deg,#f0a35e,#c4526a 45%,#3b2355)"
+  },
+  "produkt": {
+   "bild": "img/mama.jpg",
+   "kopf": "Du kennst sie nur als Mama. Frag sie, wer sie davor war.",
+   "stil": "voll"
+  }
+ },
+ {
+  "id": "27d",
+  "hook": {
+   "typ": "chat",
+   "name": "Papa",
+   "uhr": "20:33",
+   "status": "zuletzt online heute um 20:31",
+   "dark": false,
+   "akku": 29,
+   "msgs": [
+    {
+     "von": "mid",
+     "text": "Heute",
+     "t": ""
+    },
+    {
+     "von": "ich",
+     "text": "Papa, was war eigentlich dein größter Fehler?",
+     "t": "18:14"
+    },
+    {
+     "von": "papa",
+     "text": "Das erzähl ich dir nicht am Handy.",
+     "t": "20:31"
+    }
+   ]
+  },
+  "produkt": {
+   "bild": "img/papa.jpg",
+   "kopf": "Dann eben auf Papier.",
+   "stil": "karte",
+   "farbe": "#e9dfd2",
+   "dreh": 2
+  }
+ },
+ {
+  "id": "28a",
+  "hook": {
+   "typ": "chat",
+   "name": "Mama",
+   "uhr": "23:59",
+   "status": "online",
+   "dark": true,
+   "akku": 12,
+   "msgs": [
+    {
+     "von": "mid",
+     "text": "Heute",
+     "t": ""
+    },
+    {
+     "von": "mama",
+     "text": "~",
+     "t": "23:41",
+     "geloescht": true
+    },
+    {
+     "von": "mama",
+     "text": "~",
+     "t": "23:43",
+     "geloescht": true
+    },
+    {
+     "von": "mama",
+     "text": "~",
+     "t": "23:52",
+     "geloescht": true
+    },
+    {
+     "von": "ich",
+     "text": "Mama???",
+     "t": "23:53"
+    },
+    {
+     "von": "mama",
+     "text": "Ach egal. Erzähl ich dir irgendwann mal.",
+     "t": "23:58"
+    }
+   ]
+  },
+  "produkt": {
+   "bild": "img/mama.jpg",
+   "kopf": "Warte nicht auf irgendwann.",
+   "stil": "voll"
+  }
+ },
+ {
+  "id": "28b",
+  "hook": {
+   "typ": "lock",
+   "datum": "Montag, 28. Dezember",
+   "uhr": "14:07",
+   "msgs": [
+    {
+     "von": "Papa",
+     "text": "Das hast du aber nicht von mir",
+     "t": "jetzt"
+    },
+    {
+     "von": "Papa",
+     "text": "Deine Mutter war damals eigentlich mit meinem besten Freund zusammen.",
+     "t": "vor 1 Min."
+    }
+   ],
+   "bg": "linear-gradient(165deg,#24455c,#3f7480 50%,#d8b98a)"
+  },
+  "produkt": {
+   "bild": "img/papa.jpg",
+   "kopf": "Und du dachtest, du kennst die Geschichte.",
+   "stil": "voll"
+  }
+ },
+ {
+  "id": "28c",
+  "hook": {
+   "typ": "chat",
+   "name": "Mama",
+   "uhr": "18:09",
+   "status": "online",
+   "dark": false,
+   "akku": 81,
+   "msgs": [
+    {
+     "von": "mid",
+     "text": "Heute",
+     "t": ""
+    },
+    {
+     "von": "ich",
+     "text": "Wann wusstest du eigentlich, dass Papa der Richtige ist?",
+     "t": "18:02"
+    },
+    {
+     "von": "mama",
+     "text": "Ehrlich?",
+     "t": "18:06"
+    },
+    {
+     "von": "mama",
+     "text": "Ich hätte deinen Vater fast nicht geheiratet.",
+     "t": "18:07"
+    }
+   ]
+  },
+  "produkt": {
+   "bild": "img/mama.jpg",
+   "kopf": "Lass sie die ganze Geschichte aufschreiben.",
+   "stil": "karte",
+   "farbe": "#efe6e6",
+   "dreh": 2
+  }
+ },
+ {
+  "id": "28d",
+  "hook": {
+   "typ": "lock",
+   "datum": "Montag, 28. Dezember",
+   "uhr": "20:41",
+   "msgs": [
+    {
+     "von": "Papa",
+     "text": "Setz dich hin, bevor du das liest.",
+     "t": "jetzt"
+    },
+    {
+     "von": "Papa",
+     "text": "Bist du grad allein?",
+     "t": "vor 2 Min."
+    }
+   ],
+   "bg": "linear-gradient(160deg,#141414,#2c2f36 55%,#6b4a3a)"
+  },
+  "produkt": {
+   "bild": "img/papa.jpg",
+   "kopf": "Papas reden nicht viel. Aufschreiben fällt leichter.",
+   "stil": "karte",
+   "farbe": "#203038"
+  }
+ }
+]
