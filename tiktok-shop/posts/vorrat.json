@@ -1,0 +1,138 @@
+[
+ {
+  "id": "10",
+  "hook": {
+   "typ": "chat",
+   "name": "Mama",
+   "uhr": "18:04",
+   "status": "online",
+   "akku": 38,
+   "msgs": [
+    {
+     "von": "mid",
+     "text": "Heute"
+    },
+    {
+     "von": "ich",
+     "text": "Wer ist eigentlich Thomas?",
+     "t": "18:01"
+    },
+    {
+     "von": "mama",
+     "text": "Wer hat dir DAS erzählt???",
+     "t": "18:02"
+    },
+    {
+     "von": "mama",
+     "text": "Zeig das NICHT deinem Bruder",
+     "t": "18:02"
+    },
+    {
+     "von": "mama",
+     "text": "Ruf mich SOFORT an",
+     "t": "18:03"
+    },
+    {
+     "von": "mid",
+     "text": "Verpasster Anruf um 18:03"
+    },
+    {
+     "von": "mid",
+     "text": "Verpasster Anruf um 18:04"
+    }
+   ]
+  },
+  "produkt": {
+   "bild": "img/mama.jpg",
+   "kopf": "Es gibt Fragen, da reagiert jede Mama so.",
+   "stil": "voll"
+  }
+ },
+ {
+  "id": "11",
+  "hook": {
+   "typ": "lock",
+   "datum": "Dienstag, 29. Dezember",
+   "uhr": "22:47",
+   "msgs": [
+    {
+     "von": "Oma",
+     "text": "Hat dir dein Papa nie erzählt, warum er 2 Jahre nicht mit uns geredet hat?"
+    },
+    {
+     "von": "Papa",
+     "text": "Was hat Oma dir geschrieben??",
+     "t": "vor 1 Min."
+    }
+   ]
+  },
+  "produkt": {
+   "bild": "img/papa.jpg",
+   "kopf": "Frag ihn selbst. Schwarz auf weiß.",
+   "stil": "voll"
+  }
+ },
+ {
+  "id": "07",
+  "hook": {
+   "typ": "lock",
+   "datum": "Dienstag, 29. Dezember",
+   "uhr": "19:16",
+   "bg": "linear-gradient(160deg,#0f2b2e,#1f4a45 55%,#c08552)",
+   "msgs": [
+    {
+     "von": "Tante Sabine",
+     "text": "Frag deine Mutter mal, warum sie mit 19 abgehauen ist."
+    },
+    {
+     "von": "Mama",
+     "text": "Geh bitte NICHT ran wenn Sabine anruft",
+     "t": "vor 2 Min."
+    }
+   ]
+  },
+  "produkt": {
+   "bild": "img/mama.jpg",
+   "kopf": "Jede Mama hat eine Geschichte, die du nicht kennst.",
+   "stil": "karte",
+   "farbe": "#203038"
+  }
+ },
+ {
+  "id": "12",
+  "hook": {
+   "typ": "chat",
+   "name": "Mama",
+   "uhr": "12:51",
+   "status": "zuletzt online heute um 12:36",
+   "dark": false,
+   "akku": 72,
+   "msgs": [
+    {
+     "von": "mid",
+     "text": "Heute"
+    },
+    {
+     "von": "ich",
+     "text": "Wie geht nochmal dein Kartoffelsalat?",
+     "t": "12:30"
+    },
+    {
+     "von": "mama",
+     "text": "Ist alles in meinem Kopf 😄",
+     "t": "12:34"
+    },
+    {
+     "von": "ich",
+     "text": "Und wenn du mal nicht mehr da bist?",
+     "t": "12:35"
+    }
+   ]
+  },
+  "produkt": {
+   "bild": "img/mama.jpg",
+   "kopf": "Lass es sie aufschreiben. Solange ihr noch lachen könnt.",
+   "stil": "voll"
+  }
+ }
+]

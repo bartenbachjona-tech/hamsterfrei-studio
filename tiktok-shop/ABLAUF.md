@@ -1,0 +1,22 @@
+# Technischer Ablauf (getestet 26.12.2026)
+
+## Slides bauen
+`pip install playwright pillow --break-system-packages` falls nötig (Chromium ist meist da). In `tiktok-shop/`: `python3 slides.py posts/<datum>.json` → `out/<id>_1.jpg`, `out/<id>_2.jpg`, `sheet.png`. Muster: `posts/vorrat.json`.
+Hook-Typen: `chat` (name, uhr, status, akku, dark true/false, foto optional, msgs mit von = ich | andere Person | mid, text, t, geloescht) und `lock` (datum, uhr, bg CSS-Verlauf oder bgfoto, msgs). Neue Hook-Typen dürfen ergänzt werden. Produkt: bild, kopf, stil voll | karte, farbe, dreh, zoom.
+Realismus prüfen: Uhrzeit oben = letzte Nachricht (oder später), Datum = Posting-Tag, Tippstil je Person glaubwürdig, Zeitabstände logisch, keine abgeschnittenen Texte, kein Text in den unteren 20 % oder ganz rechts (TikTok-Oberfläche).
+
+## Produkte finden und Provision prüfen
+- Fremde Posts: TikTok-Profil öffnen, `window.fetch` umhüllen, `/api/…item_list` und `/api/search/photo/full/` mitlesen, scrollen. Je Post: `stats`, `imagePost.images`, `anchors[].extra` (JSON) → `id` = Produkt-ID, darin `extra` (JSON) mit title und cover_url. cover_url ist per curl ladbar.
+- Provision: https://shop.tiktok.com/streamer/showcase/product/list (als hamsterfrei) → „Neue Produkte hinzufügen“ → `https://shop.tiktok.com/view/product/<ID>` → „Produkt-URLs“. Zeigt Preis, Provision, Bestand. „Produkte hinzufügen“ legt es ins Schaufenster (Partner-AGB hat Jona am 26.12. freigegeben).
+
+## Post planen
+1. Chrome mit Konto hamsterfrei (26.12.: deviceId 2d7e7af3-dde1-4461-93af-738582ea1b9c). Konto prüfen: `JSON.parse(document.getElementById('__UNIVERSAL_DATA_FOR_REHYDRATION__').textContent).__DEFAULT_SCOPE__['webapp.app-context'].user.uniqueId`.
+2. https://www.tiktok.com/tiktokstudio/upload?tab=photo → find „file input for photos“ → file_upload beide JPGs. Uploads gehen nur aus /home/claude/….
+3. Titel (max. 90), Beschreibung: „Werbung | <Frage an die Zuschauer> <Hinweis: unten verlinkt>. Chat ist nachgestellt. #…“ (max. 5 Hashtags).
+4. Sound: nur aus der lizenzfreien Bibliothek https://www.tiktok.com/tiktokstudio/sound-library, im Post über „Sound hinzufügen“ nach Titel + Künstler suchen. Bisher: „Piano in an Empty Room“ – Leo the Lumberjack. Zum Hook passend variieren.
+5. Link hinzufügen → Produkte → Weiter → Produkt wählen → Weiter → Name kürzen (max. 30 Zeichen) → Hinzufügen.
+6. Mehr anzeigen → „Beitragsinhalt offenlegen“ an → „Markeninhalt“. „KI-generierter Inhalt“ an, sobald ein KI-Bild vorkommt.
+7. Zeitplan → Datum im Kalender → Uhrzeit: `button.TimePicker__item`, die ersten 24 = Stunden, danach Minuten in 5er-Schritten, per JS klicken.
+8. VOR „Planen“ per JS prüfen (`main.innerText`, Leerraum normalisieren): Beschreibung, Sound, „2 Fotos hochgeladen“, Produktname, Datum, Uhrzeit, „Bestätigung der Nutzung von Musik“. Fehlt etwas: korrigieren, nicht planen.
+9. Danach https://www.tiktok.com/tiktokstudio/content neu laden und kontrollieren, dass alle Posts mit richtiger Zeit drinstehen (Liste hinkt kurz hinterher; nie blind doppelt planen).
+Klickpositionen immer per Screenshot/find bestimmen, die Fenstergröße kann sich ändern.

@@ -1,0 +1,57 @@
+# python3 slides.py posts.json  ->  out/<id>_1.jpg, out/<id>_2.jpg, sheet.png
+import sys,json,base64,os
+from playwright.sync_api import sync_playwright
+F="font-family:Inter,'Noto Color Emoji';-webkit-font-smoothing:antialiased;"
+def img(f): return 'data:image/jpeg;base64,'+base64.b64encode(open(f,'rb').read()).decode()
+def bar(t,c='#fff',bat=64): return f'''<div style="position:absolute;top:0;left:0;right:0;height:130px;color:{c};{F}"><div style="position:absolute;left:92px;top:50px;font-size:46px;font-weight:600">{t}</div>
+<svg style="position:absolute;right:80px;top:56px" width="220" height="42" fill="{c}"><rect x="0" y="26" width="9" height="14" rx="2"/><rect x="14" y="19" width="9" height="21" rx="2"/><rect x="28" y="11" width="9" height="29" rx="2"/><rect x="42" y="3" width="9" height="37" rx="2" opacity=".35"/><text x="64" y="37" font-size="38" font-weight="600">5G</text><rect x="131" y="5" width="70" height="33" rx="10" fill="none" stroke="{c}" stroke-width="3" opacity=".5"/><rect x="136" y="10" width="{60*bat/100}" height="23" rx="6"/><rect x="204" y="15" width="5" height="13" rx="2" opacity=".5"/></svg></div>'''
+def home(c='#fff'): return f'<div style="position:absolute;bottom:18px;left:360px;width:360px;height:13px;border-radius:9px;background:{c}"></div>'
+def ava(n,s,foto=None):
+    if foto: return f'<div style="flex:none;width:{s}px;height:{s}px;border-radius:50%;background:url({img(foto)}) center/cover"></div>'
+    return f'<svg style="flex:none" width="{s}" height="{s}" viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fill="#6b7780"/><circle cx="50" cy="40" r="17" fill="#cfd6da"/><path d="M17 86a33 28 0 0 1 66 0A50 50 0 0 1 17 86z" fill="#cfd6da"/></svg>'
+def body(bg,x): return f'<body style="margin:0;width:1080px;height:1920px;position:relative;overflow:hidden;background:{bg};{F}">{x}</body>'
+ICON='<svg style="flex:none" width="112" height="112" viewBox="0 0 100 100"><rect width="100" height="100" rx="23" fill="#34c759"/><path d="M50 24c-17 0-30 11-30 25 0 8 4 15 11 19-1 5-3 8-6 11 7 0 12-3 16-7 3 1 6 1 9 1 17 0 30-11 30-24S67 24 50 24z" fill="#fff"/></svg>'
+def lock(p):
+    bg=p.get('bg','linear-gradient(165deg,#1a2a4f,#40345f 50%,#8c4f5b)')
+    if p.get('bgfoto'): bg=f"linear-gradient(rgba(0,0,0,.25),rgba(0,0,0,.35)),url({img(p['bgfoto'])}) center/cover"
+    n=''.join(f'''<div style="background:rgba(235,235,245,.24);backdrop-filter:blur(40px);border-radius:58px;padding:34px 38px;display:flex;gap:30px;align-items:center;margin-bottom:18px">{ICON}<div style="flex:1;color:#fff"><div style="display:flex;justify-content:space-between;font-size:42px;font-weight:600">{m['von']}<span style="font-weight:400;font-size:36px;opacity:.65">{m.get('t','jetzt')}</span></div><div style="font-size:45px;line-height:1.25;margin-top:4px">{m['text']}</div></div></div>''' for m in p['msgs'])
+    return body(bg,f'''{bar(p.get('netz',''))}<div style="position:absolute;top:210px;width:100%;text-align:center;color:#fff"><div style="font-size:52px;font-weight:600;opacity:.92">{p['datum']}</div><div style="font-size:258px;font-weight:600;line-height:1.04;letter-spacing:-8px">{p['uhr']}</div></div><div style="position:absolute;top:690px;left:34px;right:34px">{n}</div>{home()}''')
+def chat(p):
+    d=p.get('dark',True)
+    c=dict(bg='#0b141a',hd='#1f2c34',me='#005c4b',yo='#202c33',tx='#e9edef',su='#8696a0',ln='#1a262d',inp='#2a3942') if d else dict(bg='#efeae2',hd='#f6f5f3',me='#d9fdd3',yo='#fff',tx='#111b21',su='#667781',ln='#e2dcd1',inp='#fff')
+    pat=''.join(f'<g transform="translate({(i*137)%1080},{(i*211)%1920}) rotate({i*47%360})" stroke="{c["ln"]}" stroke-width="4" fill="none">{["<circle r=22 />","<path d=\"M-20 0h40M0-20v40\"/>","<path d=\"M-22 12q22-40 44 0z\"/>","<rect x=-18 y=-14 width=36 height=28 rx=7 />"][i%4]}</g>' for i in range(110))
+    r='';prev=None
+    for m in p['msgs']:
+        w=m['von']
+        if w=='mid':
+            r+=f'<div style="align-self:center;background:{c["yo"]};color:{c["su"]};border-radius:18px;padding:12px 28px;font-size:33px;margin:16px 0">{m["text"]}</div>';prev=None;continue
+        me=w=='ich';dele=m.get('geloescht');first=prev!=w;prev=w
+        tick=''
+        if me: tick=f'<svg width="42" height="26" viewBox="0 0 42 26" style="margin-left:8px;vertical-align:-3px" fill="none" stroke="{"#53bdeb" if m.get("gelesen",True) else c["su"]}" stroke-width="3.6"><path d="M2 14l8 8L26 4M17 20l2 2L36 4"/></svg>'
+        txt=f'<span style="font-style:italic;color:{c["su"]}">🚫 Diese Nachricht wurde gelöscht</span>' if dele else m['text']
+        tail='' if not first else (f'<svg style="position:absolute;{"right:-15px" if me else "left:-15px"};top:0" width="24" height="30" fill="{c["me"] if me else c["yo"]}"><path d="{"M0 0h20q6 2 2 8L0 30z" if me else "M24 0H4q-6 2-2 8l22 22z"}"/></svg>')
+        rad='26px'
+        r+=f'<div style="position:relative;align-self:{"flex-end" if me else "flex-start"};max-width:820px;background:{c["me"] if me else c["yo"]};color:{c["tx"]};border-radius:{rad};{("border-top-right-radius:0" if me else "border-top-left-radius:0") if first else ""};padding:18px 26px 16px;font-size:48px;line-height:1.28;margin-top:{18 if first else 6}px;box-shadow:0 2px 2px rgba(0,0,0,.13)">{tail}{txt}<span style="float:right;margin:18px 0 0 26px;font-size:31px;color:{c["su"]};white-space:nowrap">{m.get("t","")}{tick}</span></div>'
+    acc='#e9edef' if d else '#111b21'
+    ic=f'<svg width="190" height="64" viewBox="0 0 190 64" fill="none" stroke="{acc}" stroke-width="5" stroke-linejoin="round"><rect x="4" y="14" width="52" height="36" rx="9"/><path d="M56 27l20-11v32L56 37z"/><path d="M126 12l12-3 9 17-8 7c4 8 9 13 17 17l7-8 17 9-3 12c-26 4-56-26-51-51z"/></svg>'
+    return body(c['bg'],f'''<svg style="position:absolute;inset:0" width="1080" height="1920">{pat}</svg><div style="position:absolute;top:0;left:0;right:0;height:266px;background:{c["hd"]}"></div>{bar(p['uhr'],acc,p.get('akku',64))}
+<div style="position:absolute;top:138px;left:26px;right:40px;height:112px;display:flex;align-items:center;gap:24px;color:{acc}"><svg width="36" height="60" fill="none" stroke="{acc}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M28 8L8 30l20 22"/></svg>{ava(p['name'],98,p.get('foto'))}<div style="flex:1"><div style="font-size:46px;font-weight:600">{p['name']}</div><div style="font-size:33px;color:{c["su"]}">{p.get('status','online')}</div></div>{ic}</div>
+<div style="position:absolute;top:290px;left:34px;right:34px;display:flex;flex-direction:column">{r}</div>
+<div style="position:absolute;bottom:0;left:0;right:0;height:176px;background:{c["hd"]}"><div style="position:absolute;left:112px;right:220px;top:24px;height:84px;border-radius:44px;background:{c["inp"]};color:{c["su"]};font-size:42px;line-height:84px;padding-left:34px">Nachricht</div><div style="position:absolute;left:36px;top:18px;font-size:76px;font-weight:300;color:{acc}">+</div><svg style="position:absolute;right:40px;top:32px" width="160" height="68" fill="none" stroke="{acc}" stroke-width="5"><rect x="4" y="16" width="62" height="44" rx="11"/><circle cx="35" cy="38" r="12"/><rect x="112" y="6" width="22" height="36" rx="11"/><path d="M102 32q0 21 21 21t21-21M123 53v11"/></svg></div>{home(acc)}''')
+def produkt(p):
+    h=p['kopf'];u=img(p['bild']);v=p.get('stil','voll')
+    t=f'''<div style="position:absolute;left:60px;right:60px;top:240px;text-align:center"><div style="display:inline-block;background:#111;color:#fff;font-size:32px;border-radius:14px;padding:8px 22px;margin-bottom:26px">Werbung</div><br><span style="background:#fff;color:#111;font-size:66px;font-weight:800;line-height:1.42;padding:8px 24px;border-radius:18px;-webkit-box-decoration-break:clone;box-decoration-break:clone">{h}</span></div>'''
+    if v=='karte': return body(p.get('farbe','#2b2430'),f'<div style="position:absolute;left:90px;top:690px;width:900px;height:900px;border-radius:44px;transform:rotate({p.get("dreh",-2)}deg);background:url({u}) center/{p.get("zoom",108)}%;box-shadow:0 40px 90px rgba(0,0,0,.4)"></div>{t}')
+    return body('#eee',f'<div style="position:absolute;inset:0;background:url({u}) center/cover;filter:blur(50px);transform:scale(1.2)"></div><div style="position:absolute;left:0;top:640px;width:1080px;height:1080px;background:url({u}) center/cover;-webkit-mask-image:linear-gradient(transparent,#000 9%,#000 91%,transparent)"></div>{t}')
+if __name__=='__main__':
+    P=json.load(open(sys.argv[1]));os.makedirs('out',exist_ok=True)
+    with sync_playwright() as pw:
+        g=pw.chromium.launch().new_page(viewport={'width':1080,'height':1920})
+        for p in P:
+            for k,x in((1,{'lock':lock,'chat':chat}[p['hook']['typ']](p['hook'])),(2,produkt(p['produkt']))):
+                g.set_content(x);g.wait_for_timeout(200);g.screenshot(path=f"out/{p['id']}_{k}.jpg",type='jpeg',quality=93)
+    from PIL import Image
+    s=Image.new('RGB',(len(P)*550+10,1950),'#777')
+    for j,p in enumerate(P):
+        for k in(1,2): s.paste(Image.open(f"out/{p['id']}_{k}.jpg").resize((540,960)),(10+j*550,10+(k-1)*970))
+    s.save('sheet.png')
