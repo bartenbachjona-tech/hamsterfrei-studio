@@ -30,7 +30,7 @@ Mindestens 4 Slideshows pro Tag mit Affiliate-Produkten auf TikTok @hamsterfrei,
 - Views ≠ Geld: Red Bull 0,10 €, Squishy 0,25 €, Glasherz 0,56 €, Handwärmer 0,64 € Provision.
 - Alte Hamsterfrei-Videos: 559–907 Views = Vergleichswert.
 - @central_smd (gemessen 28.12.2026, 8.565 Follower): iPhone-Notiz „Geschenke für Mama“ mit durchgestrichener Liste + unser Mama-Buch: 403.100 Views (27.11.), 166.200, 65.800 (04.12.). Anderer Post zum Mama-Buch vom 20.10.: 518.000.
-- Letzte 14 Tage: In den Suchen vom 28.12. kein starker deutscher Slideshow-Post mit Produktlink gefunden. Auch die Großen liegen bei ihren neuesten Posts niedrig (@kfkr264 338–500, @central_smd 19–313). Nach Weihnachten ist der Geschenke-Markt ruhig.
+- Letzte 14 Tage: In den Suchen vom 28.12. kein starker deutscher Slideshow-Post mit Produktlink gefunden. Auch die Großen liegen bei ihren neuesten Posts niedrig (@kfkr264 338–500, @central_smd 19–313, @banger.deals 138–464). Nach Weihnachten ist der Geschenke-Markt ruhig.
 - @alsyfinds wiederholt einen Gewinner-Hook sehr oft (dieselbe Slide 496 bis 899.300 Views). Lehre: Gewinner in Varianten wiederholen.
 - Suche „erzähl mir dein leben buch mama“ (28.12.2026): @banger.deals, altes Familienfoto + ein offener Satz über die Mama: 3,4 Mio. Views, 14.100 Likes (12.11.) · @central_smd, zwei verschieden dicke Bücher als Vergleich: 846.100 Views, 11.000 Likes (03.11.) · @central_smd, nachgebauter Facebook-Post: 456.900 (20.11.) · @mama.erinnerungsbuch: 264.700 Views, 225 Kommentare (12.11.2025). Lehre: kurz, sofort klar, Gefühl statt Drama. Alles aus der Vorweihnachtszeit.
 - Fragelisten für Paare („5 unangenehme Fragen“) holen 5.000–7.000 Likes. Mögliches späteres Produkt.

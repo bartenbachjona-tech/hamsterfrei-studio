@@ -40,3 +40,6 @@ Am 26.12. liefen feste Koordinaten bei Fenster 1103x765 zuverlässig. Vor jedem 
 - NIE viele TikTok-Seiten gleichzeitig abrufen. 30 parallele `fetch` lösten „Access Denied“ für ganz tiktok.com aus, auch für Studio. Fremde Views höchstens einzeln, mit mehreren Sekunden Pause, maximal 8 pro Lauf, und erst NACH dem Terminieren.
 - Neue Bausteine in slides.py: `sprache` (Dauer) in einer Chat-Nachricht, `text` (Zeilen) in `notiz`, Typ `papier` (handgemalter Balkenvergleich). Muster: `posts/2026-12-30.json`.
 - JS-Ausgaben im Browser werden bei 1.000 Zeichen abgeschnitten, also stückweise lesen.
+- Klickfolge vom 28.12. (1489x717) lief wieder, mit einer Änderung: „Hinzufügen“ (Link), „Zeitplan“ und „Mehr anzeigen“ per JS über den Text klicken, DANACH 20 Ticks scrollen. Sonst liegen die Knöpfe 33 px versetzt, nah an „Veröffentlichen“.
+- Vorschau rechts prüfen: Text darf nicht unter Herz- und Kommentar-Symbol liegen (rechte ca. 170 px von 1080, ab Höhe 950).
+- Offener Hinweis „nicht gespeicherter Fotobeitrag“ am 28.12. abends stammt von eigenen Neu-Uploads, kann ignoriert werden.
