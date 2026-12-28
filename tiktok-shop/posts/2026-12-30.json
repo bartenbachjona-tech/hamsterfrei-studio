@@ -1,0 +1,185 @@
+[
+ {
+  "id": "30a",
+  "hook": {
+   "typ": "papier",
+   "balken": [
+    {
+     "t1": "Was Mama",
+     "t2": "über mich weiß",
+     "farbe": "#3f7fd0"
+    },
+    {
+     "t1": "Was ich",
+     "t2": "über Mama weiß",
+     "farbe": "#e2a11f",
+     "h": 46,
+     "n1": "„mag",
+     "n2": "Blumen“",
+     "ny": 960
+    }
+   ]
+  },
+  "produkt": {
+   "bild": "img/mama.jpg",
+   "kopf": "Zeit, dass du<br>mal sie fragst.",
+   "stil": "voll"
+  }
+ },
+ {
+  "id": "30b",
+  "hook": {
+   "typ": "chat",
+   "name": "Mama",
+   "uhr": "14:32",
+   "status": "online",
+   "dark": true,
+   "akku": 47,
+   "msgs": [
+    {
+     "von": "mid",
+     "text": "Heute"
+    },
+    {
+     "von": "ich",
+     "text": "Mama, wer ist Thomas?",
+     "t": "14:21"
+    },
+    {
+     "von": "mama",
+     "text": "~",
+     "t": "14:22",
+     "geloescht": true
+    },
+    {
+     "von": "mama",
+     "text": "~",
+     "t": "14:24",
+     "geloescht": true
+    },
+    {
+     "von": "mama",
+     "text": "Woher hast du den Namen",
+     "t": "14:26"
+    },
+    {
+     "von": "ich",
+     "text": "Steht hinten auf dem Foto von 1994",
+     "t": "14:27"
+    },
+    {
+     "von": "mama",
+     "text": "Leg das bitte genau da hin zurück, wo es war.",
+     "t": "14:31"
+    }
+   ]
+  },
+  "produkt": {
+   "bild": "img/mama.jpg",
+   "kopf": "Sie hatte ein Leben vor dir. Frag sie danach.",
+   "stil": "karte",
+   "farbe": "#3a2b33"
+  }
+ },
+ {
+  "id": "30c",
+  "hook": {
+   "typ": "chat",
+   "name": "Papa",
+   "uhr": "18:06",
+   "status": "zul. online heute um 18:05",
+   "dark": false,
+   "akku": 62,
+   "msgs": [
+    {
+     "von": "mid",
+     "text": "Sonntag"
+    },
+    {
+     "von": "ich",
+     "text": "Seid ihr gut heimgekommen?",
+     "t": "19:40"
+    },
+    {
+     "von": "papa",
+     "text": "Ja",
+     "t": "21:12"
+    },
+    {
+     "von": "mid",
+     "text": "Gestern"
+    },
+    {
+     "von": "ich",
+     "text": "Und wie geht’s dir so?",
+     "t": "16:03"
+    },
+    {
+     "von": "papa",
+     "text": "Gut",
+     "t": "18:47"
+    },
+    {
+     "von": "mid",
+     "text": "Heute"
+    },
+    {
+     "von": "papa",
+     "text": "",
+     "t": "18:02",
+     "sprache": "11:47"
+    },
+    {
+     "von": "papa",
+     "text": "Nicht neben deiner Mutter abspielen.",
+     "t": "18:05"
+    }
+   ]
+  },
+  "produkt": {
+   "bild": "img/papa.jpg",
+   "kopf": "Papa sagt „Gut“.<br>Da steckt mehr dahinter.",
+   "stil": "voll"
+  }
+ },
+ {
+  "id": "30d",
+  "hook": {
+   "typ": "notiz",
+   "uhr": "20:41",
+   "akku": 29,
+   "datum": "30. Dezember 2026 um 20:40",
+   "titel": "Mama",
+   "text": [
+    {
+     "t": "Mama ist 62."
+    },
+    {
+     "t": "Ich seh sie 5 Mal im Jahr.",
+     "ab": 16
+    },
+    {
+     "t": "Wenn sie 82 wird, seh ich sie noch",
+     "ab": 70
+    },
+    {
+     "t": "<b>100 Mal.</b>",
+     "ab": 16
+    },
+    {
+     "t": "Nicht 100 Monate.<br>100 Mal.",
+     "ab": 70
+    }
+   ],
+   "schluss": "Und ich weiß nicht mal, wovon sie mit 20 geträumt hat.",
+   "cursor": 1
+  },
+  "produkt": {
+   "bild": "img/mama.jpg",
+   "kopf": "Frag sie, solange<br>du sie fragen kannst.",
+   "stil": "karte",
+   "farbe": "#2d3a36",
+   "dreh": 2
+  }
+ }
+]

@@ -35,3 +35,8 @@ Am 26.12. liefen feste Koordinaten bei Fenster 1103x765 zuverlässig. Vor jedem 
 - Titel leer lassen, damit „Werbung“ am Anfang steht.
 - Meldet die Upload-Seite einen nicht gespeicherten Beitrag: ansehen, als Entwurf speichern, nicht verwerfen.
 - https://shop.tiktok.com/view/product/<ID> zeigte ein Captcha. Nicht lösen, nicht umgehen. Preis, Provision und Bestand stehen auch in der Schaufensterliste.
+
+## Ergänzt 28.12.2026, abends
+- NIE viele TikTok-Seiten gleichzeitig abrufen. 30 parallele `fetch` lösten „Access Denied“ für ganz tiktok.com aus, auch für Studio. Fremde Views höchstens einzeln, mit mehreren Sekunden Pause, maximal 8 pro Lauf, und erst NACH dem Terminieren.
+- Neue Bausteine in slides.py: `sprache` (Dauer) in einer Chat-Nachricht, `text` (Zeilen) in `notiz`, Typ `papier` (handgemalter Balkenvergleich). Muster: `posts/2026-12-30.json`.
+- JS-Ausgaben im Browser werden bei 1.000 Zeichen abgeschnitten, also stückweise lesen.

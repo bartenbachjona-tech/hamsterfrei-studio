@@ -3,20 +3,22 @@
 ## Freigabe (Jona, 26.12.2026 im Chat)
 Mindestens 4 Slideshows pro Tag mit Affiliate-Produkten auf TikTok @hamsterfrei, ohne Einzelfreigabe. Der Lauf entscheidet selbst über Strategie, Hooks, Hintergründe, Format und Produktwechsel und setzt alles direkt um. Beste Qualität, Screenshots immer realistisch, Provokation ausdrücklich erwünscht, wenn sie Kommentare bringt. Gilt nur für `tiktok-shop/` und geht hier den älteren Regeln (1 Video/Tag, Werbung nur mit Einzel-OK, max. 1 von 5) vor.
 
-## Aktuelle Strategie (Stand 28.12.2026)
-- Format: 2 Slides. Slide 1 = echter Handy-Moment ohne Werbeanmutung. Slide 2 = Produkt mit einem Satz, der den Hook auflöst.
-- Hook-Prinzip: eine sichtbare Lücke, die man füllen will (gelöschte Nachricht, offene Checkliste, falsche Gruppe). Nie auflösen. Die Frage in der Beschreibung muss jeder über sich selbst beantworten können („Nach wem bist du benannt?“).
+## Aktuelle Strategie (Stand 28.12.2026, abends)
+- Format: 2 Slides. Slide 1 = echter Handy-Moment oder ein Bild, das man in unter 1 s versteht. Slide 2 = Produkt mit einem Satz, der den Hook auflöst.
+- Hook-Prinzip A (unser Bestes): sichtbare Lücke zum Rätseln (gelöschte Nachricht, unbekannter Name, lange Sprachnachricht). Nie auflösen.
+- Hook-Prinzip B (Marktbester für genau unser Mama-Buch): ein einziger wahrer Gedanke über Mama, sofort verstanden, traurig-schön statt Drama (Vergleichsbild, Rechnung). Eigene Texte, nie kopieren.
+- Je Tag etwa 2 Posts nach A, 2 nach B. Die Frage in der Beschreibung muss jeder über sich selbst beantworten können.
 - Messlatte: Ø Wiedergabezeit und „Ganzes Video angeschaut“, nicht Views. Ziel: über 6 s und über 20 %. Erst wenn das klappt, gibt TikTok mehr Reichweite.
-- Formate: Chat mit Lücke, Notiz, Gruppenchat mit Umfrage. Sperrbildschirm pausiert.
+- Formate: Chat mit Lücke, Sprachnachricht, Notiz (Liste oder Rechnung), Gruppenchat mit Umfrage, handgemalter Vergleich auf Karopapier. Sperrbildschirm pausiert.
 - Publikum: 72 % Frauen, meist 25–44. Töchter-Perspektive.
-- Produkte (Stand 28.12.2026): Papa, erzähl mir dein Leben (ID 1729847425053792834, 29,99 €, 7,50 €, Bestand 98) · Mama, erzähl mir dein Leben (ID 1729835288131902018, Preis im Schaufenster 24,99 €, bei der Produktauswahl 29,99 €, 5,75 €, Bestand 872). Kein Wechsel: Provision hoch, Engpass ist die Reichweite, nicht das Produkt. Neu prüfen, wenn 3–4 Formate getestet sind.
+- Produkte (Stand 28.12.2026): Papa, erzähl mir dein Leben (ID 1729847425053792834, 29,99 €, 7,50 €, Bestand 96) · Mama, erzähl mir dein Leben (ID 1729835288131902018, Preis im Schaufenster 24,99 €, bei der Produktauswahl 29,99 €, 5,75 €, Bestand 867). Kein Wechsel: 3,4 Mio. und 846.100 Views bei anderen zeigen, dass das Mama-Buch zieht, Provision hoch, Engpass ist die Reichweite, nicht das Produkt. Neu prüfen, wenn 3–4 Formate getestet sind.
 - Preis nie nennen, die Anzeigen widersprechen sich.
 - Zeiten: 11:30, 15:00, 18:30, 21:00. Noch kein Unterschied messbar.
 
-## Antworten vom 28.12.2026
-- Am besten: 28.12. 11:30, drei gelöschte Nachrichten (Ø 6,7 s). Vermutung: Man liest, stockt und rätselt.
-- Am schwächsten: 27.12. 18:30, Bruder schreit in Großbuchstaben (Ø 2,36 s), und 27.12. 11:30, Mama um 03:12 (9,9 % komplett). Vermutung: Alles steht sofort da, nichts bleibt zu entdecken.
-- Provokant genug? Nein, 0 Kommentare. Deshalb jetzt persönliche Fragen und die Umfrage.
+## Antworten vom 28.12.2026 (abends)
+- Am besten: 28.12. 11:30, drei gelöschte Nachrichten (Ø 6,58 s, fast doppelt so lang wie alle anderen). Am zweitbesten 28.12. 15:00, Papa über Mamas Ex (Ø 3,57 s, 22,4 % komplett, höchster Wert ab 300 Views). Gemeinsam: Geheimnis über das Leben der Eltern vor uns.
+- Am schwächsten: 27.12. 18:30, Bruder in Großbuchstaben (Ø 2,36 s). Laut, aber nichts zu entdecken.
+- Provokant genug? Nein, weiter 0 Kommentare unter Shop-Posts. Deshalb Fragen mit Zahl als Antwort („Wie oft siehst du deine Mama im Jahr?“).
 - Vorsicht: je rund 350 Views, das sind Hinweise, keine Beweise.
 
 ## Belegtes Wissen (gemessen 26.12.2026)
@@ -30,10 +32,11 @@ Mindestens 4 Slideshows pro Tag mit Affiliate-Produkten auf TikTok @hamsterfrei,
 - @central_smd (gemessen 28.12.2026, 8.565 Follower): iPhone-Notiz „Geschenke für Mama“ mit durchgestrichener Liste + unser Mama-Buch: 403.100 Views (27.11.), 166.200, 65.800 (04.12.). Anderer Post zum Mama-Buch vom 20.10.: 518.000.
 - Letzte 14 Tage: In den Suchen vom 28.12. kein starker deutscher Slideshow-Post mit Produktlink gefunden. Auch die Großen liegen bei ihren neuesten Posts niedrig (@kfkr264 338–500, @central_smd 19–313). Nach Weihnachten ist der Geschenke-Markt ruhig.
 - @alsyfinds wiederholt einen Gewinner-Hook sehr oft (dieselbe Slide 496 bis 899.300 Views). Lehre: Gewinner in Varianten wiederholen.
+- Suche „erzähl mir dein leben buch mama“ (28.12.2026): @banger.deals, altes Familienfoto + ein offener Satz über die Mama: 3,4 Mio. Views, 14.100 Likes (12.11.) · @central_smd, zwei verschieden dicke Bücher als Vergleich: 846.100 Views, 11.000 Likes (03.11.) · @central_smd, nachgebauter Facebook-Post: 456.900 (20.11.) · @mama.erinnerungsbuch: 264.700 Views, 225 Kommentare (12.11.2025). Lehre: kurz, sofort klar, Gefühl statt Drama. Alles aus der Vorweihnachtszeit.
 - Fragelisten für Paare („5 unangenehme Fragen“) holen 5.000–7.000 Likes. Mögliches späteres Produkt.
 
 ## Offene Tests
-1. Notiz oder Chat? (29.12. 11:30) 2. Gelöschte Nachricht: Papa statt Mama (29.12. 15:00), hell statt dunkel (29.12. 21:00). 3. Gruppenchat mit Umfrage (29.12. 18:30). 4. Danach: Sprachnachricht mit langer Dauer, Fragenliste, Facebook-Post.
+29.12.: Notiz oder Chat, Papa statt Mama, hell statt dunkel, Umfrage. 30.12.: 1. Vergleichsbild ohne Handy-Screenshot (11:30). 2. Name statt Ausrede bei gelöschten Nachrichten (15:00). 3. Lange Sprachnachricht statt gelöschter Nachricht (18:30). 4. Notiz als Rechnung statt Liste (21:00). Danach: ein einzelner Satz auf Foto, Fragenliste.
 
 ## Weiter gültig aus docs/KANAL_REGELN.md
 Kontentrennung (nur hamsterfrei), Schutz Minderjähriger, keine Einkommensversprechen, keine künstliche Verknappung.
