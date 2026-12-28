@@ -26,3 +26,12 @@ In Studio nicht möglich, Bearbeiten von Werbeposts nur in der App. Weg: https:/
 
 ## Klickfolge stapeln
 Am 26.12. liefen feste Koordinaten bei Fenster 1103x765 zuverlässig. Vor jedem Stapel `innerWidth` prüfen: Jona kann das Fenster jederzeit ändern, dann gehen Klicks daneben. „Planen“ nur per JS auslösen, nachdem die Prüfung aller Felder bestanden ist (sonst Fehler werfen, das stoppt den Stapel).
+
+## Ergänzt 28.12.2026
+- Neue Hook-Typen in slides.py: `notiz` (titel, datum, punkte mit ok, schluss, cursor) und Gruppenchat (`chat` mit `gruppe` = Name → Farbe, Umfrage über `opt` in einer Nachricht). Muster: `posts/2026-12-29.json`.
+- Haltezeit je Post: https://www.tiktok.com/tiktokstudio/analytics/<Post-ID>, Reiter Zuschauer*innen für Alter und Geschlecht.
+- Views fremder Posts schnell: auf tiktok.com `fetch('/@konto/video/<ID>')` und im HTML nach `"stats":{` suchen. Datum = `new Date(Number(BigInt(id)>>32n)*1000)`.
+- Fenster 1489x717, Klickfolge: Beschreibung 700,285 · Sound 440,464 · Suche 744,181 · erster Treffer 909,240 · 20 Ticks scrollen · Link 440,337 · Weiter 936,433 · Papa 235,370 / Mama 235,461 · Weiter 1227,613 · Hinzufügen 930,456 · Zeitplan 390,492 · „Mehr anzeigen“ per JS und ganz nach unten · Offenlegen 496,470 · Datum 388,239 · Markeninhalt 309,549 · Uhrzeit 580,239. Nach der Soundsuche Screenshot, Künstler prüfen. Der Schalter für Offenlegung muss VOR dem Datum an sein.
+- Titel leer lassen, damit „Werbung“ am Anfang steht.
+- Meldet die Upload-Seite einen nicht gespeicherten Beitrag: ansehen, als Entwurf speichern, nicht verwerfen.
+- https://shop.tiktok.com/view/product/<ID> zeigte ein Captcha. Nicht lösen, nicht umgehen. Preis, Provision und Bestand stehen auch in der Schaufensterliste.

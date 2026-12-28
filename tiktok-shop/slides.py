@@ -6,7 +6,8 @@ def img(f): return 'data:image/jpeg;base64,'+base64.b64encode(open(f,'rb').read(
 def bar(t,c='#fff',bat=64): return f'''<div style="position:absolute;top:0;left:0;right:0;height:130px;color:{c};{F}"><div style="position:absolute;left:92px;top:50px;font-size:46px;font-weight:600">{t}</div>
 <svg style="position:absolute;right:80px;top:56px" width="220" height="42" fill="{c}"><rect x="0" y="26" width="9" height="14" rx="2"/><rect x="14" y="19" width="9" height="21" rx="2"/><rect x="28" y="11" width="9" height="29" rx="2"/><rect x="42" y="3" width="9" height="37" rx="2" opacity=".35"/><text x="64" y="37" font-size="38" font-weight="600">5G</text><rect x="131" y="5" width="70" height="33" rx="10" fill="none" stroke="{c}" stroke-width="3" opacity=".5"/><rect x="136" y="10" width="{60*bat/100}" height="23" rx="6"/><rect x="204" y="15" width="5" height="13" rx="2" opacity=".5"/></svg></div>'''
 def home(c='#fff'): return f'<div style="position:absolute;bottom:18px;left:360px;width:360px;height:13px;border-radius:9px;background:{c}"></div>'
-def ava(n,s,foto=None):
+def ava(n,s,foto=None,gruppe=False):
+    if gruppe: return f'<svg style="flex:none" width="{s}" height="{s}" viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fill="#6b7780"/><g fill="#aab4ba"><circle cx="27" cy="43" r="9"/><path d="M10 69a17 15 0 0 1 34 0z"/><circle cx="73" cy="43" r="9"/><path d="M56 69a17 15 0 0 1 34 0z"/></g><g fill="#dfe4e7" stroke="#6b7780" stroke-width="3"><circle cx="50" cy="39" r="13"/><path d="M26 74a24 21 0 0 1 48 0z"/></g></svg>'
     if foto: return f'<div style="flex:none;width:{s}px;height:{s}px;border-radius:50%;background:url({img(foto)}) center/cover"></div>'
     return f'<svg style="flex:none" width="{s}" height="{s}" viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fill="#6b7780"/><circle cx="50" cy="40" r="17" fill="#cfd6da"/><path d="M17 86a33 28 0 0 1 66 0A50 50 0 0 1 17 86z" fill="#cfd6da"/></svg>'
 def body(bg,x): return f'<body style="margin:0;width:1080px;height:1920px;position:relative;overflow:hidden;background:{bg};{F}">{x}</body>'
@@ -28,16 +29,38 @@ def chat(p):
         me=w=='ich';dele=m.get('geloescht');first=prev!=w;prev=w
         tick=''
         if me: tick=f'<svg width="42" height="26" viewBox="0 0 42 26" style="margin-left:8px;vertical-align:-3px" fill="none" stroke="{"#53bdeb" if m.get("gelesen",True) else c["su"]}" stroke-width="3.6"><path d="M2 14l8 8L26 4M17 20l2 2L36 4"/></svg>'
-        txt=f'<span style="font-style:italic;color:{c["su"]}">🚫 Diese Nachricht wurde gelöscht</span>' if dele else m['text']
+        txt=f'<span style="font-style:italic;font-size:44px;color:{c["su"]}"><svg width="42" height="42" viewBox="0 0 24 24" style="vertical-align:-6px;margin-right:12px" fill="none" stroke="{c["su"]}" stroke-width="2"><circle cx="12" cy="12" r="9.5"/><path d="M5.3 5.3l13.4 13.4"/></svg>Diese Nachricht wurde gelöscht</span>' if dele else m['text']
+        if m.get('opt'): txt=umfrage(m,c,d)
+        grp=p.get('gruppe') and not me
+        nm=f'<div style="font-size:38px;font-weight:600;color:{p["gruppe"][w]};margin-bottom:4px">{w}</div>' if grp and first else ''
+        av=f'<div style="position:absolute;left:-96px;top:0;width:76px;height:76px;border-radius:50%;background:{p["gruppe"][w]};color:#fff;font-size:36px;font-weight:600;line-height:76px;text-align:center">{w.split()[-1][0]}</div>' if grp and first else ''
         tail='' if not first else (f'<svg style="position:absolute;{"right:-15px" if me else "left:-15px"};top:0" width="24" height="30" fill="{c["me"] if me else c["yo"]}"><path d="{"M0 0h20q6 2 2 8L0 30z" if me else "M24 0H4q-6 2-2 8l22 22z"}"/></svg>')
         rad='26px'
-        r+=f'<div style="position:relative;align-self:{"flex-end" if me else "flex-start"};max-width:820px;background:{c["me"] if me else c["yo"]};color:{c["tx"]};border-radius:{rad};{("border-top-right-radius:0" if me else "border-top-left-radius:0") if first else ""};padding:18px 26px 16px;font-size:48px;line-height:1.28;margin-top:{18 if first else 6}px;box-shadow:0 2px 2px rgba(0,0,0,.13)">{tail}{txt}<span style="float:right;margin:18px 0 0 26px;font-size:31px;color:{c["su"]};white-space:nowrap">{m.get("t","")}{tick}</span></div>'
+        r+=f'<div style="position:relative;align-self:{"flex-end" if me else "flex-start"};max-width:850px;background:{c["me"] if me else c["yo"]};color:{c["tx"]};border-radius:{rad};{("border-top-right-radius:0" if me else "border-top-left-radius:0") if first else ""};padding:18px 26px 16px;font-size:48px;line-height:1.28;margin-top:{22 if first else 6}px;{'margin-left:94px;' if grp else ''}box-shadow:0 2px 2px rgba(0,0,0,.13)">{tail}{av}{nm}{txt}<span style="float:right;margin:{"-122px 0 0 0" if m.get("opt") else "18px 0 0 26px"};font-size:31px;color:{c["su"]};white-space:nowrap">{m.get("t","")}{tick}</span></div>'
     acc='#e9edef' if d else '#111b21'
     ic=f'<svg width="190" height="64" viewBox="0 0 190 64" fill="none" stroke="{acc}" stroke-width="5" stroke-linejoin="round"><rect x="4" y="14" width="52" height="36" rx="9"/><path d="M56 27l20-11v32L56 37z"/><path d="M126 12l12-3 9 17-8 7c4 8 9 13 17 17l7-8 17 9-3 12c-26 4-56-26-51-51z"/></svg>'
     return body(c['bg'],f'''<svg style="position:absolute;inset:0" width="1080" height="1920">{pat}</svg><div style="position:absolute;top:0;left:0;right:0;height:266px;background:{c["hd"]}"></div>{bar(p['uhr'],acc,p.get('akku',64))}
-<div style="position:absolute;top:138px;left:26px;right:40px;height:112px;display:flex;align-items:center;gap:24px;color:{acc}"><svg width="36" height="60" fill="none" stroke="{acc}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M28 8L8 30l20 22"/></svg>{ava(p['name'],98,p.get('foto'))}<div style="flex:1"><div style="font-size:46px;font-weight:600">{p['name']}</div><div style="font-size:33px;color:{c["su"]}">{p.get('status','online')}</div></div>{ic}</div>
+<div style="position:absolute;top:138px;left:26px;right:40px;height:112px;display:flex;align-items:center;gap:24px;color:{acc}"><svg width="36" height="60" fill="none" stroke="{acc}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M28 8L8 30l20 22"/></svg>{ava(p['name'],98,p.get('foto'),p.get('gruppe'))}<div style="flex:1"><div style="font-size:46px;font-weight:600">{p['name']}</div><div style="font-size:33px;color:{c["su"]}">{p.get('status','online')}</div></div>{ic}</div>
 <div style="position:absolute;top:290px;left:34px;right:34px;display:flex;flex-direction:column">{r}</div>
 <div style="position:absolute;bottom:0;left:0;right:0;height:176px;background:{c["hd"]}"><div style="position:absolute;left:112px;right:220px;top:24px;height:84px;border-radius:44px;background:{c["inp"]};color:{c["su"]};font-size:42px;line-height:84px;padding-left:34px">Nachricht</div><div style="position:absolute;left:36px;top:18px;font-size:76px;font-weight:300;color:{acc}">+</div><svg style="position:absolute;right:40px;top:32px" width="160" height="68" fill="none" stroke="{acc}" stroke-width="5"><rect x="4" y="16" width="62" height="44" rx="11"/><circle cx="35" cy="38" r="12"/><rect x="112" y="6" width="22" height="36" rx="11"/><path d="M102 32q0 21 21 21t21-21M123 53v11"/></svg></div>{home(acc)}''')
+FARB=['#e26ab6','#53a6fd','#d88deb','#25a884','#e2a23b','#7f66ff']
+def umfrage(m,c,d):
+    g='#21c063' if d else '#1daa61';tr='rgba(255,255,255,.14)' if d else 'rgba(0,0,0,.09)';o=''
+    mx=max(x['n'] for x in m['opt']) or 1
+    for x in m['opt']:
+        av=''.join(f'<div style="width:38px;height:38px;border-radius:50%;margin-left:-10px;border:3px solid {c["yo"]};background:{f}"></div>' for f in x.get('wer',[]))
+        o+=f'<div style="display:flex;gap:20px;margin-top:30px"><div style="flex:none;width:42px;height:42px;border-radius:50%;border:4px solid {c["su"]};margin-top:6px"></div><div style="flex:1"><div style="display:flex;align-items:center;font-size:44px"><span style="flex:1">{x["text"]}</span>{av}<span style="font-size:38px;margin-left:14px">{x["n"]}</span></div><div style="height:14px;border-radius:8px;background:{tr};margin-top:14px"><div style="height:14px;border-radius:8px;width:{100*x["n"]/mx}%;background:{g}"></div></div></div></div>'
+    return f'<div style="width:720px"><div style="font-weight:600;font-size:49px;line-height:1.25">{m["text"]}</div><div style="font-size:33px;color:{c["su"]};margin-top:12px">Wähle eine Option aus.</div>{o}<div style="border-top:2px solid {tr};margin:78px -26px 0;padding-top:20px;text-align:center;color:{g};font-size:42px;font-weight:500">Stimmen anzeigen</div></div>'
+def notiz(p):
+    Y='#ffd60a';b='#1c1c1e'
+    def kreis(l,r,w,x): return f'<div style="position:absolute;top:146px;{"left:"+str(l) if l is not None else "right:"+str(r)}px;width:{w}px;height:112px;border-radius:56px;background:{b};border:2px solid #2f2f32;box-sizing:border-box;display:flex;align-items:center;justify-content:space-around">{x}</div>'
+    S=lambda w,h,v,q:f'<svg width="{w}" height="{h}" viewBox="0 0 {v}" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">{q}</svg>'
+    z=''
+    for a in p['punkte']:
+        k=f'<svg width="62" height="62" viewBox="0 0 24 24" style="flex:none;margin-top:3px"><circle cx="12" cy="12" r="10.5" fill="{Y}"/><path d="M7.6 12.4l3 3 5.8-6.6" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>' if a.get('ok') else '<svg width="62" height="62" viewBox="0 0 24 24" style="flex:none;margin-top:3px"><circle cx="12" cy="12" r="10.3" fill="none" stroke="#5b5b60" stroke-width="1.3"/></svg>'
+        z+=f'<div style="display:flex;gap:28px;margin-top:27px;font-size:52px;line-height:1.3;color:#fff">{k}<span>{a["text"]}</span></div>'
+    return body('#000',f'''{bar(p['uhr'],'#fff',p.get('akku',64))}{kreis(44,None,112,S(56,56,'24 24','<path d="M14.5 5l-7 7 7 7"/>'))}{kreis(None,44,226,S(56,56,'24 24','<path d="M12 15V3.5M8 7l4-3.8L16 7M8 10.5H6v10h12v-10h-2"/>')+S(56,56,'24 24','<circle cx="5" cy="12" r="1" fill="#fff"/><circle cx="12" cy="12" r="1" fill="#fff"/><circle cx="19" cy="12" r="1" fill="#fff"/>'))}{kreis(None,290,112,S(56,56,'24 24','<path d="M8 5L4 9l4 4M4 9h10a5 5 0 0 1 0 10h-3"/>'))}
+<div style="position:absolute;top:296px;width:100%;text-align:center;color:#8e8e93;font-size:35px">{p['datum']}</div><div style="position:absolute;left:58px;right:70px;top:372px"><div style="color:#fff;font-size:78px;font-weight:700;letter-spacing:-1.5px;line-height:1.15;margin-bottom:44px">{p['titel']}</div>{z}<div style="color:#fff;font-size:52px;line-height:1.34;margin-top:62px">{p.get('schluss','')}{'<span style="display:inline-block;width:5px;height:60px;background:'+Y+';vertical-align:-12px;margin-left:6px"></span>' if p.get('cursor') else ''}</div></div>{home()}''')
 def produkt(p):
     h=p['kopf'];u=img(p['bild']);v=p.get('stil','voll')
     t=f'''<div style="position:absolute;left:60px;right:60px;top:240px;text-align:center"><div style="display:inline-block;background:#111;color:#fff;font-size:32px;border-radius:14px;padding:8px 22px;margin-bottom:26px">Werbung</div><br><span style="background:#fff;color:#111;font-size:66px;font-weight:800;line-height:1.42;padding:8px 24px;border-radius:18px;-webkit-box-decoration-break:clone;box-decoration-break:clone">{h}</span></div>'''
@@ -48,7 +71,7 @@ if __name__=='__main__':
     with sync_playwright() as pw:
         g=pw.chromium.launch().new_page(viewport={'width':1080,'height':1920})
         for p in P:
-            for k,x in((1,{'lock':lock,'chat':chat}[p['hook']['typ']](p['hook'])),(2,produkt(p['produkt']))):
+            for k,x in((1,{'lock':lock,'chat':chat,'notiz':notiz}[p['hook']['typ']](p['hook'])),(2,produkt(p['produkt']))):
                 g.set_content(x);g.wait_for_timeout(200);g.screenshot(path=f"out/{p['id']}_{k}.jpg",type='jpeg',quality=93)
     from PIL import Image
     s=Image.new('RGB',(len(P)*550+10,1950),'#777')
