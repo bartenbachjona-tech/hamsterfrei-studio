@@ -1,0 +1,227 @@
+[
+ {
+  "id": "31a",
+  "hook": {
+   "typ": "chat",
+   "name": "Familie 🏡",
+   "uhr": "11:12",
+   "status": "Lukas, Mama, Oma, Papa, Du",
+   "dark": false,
+   "akku": 81,
+   "gruppe": {
+    "Mama": "#d9509f",
+    "Papa": "#2f7fd6",
+    "Lukas": "#1f9d6b",
+    "Oma": "#7a5bd0"
+   },
+   "msgs": [
+    {
+     "von": "mid",
+     "text": "Heute"
+    },
+    {
+     "von": "Lukas",
+     "text": "Wer ist das Lieblingskind?",
+     "t": "11:02",
+     "opt": [
+      {
+       "text": "Lena",
+       "n": 0
+      },
+      {
+       "text": "Der Hund",
+       "n": 4,
+       "wer": [
+        "#1f9d6b",
+        "#d9509f",
+        "#2f7fd6",
+        "#7a5bd0"
+       ]
+      }
+     ]
+    },
+    {
+     "von": "ich",
+     "text": "NULL Stimmen???",
+     "t": "11:05"
+    },
+    {
+     "von": "Papa",
+     "text": "Ich dachte das ist anonym",
+     "t": "11:06"
+    },
+    {
+     "von": "Oma",
+     "text": "Der Hund freut sich wenigstens, wenn ich komme.",
+     "t": "11:11"
+    }
+   ]
+  },
+  "produkt": {
+   "bild": "img/mama.jpg",
+   "kopf": "So holst du den Hund<br>wieder ein.",
+   "stil": "karte",
+   "farbe": "#2f3d36",
+   "dreh": 2
+  }
+ },
+ {
+  "id": "31b",
+  "hook": {
+   "typ": "chat",
+   "name": "Papa",
+   "uhr": "14:26",
+   "status": "zul. online heute um 14:25",
+   "dark": true,
+   "akku": 38,
+   "msgs": [
+    {
+     "von": "mid",
+     "text": "20. Dezember 2026"
+    },
+    {
+     "von": "ich",
+     "text": "",
+     "t": "17:31",
+     "anruf": "38 Sek."
+    },
+    {
+     "von": "mid",
+     "text": "Sonntag"
+    },
+    {
+     "von": "papa",
+     "text": "",
+     "t": "11:15",
+     "anruf": "22 Sek."
+    },
+    {
+     "von": "mid",
+     "text": "Heute"
+    },
+    {
+     "von": "ich",
+     "text": "",
+     "t": "13:06",
+     "anruf": "19 Sek."
+    },
+    {
+     "von": "ich",
+     "text": "Hast du aufgelegt??",
+     "t": "13:07"
+    },
+    {
+     "von": "papa",
+     "text": "Ich geb dir mal die Mama",
+     "t": "13:09"
+    },
+    {
+     "von": "papa",
+     "text": "",
+     "t": "13:10",
+     "anruf": "1 Std. 14 Min."
+    }
+   ]
+  },
+  "produkt": {
+   "bild": "img/papa.jpg",
+   "kopf": "19 Sekunden reichen<br>nicht für sein Leben.",
+   "stil": "voll"
+  }
+ },
+ {
+  "id": "31c",
+  "hook": {
+   "typ": "chat",
+   "name": "Mama",
+   "uhr": "17:58",
+   "status": "online",
+   "dark": false,
+   "akku": 54,
+   "farben": {
+    "bg": "#fbe3e8",
+    "me": "#f9c6d3",
+    "ln": "#f5d3db"
+   },
+   "msgs": [
+    {
+     "von": "mid",
+     "text": "Heute"
+    },
+    {
+     "von": "ich",
+     "text": "Was habt ihr eigentlich an Silvester gemacht, bevor es mich gab?",
+     "t": "17:41"
+    },
+    {
+     "von": "mama",
+     "text": "~",
+     "t": "17:43",
+     "geloescht": true
+    },
+    {
+     "von": "mama",
+     "text": "~",
+     "t": "17:44",
+     "geloescht": true
+    },
+    {
+     "von": "mama",
+     "text": "Raclette.",
+     "t": "17:46"
+    },
+    {
+     "von": "ich",
+     "text": "Papa sagt was anderes",
+     "t": "17:49"
+    },
+    {
+     "von": "mama",
+     "text": "Dein Vater war da noch gar nicht dabei.",
+     "t": "17:57"
+    }
+   ]
+  },
+  "produkt": {
+   "bild": "img/mama.jpg",
+   "kopf": "Sie hat mehr erlebt<br>als Raclette.",
+   "stil": "voll"
+  }
+ },
+ {
+  "id": "31d",
+  "hook": {
+   "typ": "strichliste",
+   "titel": [
+    "Warum ich Mama 2026",
+    "angerufen hab:"
+   ],
+   "zeilen": [
+    {
+     "text": "„Wie wäscht man das?“",
+     "n": 14
+    },
+    {
+     "text": "„Wie lang in den Ofen?“",
+     "n": 19
+    },
+    {
+     "text": "„Kannst du mir was leihen?“",
+     "n": 8
+    },
+    {
+     "text": "„Wie geht’s dir?“",
+     "n": 1,
+     "farbe": "#c4283a",
+     "kreis": 1
+    }
+   ]
+  },
+  "produkt": {
+   "bild": "img/mama.jpg",
+   "kopf": "Frag sie 2027<br>mal was anderes.",
+   "stil": "karte",
+   "farbe": "#3b2a3f"
+  }
+ }
+]

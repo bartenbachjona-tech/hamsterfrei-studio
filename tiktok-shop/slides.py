@@ -20,6 +20,7 @@ def lock(p):
 def chat(p):
     d=p.get('dark',True)
     c=dict(bg='#0b141a',hd='#1f2c34',me='#005c4b',yo='#202c33',tx='#e9edef',su='#8696a0',ln='#1a262d',inp='#2a3942') if d else dict(bg='#efeae2',hd='#f6f5f3',me='#d9fdd3',yo='#fff',tx='#111b21',su='#667781',ln='#e2dcd1',inp='#fff')
+    c.update(p.get('farben',{}))
     pat=''.join(f'<g transform="translate({(i*137)%1080},{(i*211)%1920}) rotate({i*47%360})" stroke="{c["ln"]}" stroke-width="4" fill="none">{["<circle r=22 />","<path d=\"M-20 0h40M0-20v40\"/>","<path d=\"M-22 12q22-40 44 0z\"/>","<rect x=-18 y=-14 width=36 height=28 rx=7 />"][i%4]}</g>' for i in range(110))
     r='';prev=None
     for m in p['msgs']:
@@ -32,12 +33,13 @@ def chat(p):
         txt=f'<span style="font-style:italic;font-size:44px;color:{c["su"]}"><svg width="42" height="42" viewBox="0 0 24 24" style="vertical-align:-6px;margin-right:12px" fill="none" stroke="{c["su"]}" stroke-width="2"><circle cx="12" cy="12" r="9.5"/><path d="M5.3 5.3l13.4 13.4"/></svg>Diese Nachricht wurde gelöscht</span>' if dele else m['text']
         if m.get('opt'): txt=umfrage(m,c,d)
         if m.get('sprache'): txt=sprache(m,c,p)
+        if m.get('anruf'): txt=anruf(m,c,d,me)
         grp=p.get('gruppe') and not me
         nm=f'<div style="font-size:38px;font-weight:600;color:{p["gruppe"][w]};margin-bottom:4px">{w}</div>' if grp and first else ''
         av=f'<div style="position:absolute;left:-96px;top:0;width:76px;height:76px;border-radius:50%;background:{p["gruppe"][w]};color:#fff;font-size:36px;font-weight:600;line-height:76px;text-align:center">{w.split()[-1][0]}</div>' if grp and first else ''
         tail='' if not first else (f'<svg style="position:absolute;{"right:-15px" if me else "left:-15px"};top:0" width="24" height="30" fill="{c["me"] if me else c["yo"]}"><path d="{"M0 0h20q6 2 2 8L0 30z" if me else "M24 0H4q-6 2-2 8l22 22z"}"/></svg>')
         rad='26px'
-        r+=f'<div style="position:relative;align-self:{"flex-end" if me else "flex-start"};max-width:850px;background:{c["me"] if me else c["yo"]};color:{c["tx"]};border-radius:{rad};{("border-top-right-radius:0" if me else "border-top-left-radius:0") if first else ""};padding:18px 26px 16px;font-size:48px;line-height:1.28;margin-top:{22 if first else 6}px;{'margin-left:94px;' if grp else ''}box-shadow:0 2px 2px rgba(0,0,0,.13)">{tail}{av}{nm}{txt}<span style="float:right;margin:{"-122px 0 0 0" if m.get("opt") else "-34px 0 0 0" if m.get("sprache") else "18px 0 0 26px"};font-size:31px;color:{c["su"]};white-space:nowrap">{m.get("t","")}{tick}</span></div>'
+        r+=f'<div style="position:relative;align-self:{"flex-end" if me else "flex-start"};max-width:850px;background:{c["me"] if me else c["yo"]};color:{c["tx"]};border-radius:{rad};{("border-top-right-radius:0" if me else "border-top-left-radius:0") if first else ""};padding:18px 26px 16px;font-size:48px;line-height:1.28;margin-top:{22 if first else 6}px;{'margin-left:94px;' if grp else ''}box-shadow:0 2px 2px rgba(0,0,0,.13)">{tail}{av}{nm}{txt}<span style="float:right;margin:{"-122px 0 0 0" if m.get("opt") else "-34px 0 0 0" if m.get("sprache") or m.get("anruf") else "18px 0 0 26px"};font-size:31px;color:{c["su"]};white-space:nowrap">{m.get("t","")}{tick}</span></div>'
     acc='#e9edef' if d else '#111b21'
     ic=f'<svg width="190" height="64" viewBox="0 0 190 64" fill="none" stroke="{acc}" stroke-width="5" stroke-linejoin="round"><rect x="4" y="14" width="52" height="36" rx="9"/><path d="M56 27l20-11v32L56 37z"/><path d="M126 12l12-3 9 17-8 7c4 8 9 13 17 17l7-8 17 9-3 12c-26 4-56-26-51-51z"/></svg>'
     return body(c['bg'],f'''<svg style="position:absolute;inset:0" width="1080" height="1920">{pat}</svg><div style="position:absolute;top:0;left:0;right:0;height:266px;background:{c["hd"]}"></div>{bar(p['uhr'],acc,p.get('akku',64))}
@@ -67,6 +69,29 @@ def sprache(m,c,p):
     import random
     q=random.Random(m['sprache']);w=''.join(f'<rect x="{i*11}" y="{35-h/2}" width="6" height="{h}" rx="3"/>' for i,h in enumerate([max(7,min(62,q.gauss(30,17)*(0.35 if i%13>10 else 1))) for i in range(44)]))
     return f'''<div style="display:flex;align-items:center;gap:26px;width:760px;padding-top:6px"><div style="position:relative;flex:none">{ava('',108)}<svg style="position:absolute;right:-10px;bottom:-4px" width="42" height="50" viewBox="0 0 24 28" fill="#25d366" stroke="{c["yo"]}" stroke-width="1.6"><rect x="8" y="2" width="8" height="14" rx="4"/><path d="M4.5 12q0 7.5 7.5 7.5t7.5-7.5h-2.2q0 5.3-5.3 5.3T6.700 12zM10.700 19h2.600v5h-2.600z"/></svg></div><svg style="flex:none" width="52" height="60" viewBox="0 0 24 28" fill="{c["su"]}"><path d="M4 3.500q0-2 1.800-1L21 12.600q1.500 1.100 0 2.200L5.800 25.200Q4 26 4 24z"/></svg><div><svg width="484" height="70" fill="{c["su"]}" style="overflow:visible;display:block">{w}<circle cx="2" cy="35" r="13" fill="#25d366"/></svg></div></div><div style="font-size:31px;color:{c["su"]};margin:-6px 0 0 212px;height:38px">{m["sprache"]}</div>'''
+def anruf(m,c,d,me):
+    # WhatsApp-Anruf im Chatverlauf: anruf = Dauer
+    k=('rgba(255,255,255,.13)' if d else 'rgba(0,0,0,.08)')
+    h='<path d="M5.5 4l4-1 2.8 5.6-2.600 2.200c1.300 2.700 3 4.400 5.700 5.700l2.200-2.600L23 16.700l-1 4c-8.700 1.300-17.800-8-16.500-16.700z"/>'
+    pfeil='M17 9l6-6M18 3h5v5' if me else 'M23 3l-6 6M22 9h-5V4'
+    return f'<div style="display:flex;align-items:center;gap:26px;width:560px;padding:4px 0 2px"><div style="flex:none;width:98px;height:98px;border-radius:50%;background:{k};display:flex;align-items:center;justify-content:center"><svg width="56" height="56" viewBox="1 0 25 25" fill="none" stroke="{c["tx"]}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">{h}<path d="{pfeil}"/></svg></div><div><div style="font-weight:500">Sprachanruf</div><div style="font-size:40px;color:{c["su"]};margin-top:2px">{m["anruf"]}</div></div></div>'
+def strichliste(p):
+    # Kariertes Blatt mit handgemalter Strichliste
+    import random
+    q=random.Random(4);ff=base64.b64encode(open('img/font/caveat-latin-700-normal.woff2','rb').read()).decode()
+    j=lambda v,a=5:v+q.uniform(-a,a);z='';y=p.get('y',560)
+    for r in p['zeilen']:
+        f=r.get('farbe','#2446a8');z+=f'<text x="{j(96,4):.0f}" y="{y}" font-size="82" fill="{f}" transform="rotate({q.uniform(-.8,.5):.2f} 96 {y})">{r["text"]}</text>';x=112;t=y+38
+        for i in range(r['n']):
+            if i%5==4: z+=f'<path d="M{j(x-134):.0f} {j(t+78):.0f}Q{j(x-70):.0f} {j(t+44):.0f} {j(x-6):.0f} {j(t+14):.0f}" stroke="{f}"/>';x+=34
+            else: z+=f'<path d="M{j(x+4,4):.0f} {j(t,6):.0f}Q{j(x-3,3):.0f} {t+46} {j(x-3,4):.0f} {j(t+94,6):.0f}" stroke="{f}"/>';x+=31
+        if r.get('kreis'): z+=f'<path d="M150 {t-26}C40 {t-36} 34 {t+124} 118 {t+122}C206 {t+120} 206 {t-20} 104 {t-30}" stroke="{f}" stroke-width="6"/>'
+        y+=p.get('ab',236)
+    t=''.join(f'<text x="92" y="{250+i*104}" font-size="104">{a}</text>' for i,a in enumerate(p['titel']))
+    u=250+(len(p['titel'])-1)*104+30
+    return body('#e9e6dd',f'''<style>@font-face{{font-family:Hand;src:url(data:font/woff2;base64,{ff})}}</style><div style="position:absolute;inset:-160px;transform:rotate(.9deg);background:linear-gradient(rgba(96,130,190,.32) 3px,transparent 3px) 0 0/54px 54px,linear-gradient(90deg,rgba(96,130,190,.32) 3px,transparent 3px) 0 0/54px 54px,#f8f6f0"></div><svg style="position:absolute;inset:0;mix-blend-mode:multiply" width="1080" height="1920"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".012 .02" numOctaves="4" seed="7"/><feColorMatrix values="0 0 0 0 .45 0 0 0 0 .4 0 0 0 0 .32 .5 0 0 0 -.13"/></filter><rect width="1080" height="1920" filter="url(#n)" opacity=".5"/></svg>
+<div style="position:absolute;inset:0;background:radial-gradient(circle at 70% 18%,rgba(255,250,235,.55),transparent 55%),linear-gradient(215deg,transparent 45%,rgba(70,60,45,.30) 100%)"></div>
+<svg style="position:absolute;inset:0;font-family:Hand;transform:rotate(-1.1deg)" width="1080" height="1920" fill="none" stroke-width="8" stroke-linecap="round"><g fill="#23262e">{t}</g><path d="M92 {u}Q400 {u-12} 760 {u+4}" stroke="#23262e" stroke-width="7"/>{z}</svg>''')
 def papier(p):
     # Kariertes Blatt mit handgemaltem Balkenvergleich
     ff=base64.b64encode(open('img/font/caveat-latin-700-normal.woff2','rb').read()).decode()
@@ -99,7 +124,7 @@ if __name__=='__main__':
     with sync_playwright() as pw:
         g=pw.chromium.launch().new_page(viewport={'width':1080,'height':1920})
         for p in P:
-            for k,x in((1,{'lock':lock,'chat':chat,'notiz':notiz,'papier':papier}[p['hook']['typ']](p['hook'])),(2,produkt(p['produkt']))):
+            for k,x in((1,{'lock':lock,'chat':chat,'notiz':notiz,'papier':papier,'strichliste':strichliste}[p['hook']['typ']](p['hook'])),(2,produkt(p['produkt']))):
                 g.set_content(x);g.wait_for_timeout(200);g.screenshot(path=f"out/{p['id']}_{k}.jpg",type='jpeg',quality=93)
     from PIL import Image
     s=Image.new('RGB',(len(P)*550+10,1950),'#777')

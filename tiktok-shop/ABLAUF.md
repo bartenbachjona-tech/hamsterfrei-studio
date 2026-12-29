@@ -43,3 +43,9 @@ Am 26.12. liefen feste Koordinaten bei Fenster 1103x765 zuverlässig. Vor jedem 
 - Klickfolge vom 28.12. (1489x717) lief wieder, mit einer Änderung: „Hinzufügen“ (Link), „Zeitplan“ und „Mehr anzeigen“ per JS über den Text klicken, DANACH 20 Ticks scrollen. Sonst liegen die Knöpfe 33 px versetzt, nah an „Veröffentlichen“.
 - Vorschau rechts prüfen: Text darf nicht unter Herz- und Kommentar-Symbol liegen (rechte ca. 170 px von 1080, ab Höhe 950).
 - Offener Hinweis „nicht gespeicherter Fotobeitrag“ am 28.12. abends stammt von eigenen Neu-Uploads, kann ignoriert werden.
+
+## Ergänzt 29.12.2026
+- Neue Bausteine in slides.py: `anruf` (Dauer) in einer Chat-Nachricht, `farben` (bg, me, ln) für eigene Chat-Hintergründe, Typ `strichliste`. Muster: `posts/2026-12-31.json`.
+- Marktsuche ohne Extra-Abrufe: auf der Suchseite `window.fetch` einmal umhüllen, danach neue Suchbegriffe nur noch über das Suchfeld eingeben (Seite nicht neu laden). So liest man Views, Likes und Shares der ersten Treffer mit. Kurze Begriffe nehmen, lange liefern 0 Treffer.
+- Beim Planen gibt es zwei Höhen: Steht „Plane mindestens 15 Minuten im Voraus“ rot unter dem Datum, liegen Datum und Uhrzeit bei y=218 (31. im Kalender: 478,477), sonst bei y=239 (478,497). Markeninhalt VOR dem Datum bei 309,549 anklicken, per JS reagiert der Haken nicht. Prüftext „Bestätigung der Nutzung von Musik“ erscheint nur mit gesetztem Haken.
+- Fenster kann beim Öffnen 1489x774 sein und wird beim Upload zu 1489x717.
