@@ -49,3 +49,9 @@ Am 26.12. liefen feste Koordinaten bei Fenster 1103x765 zuverlässig. Vor jedem 
 - Marktsuche ohne Extra-Abrufe: auf der Suchseite `window.fetch` einmal umhüllen, danach neue Suchbegriffe nur noch über das Suchfeld eingeben (Seite nicht neu laden). So liest man Views, Likes und Shares der ersten Treffer mit. Kurze Begriffe nehmen, lange liefern 0 Treffer.
 - Beim Planen gibt es zwei Höhen: Steht „Plane mindestens 15 Minuten im Voraus“ rot unter dem Datum, liegen Datum und Uhrzeit bei y=218 (31. im Kalender: 478,477), sonst bei y=239 (478,497). Markeninhalt VOR dem Datum bei 309,549 anklicken, per JS reagiert der Haken nicht. Prüftext „Bestätigung der Nutzung von Musik“ erscheint nur mit gesetztem Haken.
 - Fenster kann beim Öffnen 1489x774 sein und wird beim Upload zu 1489x717.
+
+## Ergänzt 30.12.2026
+- Neuer Hook-Typ `gross` in slides.py: herangezoomter Chat-Ausschnitt ohne Kopfzeile, Parameter farben, schrift, breite, oben. Muster: `posts/2027-01-01.json`.
+- Ganze Klickfolge (1489x717) lief 4 Mal fehlerfrei in zwei Stapeln pro Post: Upload bis Soundsuche, dann Screenshot, dann der Rest samt Prüfung und „Planen“. Dateifeld war immer ref_98, trotzdem per find bestätigen. Nach dem Sound-Suchtext Enter drücken. 1. Januar im Dezember-Kalender: 516,497.
+- `/search/photo` leitet jetzt auf „Für dich“ um. Stattdessen das normale Suchfeld nutzen und `/api/search/` mitlesen.
+- Beim Papa-Buch endet der vorgeschlagene Produktname auf „ -“, Namen neu tippen.

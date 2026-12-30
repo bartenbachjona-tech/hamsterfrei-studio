@@ -114,6 +114,20 @@ def papier(p):
 <svg style="position:absolute;inset:0;transform-origin:0 45%;transform:translateX(-14px) scale(.88) rotate(-1.2deg);font-family:Hand" width="1080" height="1920">{strich(150,300,300,1000,a['farbe'],3)}{strich(610,1300-b['h'],300,b['h'],b['farbe'],8)}<path d="M84 1304Q500 1296 1000 1307" stroke="#23262e" stroke-width="8" fill="none" stroke-linecap="round"/>
 <g fill="#23262e" font-size="76" text-anchor="middle"><text x="272" y="1392">{a['t1']}</text><text x="272" y="1470">{a['t2']}</text><text x="796" y="1392">{b['t1']}</text><text x="796" y="1470">{b['t2']}</text></g>
 <g fill="#c4283a" font-size="80" text-anchor="middle" transform="rotate(-4 750 900)"><text x="750" y="{b['ny']}">{b['n1']}</text><text x="750" y="{b['ny']+80}">{b['n2']}</text></g><path d="M752 {b['ny']+112}Q790 {b['ny']+170} 764 {1300-b['h']-34}M738 {1300-b['h']-66}L763 {1300-b['h']-30}L796 {1300-b['h']-60}" stroke="#c4283a" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>''')
+def gross(p):
+    # Stark herangezoomter Chat-Ausschnitt: wenige Nachrichten, riesige Schrift, kein Kopfbereich
+    d=p.get('dark',False)
+    c=dict(bg='#0b141a',me='#005c4b',yo='#202c33',tx='#e9edef',su='#8696a0',ln='#1a262d') if d else dict(bg='#efeae2',me='#d9fdd3',yo='#fff',tx='#111b21',su='#667781',ln='#e2dcd1')
+    c.update(p.get('farben',{}))
+    pat=''.join(f'<g transform="translate({(i%4)*300+60+(i//4%2)*140+i*37%60},{(i//4)*215+70+i*53%80}) rotate({i*47%360}) scale(2)" stroke="{c["ln"]}" stroke-width="4" fill="none">{["<circle r=22 />","<path d=\"M-20 0h40M0-20v40\"/>","<path d=\"M-22 12q22-40 44 0z\"/>","<rect x=-18 y=-14 width=36 height=28 rx=7 />"][i%4]}</g>' for i in range(36))
+    r='';prev=None
+    for m in p['msgs']:
+        me=m['von']=='ich';first=prev!=m['von'];prev=m['von'];f=c['me'] if me else c['yo']
+        tick=f'<svg width="70" height="43" viewBox="0 0 42 26" style="margin-left:14px;vertical-align:-5px" fill="none" stroke="#53bdeb" stroke-width="3.6"><path d="M2 14l8 8L26 4M17 20l2 2L36 4"/></svg>' if me else ''
+        tail='' if not first else f'<svg style="position:absolute;{"right:-27px" if me else "left:-27px"};top:0" width="44" height="55" viewBox="0 0 24 30" fill="{f}"><path d="{"M0 0h20q6 2 2 8L0 30z" if me else "M24 0H4q-6 2-2 8l22 22z"}"/></svg>'
+        ecke='' if not first else 'border-top-right-radius:0' if me else 'border-top-left-radius:0'
+        r+=f'<div style="position:relative;align-self:{"flex-end" if me else "flex-start"};max-width:{p.get("breite",890)}px;box-sizing:border-box;background:{f};color:{c["tx"]};border-radius:46px;{ecke};padding:32px 46px 28px;font-size:{p.get("schrift",92)}px;line-height:1.24;margin-top:{54 if first else 14}px;box-shadow:0 4px 4px rgba(0,0,0,.13)">{tail}{m["text"]}<span style="float:right;margin:38px -8px 0 24px;font-size:50px;color:{c["su"]};white-space:nowrap">{m["t"]}{tick}</span></div>'
+    return body(c['bg'],f'<svg style="position:absolute;inset:0" width="1080" height="1920">{pat}</svg><div style="position:absolute;top:{p.get("oben",250)}px;left:52px;right:52px;display:flex;flex-direction:column">{r}</div>')
 def produkt(p):
     h=p['kopf'];u=img(p['bild']);v=p.get('stil','voll')
     t=f'''<div style="position:absolute;left:60px;right:60px;top:240px;text-align:center"><div style="display:inline-block;background:#111;color:#fff;font-size:32px;border-radius:14px;padding:8px 22px;margin-bottom:26px">Werbung</div><br><span style="background:#fff;color:#111;font-size:66px;font-weight:800;line-height:1.42;padding:8px 24px;border-radius:18px;-webkit-box-decoration-break:clone;box-decoration-break:clone">{h}</span></div>'''
@@ -124,7 +138,7 @@ if __name__=='__main__':
     with sync_playwright() as pw:
         g=pw.chromium.launch().new_page(viewport={'width':1080,'height':1920})
         for p in P:
-            for k,x in((1,{'lock':lock,'chat':chat,'notiz':notiz,'papier':papier,'strichliste':strichliste}[p['hook']['typ']](p['hook'])),(2,produkt(p['produkt']))):
+            for k,x in((1,{'lock':lock,'chat':chat,'notiz':notiz,'papier':papier,'strichliste':strichliste,'gross':gross}[p['hook']['typ']](p['hook'])),(2,produkt(p['produkt']))):
                 g.set_content(x);g.wait_for_timeout(200);g.screenshot(path=f"out/{p['id']}_{k}.jpg",type='jpeg',quality=93)
     from PIL import Image
     s=Image.new('RGB',(len(P)*550+10,1950),'#777')
